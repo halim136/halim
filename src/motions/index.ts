@@ -667,7 +667,7 @@ const cover_mouth: Fn = (c) => {
     const a: ArmO = c.id === 'baqbaq'
       ? (f ? (side === 'R' ? [-93, -43, 30] : [92, 46, -32]) : (side === 'R' ? [-85, -46, 37] : [80, 109, -65]))
       : isWahmoush(c.id) ? P(c, side, 'chest')
-        : armTo(c.rig, side, [CHIN[c.id][c.rig.view][0] + (f ? (side === 'R' ? -14 : 14) : 34), CHIN[c.id][c.rig.view][1] - 6], f ? (side === 'R' ? 1 : -1) : 1);
+        : armTo(c.rig, side, [CHIN[c.id][c.rig.view][0] + (f ? (side === 'R' ? -14 : 14) : 34), CHIN[c.id][c.rig.view][1] + 24], f ? (side === 'R' ? 1 : -1) : 1);
     setArm(s, side, mixArm(REST0, a, v), 'relaxed');
   }
   s.squash = 1 - 0.03 * v * Math.exp(-c.t / 14);
@@ -687,7 +687,10 @@ const knead: Fn = (c) => {
   for (const side of ['L', 'R'] as const) {
     if (side === 'R' && c.cup) continue;
     const m = side === 'R' ? -1 : 1;
-    const to: Pair = [f ? m * (44 - 12 * push) : 118 + 26 * push + m * 14, hip - 88 + 22 * push + m * 5 * sin(u)];
+    // البطن الممتلئ يخفي الكف البعيدة في الزاوية، فتُدفع أمامه وأعلى.
+    const wide = c.id === 'sunbula' || c.id === 'haddar';
+    const x = f ? m * (44 - 12 * push) : wide ? (side === 'R' ? 130 : 214) + 14 * push : 118 + 26 * push + m * 14;
+    const to: Pair = [x, hip - (wide && !f ? 210 : 88) + 22 * push + m * 5 * sin(u)];
     setArm(s, side, mixArm(REST0, armTo(c.rig, side, to, f ? (side === 'R' ? 1 : -1) : 1), on), push > 0.5 ? 'fist' : 'relaxed');
   }
   s.torso = (f ? 1.2 * sin(u / 2) : 5 + 4 * push) * on * c.amp;

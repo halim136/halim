@@ -25,7 +25,19 @@ export const SHEET_POSES: Record<CharacterId, SheetPose[]> = {
     {label: 'مشي', props: {view: 'side', emotion: 'happy', pose: {upperLegR: 30, footR: -20, upperLegL: -34, footL: 20, upperArmR: -26, upperArmL: -10, secondary: 9, torso: 4}}},
     {label: 'قفز خوف', props: {view: 'three_quarter', emotion: 'scared', pose: {rootY: -44, squash: 1.06, upperArmR: 88, upperArmL: -74, lowerArmL: -30, upperLegR: 24, upperLegL: -26, handShapeL: 'open', handShapeR: 'open', secondary: 10}}},
   ],
-  baqbaq: [],
-  haddar: [],
-  sunbula: [],
+  baqbaq: [
+    {label: 'يغلق فمه', props: {emotion: 'scared', pose: {upperArmR: -93, lowerArmR: -43, handR: 30, upperArmL: 92, lowerArmL: 46, handL: -32, secondary: 5}}},
+    {label: 'مشي', props: {view: 'side', emotion: 'sad', pose: {upperLegR: 26, footR: -16, upperLegL: -30, footL: 18, upperArmR: -30, upperArmL: -8, torso: 4, head: 4, secondary: 8}}},
+    {label: 'ذعر', props: {view: 'three_quarter', emotion: 'scared', pose: {rootY: -34, squash: 1.05, upperArmR: 84, lowerArmR: 30, upperArmL: -76, lowerArmL: -40, upperLegR: 20, upperLegL: -24, handShapeL: 'open', handShapeR: 'open', secondary: -8}}},
+  ],
+  haddar: [
+    {label: 'ترحيب', dx: 24, props: {emotion: 'happy', mouth: 'D', pose: {upperArmR: 78, lowerArmR: 78, handShapeR: 'open', upperArmL: -26, lowerArmL: 112, handL: -30, handShapeL: 'fist', torso: 2, head: -4, secondary: 6}}},
+    {label: 'مشي', props: {view: 'side', pose: {torso: 2, upperLegR: -26, lowerLegR: 8, footR: -4, upperLegL: 30, lowerLegL: 24, footL: 18, upperArmR: 30, lowerArmR: -14, upperArmL: -24, lowerArmL: -26, rootY: 14, secondary: -4}}},
+    {label: 'تنبيه بجد', props: {view: 'three_quarter', emotion: 'angry', mouth: 'C', pose: {upperArmL: -40, lowerArmL: -120, handShapeL: 'point', upperArmR: 32, lowerArmR: -88, handR: 20, handShapeR: 'fist', head: 3}}},
+  ],
+  sunbula: [
+    {label: 'عجن', dx: -20, props: {view: 'three_quarter', emotion: 'happy', pose: {torso: 6, head: 4, upperArmR: -47, lowerArmR: -18, handShapeR: 'fist', upperArmL: 38, lowerArmL: -96, handShapeL: 'fist', secondary: 5}}},
+    {label: 'مشي', props: {view: 'side', emotion: 'neutral', pose: {torso: 2, upperLegR: -26, lowerLegR: 8, footR: -4, upperLegL: 30, lowerLegL: 24, footL: 18, upperArmR: 28, lowerArmR: -10, upperArmL: -24, lowerArmL: -30, rootY: 12, secondary: 8}}},
+    {label: 'حماسة', props: {emotion: 'laughing', mouth: 'D', pose: {upperArmR: 70, lowerArmR: 84, upperArmL: -70, lowerArmL: -84, handShapeR: 'open', handShapeL: 'open', head: 4, torso: -2, secondary: -7}}},
+  ],
 };
