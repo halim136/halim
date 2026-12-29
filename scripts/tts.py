@@ -73,7 +73,7 @@ def main():
                 sys.exit(f"cast.json: choose a seed for {line['character']}")
             seed = line.get("tts_seed", c["chosen"])
             say(model, line["text_tts"], Path(sys.argv[3]) / f"{line['id']}.wav", seed,
-                style=CAST["emotionStyles"][line["emotion"]], ref=REFS / f"{line['character']}_{c['chosen']}.wav")
+                style=line.get("tts_style", CAST["emotionStyles"][line["emotion"]]), ref=REFS / f"{line['character']}_{c['chosen']}.wav")
     else:
         sys.exit(__doc__)
 
