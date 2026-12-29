@@ -1,0 +1,17 @@
+{
+  "phase": "foundation",
+  "stage": "gate1_concept",
+  "stages": {
+    "environment_and_scaffold": "done",
+    "gate1_concept": "awaiting_approval",
+    "bible_and_season": "pending",
+    "character_sheet": "pending",
+    "gate2_characters": "pending",
+    "engine_and_pilot": "pending",
+    "gate3_pilot": "pending"
+  },
+  "chosen_concept": null,
+  "series_name": null,
+  "voice_source": null,
+  "updated_at": "2026-12-29"
+}
