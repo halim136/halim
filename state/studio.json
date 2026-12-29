@@ -1,17 +1,17 @@
 {
   "phase": "foundation",
-  "stage": "gate1_concept",
+  "stage": "character_sheet",
   "stages": {
     "environment_and_scaffold": "done",
-    "gate1_concept": "awaiting_approval",
-    "bible_and_season": "pending",
-    "character_sheet": "pending",
+    "gate1_concept": "approved",
+    "bible_and_season": "done",
+    "character_sheet": "in_progress",
     "gate2_characters": "pending",
     "engine_and_pilot": "pending",
     "gate3_pilot": "pending"
   },
-  "chosen_concept": null,
-  "series_name": null,
+  "chosen_concept": "وادي الوهاميش",
+  "series_name": "وادي الوهاميش",
   "voice_source": null,
   "updated_at": "2026-12-29"
 }
