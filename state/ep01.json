@@ -2,14 +2,14 @@
   "episode": "ep01",
   "title": "العبّارة العنيدة",
   "learning_goal": "يشرح أن الجسم الثقيل يطفو إذا أزاح ماءً وزنه يساوي وزنه قبل أن يغمره الماء، ويجرّب ذلك بصلصال زيتي: كرة تغرق وقارب مجوّف يطفو",
-  "stage": "fact_check_script",
+  "stage": "tashkeel_review",
   "stages": {
     "research": "done",
     "fact_check_research": "done",
     "outline": "done",
     "script": "done",
     "script_edit": "done",
-    "fact_check_script": "in_progress",
+    "fact_check_script": "done",
     "gate4_script": "pending",
     "audio": "pending",
     "lipsync": "pending",
@@ -26,7 +26,8 @@
   },
   "scenes": {},
   "attempts": {
-    "fact_check_research": 3
+    "fact_check_research": 3,
+    "fact_check_script": 2
   },
   "blockers": [],
   "updated_at": "2026-12-29"
