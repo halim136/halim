@@ -33,14 +33,14 @@
      "to": "close",
      "move": "push_in",
      "focus": {
-      "x": 1370,
-      "y": 800,
-      "h": 560
+      "x": 1430,
+      "y": 810,
+      "h": 570
      },
      "toFocus": {
-      "x": 1370,
-      "y": 800,
-      "h": 520
+      "x": 1445,
+      "y": 790,
+      "h": 500
      }
     }
    }
@@ -80,11 +80,11 @@
        "line": "pilot_s01_l001",
        "offset": 94
       },
-      "motion": "point",
+      "motion": "lean_in",
+      "emotion": "angry",
       "params": {
-       "aim": 8
-      },
-      "flip": true
+       "intensity": 1.2
+      }
      }
     ]
    },
@@ -786,7 +786,7 @@
    "from": "close",
    "move": "static",
    "focus": {
-    "x": 1300,
+    "x": 1270,
     "y": 810,
     "h": 670
    }
@@ -1067,9 +1067,10 @@
      }
     ],
     "params": {
-     "aim": 12,
+     "aim": -6,
      "hand": "R"
-    }
+    },
+    "dx": -50
    },
    {
     "id": "salwan",
@@ -1109,7 +1110,8 @@
       "lookAt": "window",
       "motion": "gasp"
      }
-    ]
+    ],
+    "dx": 30
    },
    {
     "id": "futat",
