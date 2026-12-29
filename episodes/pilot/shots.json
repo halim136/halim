@@ -1,0 +1,1267 @@
+[
+ {
+  "id": "pilot_s01_sh01",
+  "scene": 1,
+  "background": "radio_studio",
+  "leadFrames": 30,
+  "padFrames": 4,
+  "music": "studio_bed",
+  "camera": {
+   "from": "wide",
+   "to": "medium",
+   "move": "push_in",
+   "focus": {
+    "x": 1440,
+    "y": 810,
+    "h": 1620
+   },
+   "toFocus": {
+    "x": 1560,
+    "y": 850,
+    "h": 960
+   },
+   "frames": 64
+  },
+  "cuts": [
+   {
+    "at": {
+     "line": "pilot_s01_l001",
+     "offset": 94
+    },
+    "camera": {
+     "from": "close",
+     "to": "close",
+     "move": "push_in",
+     "focus": {
+      "x": 1370,
+      "y": 800,
+      "h": 560
+     },
+     "toFocus": {
+      "x": 1370,
+      "y": 800,
+      "h": 520
+     }
+    }
+   }
+  ],
+  "characters": [
+   {
+    "id": "nuwayr",
+    "anchor": "nuwayr_desk",
+    "emotion": "neutral"
+   },
+   {
+    "id": "salwan",
+    "anchor": "salwan_desk",
+    "flip": true,
+    "emotion": "neutral",
+    "lookAt": "tala"
+   },
+   {
+    "id": "tala",
+    "anchor": "tala_mic",
+    "emotion": "surprised",
+    "motion": "lean_in",
+    "beats": [
+     {
+      "at": {
+       "line": "pilot_s01_l001",
+       "offset": 36
+      },
+      "motion": "explain",
+      "params": {
+       "intensity": 1.4,
+       "tempo": 1.3
+      }
+     },
+     {
+      "at": {
+       "line": "pilot_s01_l001",
+       "offset": 94
+      },
+      "motion": "point",
+      "params": {
+       "aim": 8
+      },
+      "flip": true
+     }
+    ]
+   },
+   {
+    "id": "futat",
+    "anchor": "futat_desk",
+    "emotion": "happy",
+    "motion": "idle",
+    "attachments": [
+     {
+      "slot": "horn",
+      "prop": "sock"
+     }
+    ],
+    "beats": [
+     {
+      "at": {
+       "line": "pilot_s01_l001",
+       "offset": 100
+      },
+      "motion": "look_around"
+     }
+    ]
+   }
+  ],
+  "props": [
+   "papers"
+  ],
+  "sfx": [
+   {
+    "id": "on_air",
+    "at": 4,
+    "gain": 2
+   },
+   {
+    "id": "whoosh",
+    "at": {
+     "line": "pilot_s01_l001",
+     "offset": 90
+    }
+   }
+  ],
+  "lines": [
+   "pilot_s01_l001"
+  ]
+ },
+ {
+  "id": "pilot_s01_sh02",
+  "scene": 1,
+  "background": "radio_studio",
+  "padFrames": 10,
+  "music": "studio_bed",
+  "camera": {
+   "from": "medium",
+   "to": "medium",
+   "move": "push_in",
+   "focus": {
+    "x": 1190,
+    "y": 850,
+    "h": 740
+   },
+   "toFocus": {
+    "x": 1200,
+    "y": 830,
+    "h": 640
+   }
+  },
+  "characters": [
+   {
+    "id": "nuwayr",
+    "anchor": "nuwayr_desk",
+    "emotion": "neutral",
+    "motion": "think",
+    "beats": [
+     {
+      "at": {
+       "line": "pilot_s01_l002",
+       "offset": 26
+      },
+      "motion": "count_fingers",
+      "params": {
+       "count": 4,
+       "tempo": 1.2
+      }
+     },
+     {
+      "at": {
+       "line": "pilot_s01_l002",
+       "offset": 110
+      },
+      "motion": "shrug"
+     }
+    ]
+   },
+   {
+    "id": "salwan",
+    "anchor": "salwan_desk",
+    "flip": true,
+    "emotion": "neutral"
+   },
+   {
+    "id": "tala",
+    "anchor": "tala_mic",
+    "emotion": "surprised",
+    "flip": true
+   },
+   {
+    "id": "futat",
+    "anchor": "futat_desk",
+    "emotion": "thinking",
+    "flip": true,
+    "attachments": [
+     {
+      "slot": "horn",
+      "prop": "sock"
+     }
+    ]
+   }
+  ],
+  "props": [
+   "papers"
+  ],
+  "sfx": [
+   {
+    "id": "tick",
+    "at": {
+     "line": "pilot_s01_l002",
+     "offset": 34
+    }
+   },
+   {
+    "id": "tick",
+    "at": {
+     "line": "pilot_s01_l002",
+     "offset": 46
+    }
+   },
+   {
+    "id": "tick",
+    "at": {
+     "line": "pilot_s01_l002",
+     "offset": 58
+    }
+   },
+   {
+    "id": "pop",
+    "at": {
+     "line": "pilot_s01_l002",
+     "offset": 112
+    }
+   }
+  ],
+  "lines": [
+   "pilot_s01_l002"
+  ]
+ },
+ {
+  "id": "pilot_s01_sh03",
+  "scene": 1,
+  "background": "radio_studio",
+  "padFrames": 8,
+  "music": "studio_bed",
+  "camera": {
+   "from": "medium",
+   "to": "medium",
+   "move": "push_in",
+   "focus": {
+    "x": 1900,
+    "y": 770,
+    "h": 1000
+   },
+   "toFocus": {
+    "x": 1890,
+    "y": 660,
+    "h": 700
+   }
+  },
+  "characters": [
+   {
+    "id": "nuwayr",
+    "anchor": "nuwayr_desk",
+    "emotion": "neutral"
+   },
+   {
+    "id": "salwan",
+    "anchor": "salwan_desk",
+    "emotion": "happy",
+    "motion": "explain",
+    "flip": true,
+    "params": {
+     "tempo": 0.8
+    },
+    "beats": [
+     {
+      "at": {
+       "line": "pilot_s01_l003",
+       "offset": 92
+      },
+      "motion": "lean_in",
+      "emotion": "thinking",
+      "lookAt": "tala"
+     }
+    ]
+   },
+   {
+    "id": "tala",
+    "anchor": "tala_mic",
+    "emotion": "happy"
+   },
+   {
+    "id": "futat",
+    "anchor": "futat_desk",
+    "attachments": [
+     {
+      "slot": "horn",
+      "prop": "sock"
+     }
+    ]
+   }
+  ],
+  "props": [
+   "papers"
+  ],
+  "sfx": [
+   {
+    "id": "cup",
+    "at": {
+     "line": "pilot_s01_l003",
+     "offset": 92
+    }
+   }
+  ],
+  "lines": [
+   "pilot_s01_l003"
+  ]
+ },
+ {
+  "id": "pilot_s01_sh04",
+  "scene": 1,
+  "background": "radio_studio",
+  "padFrames": 6,
+  "music": "studio_bed",
+  "camera": {
+   "from": "medium",
+   "move": "static",
+   "focus": {
+    "x": 1580,
+    "y": 790,
+    "h": 990
+   }
+  },
+  "cuts": [
+   {
+    "at": {
+     "line": "pilot_s01_l004",
+     "offset": 118
+    },
+    "camera": {
+     "from": "close",
+     "to": "close",
+     "move": "push_in",
+     "focus": {
+      "x": 1430,
+      "y": 720,
+      "h": 480
+     },
+     "toFocus": {
+      "x": 1455,
+      "y": 700,
+      "h": 420
+     }
+    }
+   }
+  ],
+  "characters": [
+   {
+    "id": "nuwayr",
+    "anchor": "nuwayr_desk",
+    "emotion": "thinking"
+   },
+   {
+    "id": "salwan",
+    "anchor": "salwan_desk",
+    "flip": true,
+    "emotion": "happy"
+   },
+   {
+    "id": "tala",
+    "anchor": "tala_mic",
+    "emotion": "happy",
+    "motion": "proud_speech",
+    "beats": [
+     {
+      "at": {
+       "line": "pilot_s01_l004",
+       "offset": 38
+      },
+      "motion": "wave"
+     },
+     {
+      "at": {
+       "line": "pilot_s01_l004",
+       "offset": 66
+      },
+      "motion": "lean_in",
+      "emotion": "angry"
+     },
+     {
+      "at": {
+       "line": "pilot_s01_l004",
+       "offset": 118
+      },
+      "motion": "proud_speech",
+      "emotion": "happy",
+      "params": {
+       "intensity": 1.4
+      }
+     }
+    ]
+   },
+   {
+    "id": "futat",
+    "anchor": "futat_desk",
+    "attachments": [
+     {
+      "slot": "horn",
+      "prop": "sock"
+     }
+    ],
+    "beats": [
+     {
+      "at": {
+       "line": "pilot_s01_l004",
+       "offset": 46
+      },
+      "emotion": "surprised",
+      "motion": "gasp"
+     }
+    ]
+   }
+  ],
+  "props": [
+   "papers"
+  ],
+  "sfx": [
+   {
+    "id": "whoosh",
+    "at": {
+     "line": "pilot_s01_l004",
+     "offset": 114
+    }
+   }
+  ],
+  "lines": [
+   "pilot_s01_l004"
+  ]
+ },
+ {
+  "id": "pilot_s01_sh05",
+  "scene": 1,
+  "background": "radio_studio",
+  "padFrames": 12,
+  "music": "studio_bed",
+  "camera": {
+   "from": "two_shot",
+   "to": "two_shot",
+   "move": "push_in",
+   "focus": {
+    "x": 1240,
+    "y": 830,
+    "h": 700
+   },
+   "toFocus": {
+    "x": 1250,
+    "y": 825,
+    "h": 650
+   }
+  },
+  "characters": [
+   {
+    "id": "nuwayr",
+    "anchor": "nuwayr_desk",
+    "emotion": "thinking",
+    "motion": "explain",
+    "params": {
+     "tempo": 0.8
+    },
+    "beats": [
+     {
+      "at": {
+       "line": "pilot_s01_l005",
+       "offset": 74
+      },
+      "motion": "count_fingers",
+      "params": {
+       "count": 4,
+       "tempo": 1.3
+      }
+     }
+    ]
+   },
+   {
+    "id": "salwan",
+    "anchor": "salwan_desk",
+    "flip": true
+   },
+   {
+    "id": "tala",
+    "anchor": "tala_mic",
+    "flip": true,
+    "emotion": "happy",
+    "beats": [
+     {
+      "at": {
+       "line": "pilot_s01_l005",
+       "offset": 40
+      },
+      "emotion": "surprised"
+     },
+     {
+      "at": {
+       "line": "pilot_s01_l005",
+       "offset": 108
+      },
+      "motion": "think",
+      "emotion": "thinking"
+     }
+    ]
+   },
+   {
+    "id": "futat",
+    "anchor": "futat_desk",
+    "emotion": "angry",
+    "attachments": [
+     {
+      "slot": "horn",
+      "prop": "sock"
+     }
+    ]
+   }
+  ],
+  "props": [
+   "papers"
+  ],
+  "sfx": [
+   {
+    "id": "tick",
+    "at": {
+     "line": "pilot_s01_l005",
+     "offset": 80
+    }
+   },
+   {
+    "id": "tick",
+    "at": {
+     "line": "pilot_s01_l005",
+     "offset": 90
+    }
+   },
+   {
+    "id": "tick",
+    "at": {
+     "line": "pilot_s01_l005",
+     "offset": 100
+    }
+   },
+   {
+    "id": "tick",
+    "at": {
+     "line": "pilot_s01_l005",
+     "offset": 110
+    }
+   }
+  ],
+  "lines": [
+   "pilot_s01_l005"
+  ]
+ },
+ {
+  "id": "pilot_s01_sh06",
+  "scene": 1,
+  "background": "radio_studio",
+  "leadFrames": 4,
+  "padFrames": 8,
+  "music": null,
+  "camera": {
+   "from": "close",
+   "move": "shake",
+   "focus": {
+    "x": 1395,
+    "y": 1015,
+    "h": 330
+   },
+   "delay": 4,
+   "frames": 20
+  },
+  "cuts": [
+   {
+    "at": {
+     "line": "pilot_s01_l006",
+     "offset": 74
+    },
+    "camera": {
+     "from": "close",
+     "to": "close",
+     "move": "push_in",
+     "focus": {
+      "x": 1395,
+      "y": 1020,
+      "h": 310
+     },
+     "toFocus": {
+      "x": 1395,
+      "y": 1025,
+      "h": 260
+     }
+    }
+   }
+  ],
+  "characters": [
+   {
+    "id": "nuwayr",
+    "anchor": "nuwayr_desk",
+    "emotion": "surprised"
+   },
+   {
+    "id": "salwan",
+    "anchor": "salwan_desk",
+    "flip": true
+   },
+   {
+    "id": "tala",
+    "anchor": "tala_mic",
+    "flip": true,
+    "emotion": "surprised"
+   },
+   {
+    "id": "futat",
+    "anchor": "futat_desk",
+    "emotion": "angry",
+    "view": "front",
+    "motion": "jump",
+    "params": {
+     "height": 0.12,
+     "count": 1
+    },
+    "attachments": [
+     {
+      "slot": "horn",
+      "prop": "sock"
+     }
+    ],
+    "beats": [
+     {
+      "at": {
+       "line": "pilot_s01_l006",
+       "offset": 22
+      },
+      "motion": "proud_speech",
+      "params": {
+       "intensity": 1.3
+      }
+     },
+     {
+      "at": {
+       "line": "pilot_s01_l006",
+       "offset": 74
+      },
+      "view": "three_quarter",
+      "motion": "proud_speech",
+      "emotion": "happy"
+     }
+    ]
+   }
+  ],
+  "props": [
+   "papers"
+  ],
+  "sfx": [
+   {
+    "id": "boing",
+    "at": 2
+   },
+   {
+    "id": "fanfare",
+    "at": {
+     "line": "pilot_s01_l006",
+     "offset": 70
+    },
+    "gain": -4
+   }
+  ],
+  "lines": [
+   "pilot_s01_l006"
+  ]
+ },
+ {
+  "id": "pilot_s01_sh07",
+  "scene": 1,
+  "background": "radio_studio",
+  "padFrames": 12,
+  "music": "studio_bed",
+  "camera": {
+   "from": "medium",
+   "to": "medium",
+   "move": "push_in",
+   "focus": {
+    "x": 1740,
+    "y": 800,
+    "h": 1000
+   },
+   "toFocus": {
+    "x": 1840,
+    "y": 690,
+    "h": 760
+   }
+  },
+  "characters": [
+   {
+    "id": "nuwayr",
+    "anchor": "nuwayr_desk",
+    "lookAt": "futat"
+   },
+   {
+    "id": "salwan",
+    "anchor": "salwan_desk",
+    "flip": true,
+    "emotion": "happy",
+    "motion": "explain",
+    "params": {
+     "tempo": 0.8
+    },
+    "lookAt": "futat",
+    "beats": [
+     {
+      "at": {
+       "line": "pilot_s01_l007",
+       "offset": 60
+      },
+      "motion": "lean_in",
+      "emotion": "thinking"
+     },
+     {
+      "at": {
+       "line": "pilot_s01_l007",
+       "offset": 100
+      },
+      "emotion": "laughing",
+      "motion": "laugh",
+      "params": {
+       "intensity": 0.6
+      }
+     }
+    ]
+   },
+   {
+    "id": "tala",
+    "anchor": "tala_mic",
+    "flip": true,
+    "emotion": "thinking",
+    "lookAt": "futat"
+   },
+   {
+    "id": "futat",
+    "anchor": "futat_desk",
+    "emotion": "happy",
+    "attachments": [
+     {
+      "slot": "horn",
+      "prop": "sock"
+     }
+    ]
+   }
+  ],
+  "props": [
+   "papers"
+  ],
+  "sfx": [
+   {
+    "id": "pop",
+    "at": {
+     "line": "pilot_s01_l007",
+     "offset": 112
+    }
+   }
+  ],
+  "lines": [
+   "pilot_s01_l007"
+  ]
+ },
+ {
+  "id": "pilot_s01_sh08",
+  "scene": 1,
+  "background": "radio_studio",
+  "leadFrames": 4,
+  "padFrames": 10,
+  "music": "studio_bed",
+  "camera": {
+   "from": "close",
+   "move": "static",
+   "focus": {
+    "x": 1300,
+    "y": 810,
+    "h": 670
+   }
+  },
+  "cuts": [
+   {
+    "at": {
+     "line": "pilot_s01_l008",
+     "offset": 28
+    },
+    "camera": {
+     "from": "medium",
+     "to": "medium",
+     "move": "push_in",
+     "focus": {
+      "x": 1580,
+      "y": 790,
+      "h": 990
+     },
+     "toFocus": {
+      "x": 1570,
+      "y": 765,
+      "h": 910
+     }
+    }
+   }
+  ],
+  "characters": [
+   {
+    "id": "nuwayr",
+    "anchor": "nuwayr_desk",
+    "emotion": "neutral",
+    "beats": [
+     {
+      "at": {
+       "line": "pilot_s01_l008",
+       "offset": 102
+      },
+      "emotion": "happy"
+     }
+    ]
+   },
+   {
+    "id": "salwan",
+    "anchor": "salwan_desk",
+    "flip": true,
+    "emotion": "happy",
+    "beats": [
+     {
+      "at": {
+       "line": "pilot_s01_l008",
+       "offset": 102
+      },
+      "emotion": "laughing"
+     }
+    ]
+   },
+   {
+    "id": "tala",
+    "anchor": "tala_mic",
+    "flip": true,
+    "emotion": "surprised",
+    "motion": "gasp",
+    "lookAt": "futat",
+    "beats": [
+     {
+      "at": {
+       "line": "pilot_s01_l008",
+       "offset": 28
+      },
+      "flip": false,
+      "motion": "lean_in",
+      "emotion": "happy"
+     },
+     {
+      "at": {
+       "line": "pilot_s01_l008",
+       "offset": 68
+      },
+      "motion": "shrug"
+     },
+     {
+      "at": {
+       "line": "pilot_s01_l008",
+       "offset": 102
+      },
+      "motion": "laugh",
+      "emotion": "laughing"
+     }
+    ]
+   },
+   {
+    "id": "futat",
+    "anchor": "futat_desk",
+    "emotion": "scared",
+    "motion": "scared",
+    "attachments": [
+     {
+      "slot": "horn",
+      "prop": "sock"
+     }
+    ],
+    "beats": [
+     {
+      "at": {
+       "line": "pilot_s01_l008",
+       "offset": 50
+      },
+      "motion": "idle",
+      "emotion": "sad"
+     }
+    ]
+   }
+  ],
+  "props": [
+   "papers"
+  ],
+  "sfx": [
+   {
+    "id": "gasp_hit",
+    "at": 2
+   },
+   {
+    "id": "giggle",
+    "at": {
+     "line": "pilot_s01_l008",
+     "offset": 132
+    }
+   }
+  ],
+  "lines": [
+   "pilot_s01_l008"
+  ]
+ },
+ {
+  "id": "pilot_s01_sh09",
+  "scene": 1,
+  "background": "radio_studio",
+  "padFrames": 14,
+  "music": null,
+  "camera": {
+   "from": "close",
+   "to": "close",
+   "move": "push_in",
+   "focus": {
+    "x": 1395,
+    "y": 1015,
+    "h": 330
+   },
+   "toFocus": {
+    "x": 1390,
+    "y": 1030,
+    "h": 250
+   }
+  },
+  "characters": [
+   {
+    "id": "nuwayr",
+    "anchor": "nuwayr_desk"
+   },
+   {
+    "id": "salwan",
+    "anchor": "salwan_desk",
+    "flip": true
+   },
+   {
+    "id": "tala",
+    "anchor": "tala_mic",
+    "flip": true,
+    "emotion": "happy"
+   },
+   {
+    "id": "futat",
+    "anchor": "futat_desk",
+    "emotion": "angry",
+    "motion": "proud_speech",
+    "view": "three_quarter",
+    "attachments": [
+     {
+      "slot": "horn",
+      "prop": "sock"
+     }
+    ],
+    "beats": [
+     {
+      "at": {
+       "line": "pilot_s01_l009",
+       "offset": 70
+      },
+      "motion": "sad_slump",
+      "emotion": "sad"
+     }
+    ]
+   }
+  ],
+  "props": [
+   "papers"
+  ],
+  "sfx": [
+   {
+    "id": "sad_slide",
+    "at": {
+     "line": "pilot_s01_l009",
+     "edge": "end",
+     "offset": -6
+    }
+   }
+  ],
+  "lines": [
+   "pilot_s01_l009"
+  ]
+ },
+ {
+  "id": "pilot_s01_sh10",
+  "scene": 1,
+  "background": "radio_studio",
+  "padFrames": 26,
+  "music": null,
+  "camera": {
+   "from": "medium",
+   "to": "medium",
+   "move": "push_in",
+   "focus": {
+    "x": 1190,
+    "y": 850,
+    "h": 740
+   },
+   "toFocus": {
+    "x": 1200,
+    "y": 840,
+    "h": 680
+   },
+   "frames": 86
+  },
+  "cuts": [
+   {
+    "at": {
+     "line": "pilot_s01_l010",
+     "edge": "end",
+     "offset": 2
+    },
+    "camera": {
+     "from": "medium",
+     "move": "static",
+     "focus": {
+      "x": 1570,
+      "y": 770,
+      "h": 1227
+     }
+    }
+   }
+  ],
+  "characters": [
+   {
+    "id": "nuwayr",
+    "anchor": "nuwayr_desk",
+    "emotion": "neutral",
+    "hold": "sock",
+    "motion": "point",
+    "beats": [
+     {
+      "at": {
+       "line": "pilot_s01_l010",
+       "offset": 64
+      },
+      "emotion": "surprised"
+     },
+     {
+      "at": {
+       "line": "pilot_s01_l010",
+       "edge": "end",
+       "offset": 6
+      },
+      "flip": true,
+      "lookAt": "window",
+      "emotion": "surprised",
+      "motion": "idle"
+     }
+    ],
+    "params": {
+     "aim": 12,
+     "hand": "R"
+    }
+   },
+   {
+    "id": "salwan",
+    "anchor": "salwan_desk",
+    "flip": true,
+    "beats": [
+     {
+      "at": {
+       "line": "pilot_s01_l010",
+       "edge": "end",
+       "offset": 10
+      },
+      "lookAt": "window",
+      "emotion": "surprised"
+     }
+    ]
+   },
+   {
+    "id": "tala",
+    "anchor": "tala_mic",
+    "flip": true,
+    "emotion": "happy",
+    "beats": [
+     {
+      "at": {
+       "line": "pilot_s01_l010",
+       "offset": 64
+      },
+      "emotion": "surprised"
+     },
+     {
+      "at": {
+       "line": "pilot_s01_l010",
+       "edge": "end",
+       "offset": 8
+      },
+      "lookAt": "window",
+      "motion": "gasp"
+     }
+    ]
+   },
+   {
+    "id": "futat",
+    "anchor": "futat_desk",
+    "emotion": "sad",
+    "beats": [
+     {
+      "at": {
+       "line": "pilot_s01_l010",
+       "edge": "end",
+       "offset": 6
+      },
+      "flip": true,
+      "lookAt": "window",
+      "emotion": "scared"
+     }
+    ]
+   }
+  ],
+  "props": [
+   "papers"
+  ],
+  "sfx": [
+   {
+    "id": "gasp_hit",
+    "at": {
+     "line": "pilot_s01_l010",
+     "edge": "end",
+     "offset": 4
+    }
+   }
+  ],
+  "lines": [
+   "pilot_s01_l010"
+  ]
+ },
+ {
+  "id": "pilot_s01_sh11",
+  "scene": 1,
+  "background": "radio_studio",
+  "padFrames": 6,
+  "music": null,
+  "camera": {
+   "from": "close",
+   "to": "extreme_close",
+   "move": "push_in",
+   "focus": {
+    "x": 1385,
+    "y": 1020,
+    "h": 320
+   },
+   "toFocus": {
+    "x": 1385,
+    "y": 1030,
+    "h": 230
+   }
+  },
+  "characters": [
+   {
+    "id": "nuwayr",
+    "anchor": "nuwayr_desk",
+    "flip": true,
+    "lookAt": "window"
+   },
+   {
+    "id": "salwan",
+    "anchor": "salwan_desk",
+    "flip": true,
+    "lookAt": "window"
+   },
+   {
+    "id": "tala",
+    "anchor": "tala_mic",
+    "flip": true,
+    "lookAt": "window"
+   },
+   {
+    "id": "futat",
+    "anchor": "futat_desk",
+    "view": "front",
+    "emotion": "scared",
+    "motion": "scared",
+    "beats": [
+     {
+      "at": {
+       "line": "pilot_s01_l011",
+       "offset": 42
+      },
+      "motion": "point",
+      "flip": true,
+      "view": "three_quarter"
+     },
+     {
+      "at": {
+       "line": "pilot_s01_l011",
+       "offset": 80
+      },
+      "motion": "lean_in",
+      "view": "front",
+      "flip": false,
+      "lookAt": "camera"
+     }
+    ]
+   }
+  ],
+  "props": [
+   "papers"
+  ],
+  "lines": [
+   "pilot_s01_l011"
+  ]
+ },
+ {
+  "id": "pilot_s01_sh12",
+  "scene": 1,
+  "background": "radio_studio",
+  "flags": {
+   "mountain_flag": true
+  },
+  "leadFrames": 0,
+  "padFrames": 84,
+  "fadeOut": 14,
+  "allowSilence": true,
+  "music": "studio_bed",
+  "camera": {
+   "from": "wide",
+   "to": "medium",
+   "move": "push_in",
+   "focus": {
+    "x": 530,
+    "y": 545,
+    "h": 800
+   },
+   "toFocus": {
+    "x": 640,
+    "y": 400,
+    "h": 430
+   },
+   "frames": 46
+  },
+  "characters": [],
+  "sfx": [
+   {
+    "id": "wind_flag",
+    "at": 4
+   },
+   {
+    "id": "giggle",
+    "at": 48,
+    "gain": 3
+   }
+  ],
+  "lines": []
+ }
+]

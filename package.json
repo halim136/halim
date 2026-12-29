@@ -8,6 +8,8 @@
     "typecheck": "tsc --noEmit",
     "test": "node --test tests/engine.test.mjs tests/motions.test.mjs tests/scripts.test.mjs",
     "studio": "remotion studio src/index.ts",
+    "clean-voice": "node scripts/clean-voice.mjs",
+    "synth-audio": "node scripts/synth-audio.mjs",
     "timeline": "node scripts/build-timeline.mjs",
     "lipsync": "node scripts/lipsync.mjs",
     "render": "node scripts/render.mjs",
