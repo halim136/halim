@@ -14,8 +14,21 @@
 
 - **LP1:** الماء يدفع الأجسام إلى أعلى، ومقدار الدفع يساوي وزن الماء الذي أزاحته. (F1، F2)
 - **LP2:** يستقر الجسم طافياً حين يزيح ماءً وزنه يساوي وزنه، وإن لم يستطع غرق. (F3)
-- **LP3:** القطعة نفسها بالوزن نفسه تغرق كرةً وتطفو قارباً مجوّفاً، لأن القارب يزيح ماءً أكثر. (F4، F5، F7)
+- **LP3:** القطعة نفسها بالوزن نفسه تغرق كرةً وتطفو قارباً مجوّفاً، لأن الكرة تزيح ماءً أخف منها، والقارب يزيح ماءً يزن مثله. (F4، F5، F7)
 - **LP4:** كل حمل جديد يُنزل القارب أكثر. وإذا زاد الحمل كثيراً أو دخل الماء فقد يغرق، فالوزن يهم أيضاً. (F8، F9، F10، F11)
+
+## ما يحتاجه الكاتب
+
+- **اكتشاف:** «القطعة نفسها والوزن نفسه! الكرة أزاحت ماءً أخف منها فغرقت، والقارب أزاح ماءً يزن مثله فطفا.»
+- **تطبيق:** «تنزل العبّارة في الماء حتى يصير وزن الماء الذي أزاحته مساوياً لوزنها مع حمولتها، فتطفو. وللعبّارة حد حمولة يحدده المختصون، ولا نتجاوزه أبداً.»
+- **تلخيص:** «الثقيل يطفو إذا أزاح ماءً وزنه يساوي وزنه قبل أن يغمره الماء.»
+- **عند إغراق النموذج:** «صار الحمل أثقل من كل الماء الذي يستطيع القارب أن يزيحه، فغرق.»
+- **لا نقول:** «الوزن لا يهم»، «كل مجوّف يطفو»، «كل خفيف يطفو»، «من يزيح أكثر يطفو دائماً»، ولا نعامل ذكر الهواء كخطأ.
+- **لا نذكر:** أطنان العبّارة أو عدد ركابها، ولا سبب طفو الخشب، ولا قصة أرخميدس، ولا أن «لكل قارب» حداً.
+- **رسم العبّارة:** تنزل مع كل حمل يُضاف، وتصعد مع كل حمل يُرفع، ولا يتغير سطح البحيرة. خط الحد فوق الماء دائماً.
+- **رسم الوعاء:** السطح مع القارب الطافي أعلى منه مع الكرة، وينخفض إذا غرق القارب. يظهر ذلك في مرطبان ضيق مدرّج.
+- **النموذج:** من مادة تغرق وحدها كالصلصال، وهو وصناديقه. ولا يُعرض هيكل العبّارة خشبياً.
+- **السلامة:** سترة مقفلة للجميع على المرسى والعبّارة، وبالغ حاضر، ولا قفز ولا ركض، ولا يبني الأطفال ما يُركب.
 
 ## المصادر
 
@@ -42,26 +55,27 @@
 
 | المعرّف | المعلومة | المصدر 1 | المصدر 2 | ملاحظة |
 |---|---|---|---|---|
-| F1 | الماء يدفع الجسم إلى أعلى، حتى الجسم الذي يغرق | NASA عن مكعب ألمنيوم مغمور: "It would weigh less due to the fact it has a buoyant force" | TE: "water pressure pushes against any object it contacts, regardless of the orientation or location of the object within the fluid" | وعن الدفع عموماً، SFI: "Water pushes upwards with a force called ‘upthrust’." |
+| F1 | الماء يدفع الجسم إلى أعلى، حتى الجسم الذي يغرق | NASA عن مكعب ألمنيوم مغمور: "It would weigh less due to the fact it has a buoyant force" | NOAAP: "any object, wholly or partly immersed in a fluid, is buoyed up by a force equal to the weight of the fluid displaced by the object" (جُمعت أسطر العمود) | وعن الدفع عموماً، SFI: "Water pushes upwards with a force called ‘upthrust’." |
 | F2 | قوة الدفع تساوي وزن الماء المُزاح، وكلما زاد زادت | NOAA: "the buoyant force is equal to the weight of the water displaced by the object" | NASA: "the buoyant force on a submerged object is equal to the weight of the fluid that is displaced by the object" | وعن الزيادة، NOAA: "The more water a boat displaces, the greater the buoyant force."، وSFI: "The more water that the boat displaces the more it will float" |
-| F3 | الجسم الطافي يزيح ماءً وزنه يساوي وزنه، وإن عجز عن ذلك غرق | TE: "When an object floats, it displaces a volume of water whose mass is equal to the object's own mass. If it can't displace this much water, the object sinks." | JPL: "For any floating object, the buoyant force equals the weight of the liquid displaced" ثم "A plastic boat which holds 500 ml of water will support 500 g of any denser material." | TE ينص على المساواة وعلى الغرق. JPL ينص على الدفع ويطبقه: الماء المُزاح يحمل ما يزن مثله. TE يقول «كتلة»، وتساوي الكتلتين يعني تساوي الوزنين في المكان نفسه |
+| F3 | الجسم الطافي يزيح ماءً وزنه يساوي وزنه، وإن عجز عن ذلك غرق | TE: "When an object floats, it displaces a volume of water whose mass is equal to the object's own mass. If it can't displace this much water, the object sinks." | NOAA عن الطفو: "If the upward buoyant force is greater than or equal to the weight of the boat and its load, it will float." وNOAAP عن الغرق: "there is no longer sufficient water displacement to counteract the force of gravity on the pieces of the hull" (جُمعت أسطر العمود، ووُصلت كلمة longer المقسومة) | TE ينص على المساواة والغرق. NOAA تنص على شرط الطفو، وNOAAP على الغرق حين لا يكفي الماء المُزاح. والمساواة عند الاستقرار تلزم من F2 ومن توازن القوتين. JPL سند إضافي: "For any floating object, the buoyant force equals the weight of the liquid displaced". TE يقول «كتلة»، وتساوي الكتلتين يعني تساوي الوزنين في المكان نفسه |
 | F4 | كرة الصلصال تغرق، والقطعة نفسها تطفو إذا شُكّلت قارباً | SFI: "Suggest they first roll the Plasticine into a ball and put it into the water. What happens? (It sinks)." ثم "Now see if they can get it to float." | TE: "Clay, therefore, can be a floater or a sinker, depending on its shape." | |
-| F5 | القارب المجوّف الطافي يزيح ماءً أكثر مما تزيحه الكرة الغارقة | TE: "the floating boat displaced more water than the sunken lump of clay did" | NOAA: "A wide or hollow shape can displace more water than a compact or dense shape." | المقارنة بالصلصال من TE، والقاعدة العامة من NOAA. لذلك يرتفع سطح الماء مع القارب أكثر منه مع الكرة |
+| F5 | القارب المجوّف الطافي يزيح ماءً أكثر مما تزيحه الكرة الغارقة | TE: "the floating boat displaced more water than the sunken lump of clay did" | NOAA: "A wide or hollow shape can displace more water than a compact or dense shape." | المقارنة بالصلصال من TE، والقاعدة العامة من NOAA. لذلك يرتفع سطح الماء مع القارب الطافي أكثر منه مع الكرة، في الوعاء نفسه وبكمية الماء نفسها |
 | F6 | ما كان أقل كثافة من الماء يطفو | NOAA: "If the object is less dense than water, it will float." | JPL: "Objects with a specific gravity of less than one will float" | للشرح الإضافي فقط. دور الهواء المحبوس في «محذوف» |
-| F7 | السفن ثقيلة وتطفو لأن شكلها يزيح ماءً كثيراً | SFI: "SHIPS ARE HEAVY but they are shaped so that they push aside lots of water." (جُمعت أسطر الملصق) | NOAAP: "Boat hulls are designed to displace a volume of water that weighs more than the boat and its cargo." (جُمعت أسطر العمود) | |
+| F7 | السفن ثقيلة وتطفو لأن شكلها يزيح ماءً كثيراً | SFI: "SHIPS ARE HEAVY but they are shaped so that they push aside lots of water." (جُمعت أسطر الملصق) | NOAAP: "Boat hulls are designed to displace a volume of water that weighs more than the boat and its cargo." (جُمعت أسطر العمود) | المقصود قدرة الهيكل القصوى. السفينة الطافية تزيح ما يساوي وزنها، لا أكثر |
 | F8 | كلما زاد الحمل نزل القارب أكثر في الماء | TE عن مكعبات بالحجم نفسه: "It has to extend even more deeply into the water than the hollow block, down to where the water pressure is high enough to counteract its greater mass." | NSW: "a heavy load at the rear can cause the stern to sit lower in the water" | NSW عن مؤخرة المركب حيث الحمل. والتعميم على القارب كله يلزم من F3: وزن أكبر يحتاج ماءً مُزاحاً أكثر |
 | F9 | الحمل الزائد يُغرق القارب | NOAA: "keep adding the weights until it finally sinks" | JPL: "Continue this until the boat sinks." | ويسنده SFI: "take more ‘passengers’ before it sinks". للقوارب الحقيقية، NSW: "Overloading, uneven weight distribution or unexpected movement can cause your vessel to capsize or be swamped" |
-| F10 | إذا دخل الماء مكان الهواء ثقل الجسم وقد يغرق | SFI عن الغوّاص اللعبة: "The pen top now has more water in it, making the diver heavier, so it sinks." | TE عن زورق: "if the canoe tipped over, filled with water, and sank" | لا يغرق كل قارب امتلأ ماءً؛ فالخشبي قد يبقى طافياً |
+| F10 | إذا دخل الماء القارب فقد يغرق | NOAA عن صفيحة قصدير محمّلة: "it does not take very long before water starts coming in and the foil sinks" | SFI عن الغوّاص اللعبة: "The pen top now has more water in it, making the diver heavier, so it sinks." | سند إضافي من سؤال افتراضي في TE: "if the canoe tipped over, filled with water, and sank". تنبيه للفريق بلا مصدر، لا يُقال في الحلقة: قارب خشبي ممتلئ ماءً قد يبقى طافياً |
 | F11 | يوزَّع الحمل بالتساوي، وإلا مال القارب وقد يدخله الماء | TE: "they require careful balancing of the cargo and passengers, or else they become unstable and prone to tip and take on water" | NSW: "Passengers and load need to be distributed evenly to maintain appropriate freeboard and trim." | ويسنده NOAA: "too many on one side can throw off the balance and cause it to sink faster"، وJPL: "distributed evenly to avoid tipping of the boat". كلمة «أسرع» من NOAA وحدها |
 | F12 | للسفن والقوارب حد حمولة تحدده جهة مختصة | NSW: "All vessels have maximum limits for:" الأشخاص والوزن، و"the capacity and load are set by the manufacturer" | TE عن خط التحميل: "The letters on either side of the circle indicate the organization that certified the load level." | انظر «حد الحمولة» أدناه |
-| F13 | على هيكل السفينة قد تُرسم علامة تبيّن حد التحميل الآمن | TE: "the Plimsoll lines painted on the hulls of ships, which indicate how fully ships can be safely loaded" | NSW: "you must follow the load and capacity shown on the Australian Builders Plate (ABP) or similar plate, or the safety label" | المشترك بينهما: الحد مكتوب أو مرسوم على المركب. الخط على الهيكل من TE وحده، واللوحة من NSW وحده |
-| F14 | يلبس الأطفال سترة النجاة على القارب وقرب الماء | AAPJ: "Your children should wear life jackets at all times when on boats or near bodies of water." | SCH: "Children between the ages of 6 and 11 should also wear a life jacket while on docks and river banks." | يشمل المرسى نفسه |
+| F13 | قد يُبيَّن حد الحمولة بعلامة أو لوحة على المركب | TE: "the Plimsoll lines painted on the hulls of ships, which indicate how fully ships can be safely loaded" | NSW: "you must follow the load and capacity shown on the Australian Builders Plate (ABP) or similar plate, or the safety label" | الخط على هيكل عبّارتنا تصميم خيالي مستوحى من خطوط السفن (TE)، ولا يُقدَّم معلومةً عن كل عبّارة |
+| F14 | يلبس الأطفال سترة النجاة على القارب وقرب الماء | AAPJ: "Your children should wear life jackets at all times when on boats or near bodies of water." | SCH: "Children and teens should wear a life jacket any time they are on a boat, raft or inner tube" و"Children between the ages of 6 and 11 should also wear a life jacket while on docks and river banks." | يشمل المرسى نفسه |
 | F15 | يلبسها الكبار أيضاً | AAPJ: "Adults should wear life jackets for their own protection and to set a good example." | SCH: "adults are the best role model for wearing life jackets" | |
-| F16 | السترة بالمقاس الصحيح وكل أحزمتها مغلقة | AAPJ: "It should always be worn as instructed with all straps fastened." | SCH: "Fasten all straps, zippers and ties for best protection." | |
+| F16 | السترة بالمقاس الصحيح وكل أحزمتها مغلقة | AAPJ: "Make sure the life jacket is the right size for your child." و"It should always be worn as instructed with all straps fastened." | SCH: "Life jackets go by size and weight of your child." و"Fasten all straps, zippers and ties for best protection." | |
 | F17 | السترة لا تغني عن مراقبة بالغ | AAPJ: "life jackets and life preservers should never be substitutes for adult supervision" | SCH: "do not take the place of adult supervision" | |
 | F18 | قليل من الماء خطر على الصغار، فلا يُترك وعاء ماء دون مراقبة | AAPW: "Young children can drown in as little as an inch or two of water" | CPSC: "Young children can drown quickly in even small amounts of water." | المصدران عن الأطفال الصغار خاصة |
 | F19 | يُفرَّغ الوعاء فور الانتهاء | AAPW: "Empty water containers immediately after use" | CPSC: "After using a bucket, always empty and store it where young children cannot reach it." | |
 | F20 | القارب الأوسع والأعمق، أي الأكبر سعة، يحمل أكثر | NOAA: "flat, wider designs displaced more water and stayed afloat longer" و"Deeper designs also had a better chance of holding their load." | JPL: "the volume in ml of your boat also equals the mass it can carry in grams" | حساب JPL يهمل وزن القارب نفسه. والواسع القليل العمق أضعف إذا مال، NOAA: "the low edges let water rush in" |
+| F21 | عوامات الذراعين المنفوخة والأطواف المنفوخة لا تحل محل سترة النجاة | AAPJ: "Blow-up water wings, toys, rafts and air mattresses should never be used as life jackets or life preservers." | SCH: "Water wings, rafts or plastic rings are not designed to keep swimmers safe. Never use them in place of a life jacket." | أطواق السباحة من SCH وحده بالاسم، فتُمنع في الرسم ولا تُذكر في الحوار. طوق الإنقاذ المعلّق على العبّارة شيء آخر ويجوز رسمه |
 
 ## حد الحمولة: ما ثبت وما لم يثبت
 
@@ -74,15 +88,19 @@
 **ما يصح أن يظهر على العبّارة:**
 
 - علامة حد على الهيكل أو لوحة حمولة، يضعها مختص بالغ لا طفل. تصميم العلامة خيالي، ولا تُنسخ الرموز الرسمية ولا حروف هيئات حقيقية.
+- هيكل غير خشبي المظهر، حتى لا يُنسب الطفو إلى الخشب.
 - الماء تحت العلامة دائماً بعد التحميل، والصناديق موزعة بالتساوي، والثقيل منها في الأسفل. (وضع الثقيل في الأسفل من NSW: "Always stow heavy items as low as possible"، ويسنده TE: "keeping the center of gravity low")
-- سترات مقفلة للجميع، كباراً وصغاراً، على المرسى وعلى العبّارة، وبالغ يراقب.
+- سترات مقفلة للجميع، كباراً وصغاراً، على المرسى وعلى العبّارة، وبالغ يراقب. سترة الطفل بمقاسه ووزنه، محكمة لا واسعة (F16). ولا تُشترى ليكبر فيها، وهذه من SCH وحده فلا تُقال في الحلقة.
+- لا عوامة ذراع منفوخة ولا طوق سباحة ولا لعبة منفوخة على طفل قرب البحيرة (F21).
+- لا قفز ولا ركض عند الصعود، وبالغ يساعد. منع القفز من NSW: "Never jump into a vessel"، والباقي احتياط تحريري.
 - الكبار يبنون العبّارة، والمختص يفحصها قبل التحميل.
 
 ## الصياغة العربية المقترحة
 
 | الموضع | الجملة |
 |---|---|
-| اكتشاف | «القطعة نفسها والوزن نفسه! الكرة أزاحت ماءً قليلاً فغرقت، والقارب أزاح ماءً أكثر فطفا.» |
+| اكتشاف | «القطعة نفسها والوزن نفسه! الكرة أزاحت ماءً أخف منها فغرقت، والقارب أزاح ماءً يزن مثله فطفا.» |
+| إغراق النموذج | «صار الحمل أثقل من كل الماء الذي يستطيع القارب أن يزيحه، فغرق.» |
 | تطبيق | «تنزل العبّارة في الماء حتى يصير وزن الماء الذي أزاحته مساوياً لوزنها مع حمولتها، فتطفو. وللعبّارة حد حمولة يحدده المختصون، ولا نتجاوزه أبداً.» |
 | تلخيص | «الثقيل يطفو إذا أزاح ماءً وزنه يساوي وزنه قبل أن يغمره الماء.» |
 
@@ -94,8 +112,9 @@
 |---|---|---|
 | «الوزن لا يهم» | الحمل الزائد يُغرق (F9) | «الوزن وحده لا يكفي لنعرف» |
 | «الخفيف يطفو والثقيل يغرق» | هذا هو الوهم | جملة التلخيص |
-| «القارب أخف من الكرة» | القطعة نفسها بالوزن نفسه | «أزاح ماءً أكثر» |
-| «يطفو لأن فيه هواء» فقط | الدرس هو الماء المُزاح، ودور الهواء لم يثبت بمصدرين | «تجويفه يجعله يزيح ماءً أكثر» (F5) |
+| «القارب أخف من الكرة» | القطعة نفسها بالوزن نفسه | «أزاح ماءً يزن مثله» |
+| «من يزيح ماءً أكثر يطفو دائماً» | كرة أكبر تزيح أكثر وتغرق، والقارب المحمّل فوق حده يزيح أكثر ثم يغرق (F3، F9) | «يطفو إذا أزاح ماءً يزن مثله» |
+| «يطفو لأن فيه هواء» فقط | الدرس هو الماء المُزاح، ودور الهواء لم يثبت بمصدرين. لكن لا تصحّح شخصيةٌ ذكرَ الهواء كأنه خطأ | «التجويف مهم، لأنه يجعل القارب يزيح ماءً أكثر» (F5) |
 | «كل مجوّف يطفو» | يغرق إذا زاد حمله أو امتلأ ماءً | «المجوّف قد يحمل أكثر، وله حد» |
 | «يطفو لأنه عريض» | العرض وحده لا يكفي؛ في تجربة NOAA حملت صفيحة قصدير مسطحة قليلاً ثم "water starts coming in and the foil sinks" | «واسع وله جوانب تمنع الماء» |
 | «الماء لا يدفع ما يغرق» | يدفعه، لكن بأقل من وزنه (F1) | «دفعُ الماء لم يكفِ» |
@@ -106,6 +125,7 @@
 - **الوهم:** «كل ثقيل يغرق». يفنّده F4 وF7.
 - **الوهم المعاكس الذي قد تصنعه الحلقة:** «إذا كان الشكل صحيحاً حملنا ما نشاء». يعالجه LP4 وعلامة الحد.
 - **خلط متوقع:** أن كل شكل مجوّف أو واسع يطفو دائماً. الصحيح أنه **يستطيع** أن يزيح ماءً أكثر (NOAA: "can displace")، ويبقى له حد (F5، F9).
+- **خلط متوقع:** «كل خفيف يطفو». لقطة قصيرة بلا تعميم: كرة صلصال صغيرة تغرق، وقارب صلصال أثقل منها يطفو (F4). النص: «هذه أخف، ومع ذلك غرقت!»
 - **خلط متوقع:** أن الكرة الغارقة ترفع الماء أكثر لأنها «في الأسفل». الصحيح عكسه (F5)، ويذكر TE أن النتيجة قد تفاجئ الطلاب.
 
 لا أملك مصدراً يقيس مدى شيوع هذه الأوهام، فلا يُقال «معظم الناس يظنون».
@@ -123,41 +143,47 @@
 ## ثلاث طرق لإظهار المفهوم بالفعل
 
 1. **الميزان ثم الماء:** توزن القطعة كرةً ثم قارباً، فتبقى القراءة نفسها. ثم توضع كلٌّ في الماء. على الشاشة: «القطعة نفسها والوزن نفسه، تغيّر الشكل فقط».
-2. **خط الماء على الوعاء:** علامة للسطح قبل التجربة، وعلامة مع الكرة الغارقة، وعلامة أعلى مع القارب الطافي. هكذا يُرى الماء المُزاح (F5).
+2. **خط الماء في مرطبان ضيق مدرّج (في القصة):** علامة للسطح قبل التجربة، وعلامة مع الكرة الغارقة، وعلامة أعلى مع القارب الطافي. هكذا يُرى الماء المُزاح (F5). إذا رُسم الفرق أكبر من الحقيقي يظهر على الشاشة: «كبّرنا فرق الماء لتراه بوضوح.»
 3. **القارب ينزل مع كل صندوق:** علامات متساوية على جانب النموذج، وكل صندوق يُنزله درجة. ثم يُتجاوز الحد في الوعاء فقط، فيدخل الماء ويغرق النموذج (F8، F9، F10).
 
-**قاعدة للرسم:** السطح مع القارب أعلى منه مع الكرة، والجزء المغمور يزداد مع كل حمل ولا ينقص أبداً.
+**قاعدة للرسم:** السطح مع القارب الطافي أعلى منه مع الكرة الغارقة، في الوعاء نفسه وبكمية الماء نفسها. كل حمل يُضاف يُنزل القارب، وكل حمل يُرفع يجعله يصعد. وإذا غرق القارب انخفض سطح الماء في الوعاء عمّا كان عليه وهو طافٍ. ولا يُرسم تغيّر في سطح البحيرة.
+
+**مادة النموذج:** النموذج وصناديقه من مواد تغرق وحدها، مثل الصلصال، لا من خشب أو فلّين. وهيكل العبّارة لا يُعرض خشبياً.
 
 ## التجربة المنزلية الآمنة: كرة وقارب
 
 لم أنفّذ هذه التجربة. الخطوات مبنية على TEA وSFI، والمقاسات غير المنسوبة اقتراح مني، فليجرّبها بالغ قبل اعتماد أرقامها في الحلقة.
 
-**المواد:** قطعة صلصال زيتي لا يتصلب، نحو 50–60 غراماً (TEA: "non-hardening modeling clay, 1/2 stick (~2 ounces or 50-60 grams) per student"). وعاء ماء واسع، وفي TEA عمقه 15 سم تقريباً على الأقل ("at least 6 inches deep"). مناشف ورقية، وشريط لاصق للعلامات، وأحمال صغيرة متشابهة مثل القطع النقدية.
+**المواد:** قطعة صلصال زيتي لا يتصلب، نحو 50–60 غراماً (TEA: "non-hardening modeling clay, 1/2 stick (~2 ounces or 50-60 grams) per student"). وعاء ماء بلاستيكي غير قابل للكسر، يتسع للقارب. وللخطوة الاختيارية: وعاء بلاستيكي شفاف ضيق، أوسع من القارب بقليل، وشريط لاصق للعلامات. مناشف ورقية، وأحمال صغيرة متشابهة مثل القطع النقدية.
 
 **الخطوات:**
 
-1. يحضر بالغ ويبقى بجانب الوعاء حتى تفريغه.
-2. ضع علامة عند سطح الماء.
-3. كوّر القطعة وتوقّع ما سيحدث، ثم أنزلها برفق. ضع علامة جديدة للسطح.
-4. أخرجها وجففها جيداً.
-5. شكّل القطعة **نفسها** وعاءً واسعاً رقيقاً له جوانب مرتفعة، دون ثقوب ودون إنقاص شيء.
-6. ضعه على الماء برفق، وضع علامة للسطح.
-7. أضف الأحمال واحداً واحداً، موزعةً بالتساوي، وراقب نزوله حتى يغرق.
-8. يفرّغ البالغ الوعاء فوراً ويخزنه بعيداً عن الصغار، وتُغسل الأيدي.
+1. يملأ البالغ الوعاء ويضعه على سطح ثابت، ويبقى بجانبه حتى تفريغه.
+2. كوّر القطعة وتوقّع ما سيحدث، ثم أنزلها برفق.
+3. أخرجها وجففها جيداً.
+4. شكّل القطعة **نفسها** وعاءً واسعاً رقيقاً له جوانب مرتفعة، دون ثقوب ودون إنقاص شيء.
+5. ضعه على الماء برفق.
+6. أضف الأحمال واحداً واحداً، موزعةً بالتساوي، وراقب نزوله حتى يغرق.
+7. **اختياري مع البالغ:** جفف القطعة وأعد تكويرها. في الوعاء الضيق وبكمية الماء نفسها، ضع علامة للسطح مع الكرة الغارقة، ثم علامة مع القارب الطافي قبل وضع أي حمل. الفرق مليمترات قليلة، وقد يصعب أن تراه.
+8. يفرّغ البالغ كل وعاء فوراً ويخزنه بعيداً عن الصغار، وتُغسل الأيدي.
 
-**ما يراه الطفل:** الكرة تغرق، والقارب يطفو، والسطح مع القارب أعلى قليلاً منه مع الكرة. كل حمل يُنزل القارب، ثم يغرق.
+**دليل التجربة:** غرق الكرة وطفو القارب من القطعة نفسها. لا يقوم الدليل على فرق سطح الماء.
+
+**ما يراه الطفل:** الكرة تغرق، والقارب يطفو. كل حمل يُنزل القارب، ثم يغرق. وفي الوعاء الضيق قد ترى السطح مع القارب أعلى قليلاً.
 
 | خطأ متوقع | العلاج |
 |---|---|
 | القارب يغرق فوراً | الجوانب قصيرة أو فيه ثقب: ارفعها وسدّه |
 | يميل ويدخله الماء | وزّع الحمل وسوِّ القاع |
 | الصلصال صار طرياً جداً | جففه بين المحاولات، أو خذ قطعة احتياطية وابدأ المقارنة بها من جديد (TEA: "the clay may become too wet to work with") |
-| فرق السطح لا يُرى | استعمل وعاءً أضيق وعلامة رفيعة |
+| فرق السطح لا يُرى في الخطوة الاختيارية | هذا متوقع لأن الفرق صغير جداً، ولا يعني أن القارب لم يُزح ماءً أكثر |
 | أُضيف صلصال أو نُزع | المقارنة لم تعد عادلة: أعد التجربة بالقطعة كاملة |
 
 **السلامة:**
 
 - لا تجربة دون بالغ حاضر، ولا يُترك الوعاء لحظة وفيه ماء (F18). الماء الضحل ليس آمناً للصغار.
+- البالغ أب أو أم أو معلّم أو بالغ مسؤول غيرهم، لا أخ أكبر ما زال طفلاً. يسنده AAPW عن الاستحمام دون السادسة: "Do not let another young sibling supervise children under this age."، وCPSC: "In other incidents, an older sibling was left to watch a younger sibling."
+- يملأ البالغ الوعاء ويحمله ويفرّغه، ويضعه على سطح ثابت بعيداً عن الأجهزة والمقابس. الوعاء بلاستيكي لا زجاجي. (احتياط تحريري)
 - يُفرَّغ الوعاء فور الانتهاء (F19).
 - الصلصال ليس للأكل، والقطع الصغيرة بعيدة عن الإخوة الصغار. هذا احتياط تحريري، ولا أنسبه إلى المصادر.
 - التجربة في وعاء فقط: لا بحيرة ولا مسبح ولا حوض استحمام. **ولا يصنع الأطفال قارباً أو طوفاً يركبونه.** هذا ضابط من `season.md`.
@@ -218,6 +244,7 @@
 | تاريخ خطوط التحميل وSamuel Plimsoll وأعداد السفن الغارقة | مصدر واحد (TE) | لا يُذكر |
 | قصة أرخميدس في الحمّام | مصدر واحد (NOAAP)، ويختمها بمزحة | لا تُذكر |
 | الهواء المحبوس هو ما يجعل القارب المجوّف يطفو | مصدر واحد (SFI) وعن قشر البرتقال والغوّاص اللعبة | يُشرح التجويف بالماء المُزاح، لا بالهواء |
+| الماء الداخل يجعل القارب أثقل | مصدر واحد (SFI) وعن غوّاص لعبة | يُقال «دخله الماء فغرق» (F10) |
 | الحمل المائل يُغرق القارب «أسرع» | السرعة من NOAA وحدها | يُقال «يميل وقد يدخله الماء» (F11) |
 | الخشب يطفو عادةً لأنه أقل كثافة من الماء | مصدر واحد (TE) | لا يُذكر. منع الطوف باقٍ بحكم `season-fact-check.md` |
 | العقوبة القانونية على الحمل الزائد | مصدر واحد (NSW) وتخص بلداً واحداً | لا تُذكر |
