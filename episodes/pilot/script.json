@@ -7,7 +7,9 @@
     "text_tts": "خَبَرٌ عَاجِلْ! الْجَبَلُ سَرَقَ جَوْرَبِي! الْجَبَلُ لِصُّ جَوَارِبْ!",
     "emotion": "surprised",
     "delivery": "سريعة ومندفعة في الميكروفون. الجورب ظاهر على قرن فتات خلفها ولا يلاحظه أحد",
-    "learning_point": null
+    "learning_point": null,
+    "tts_seed": 175,
+    "tts_style": "energetic announcer, clear diction"
   },
   {
     "id": "pilot_s01_l002",
@@ -27,7 +29,9 @@
     "text_tts": "هُنَا إِذَاعَةُ رَجْع. نَسْأَلُ، ثُمَّ نَقُولْ. يَا تَالَة، مُتَأَكِّدَة؟",
     "emotion": "thinking",
     "delivery": "صوت إذاعي وقور وبطيء، ثم سؤال دافئ وهي ترفع فنجان الشاي",
-    "learning_point": null
+    "learning_point": null,
+    "tts_seed": 101,
+    "tts_style": "calm radio announcer, very clear diction, slow"
   },
   {
     "id": "pilot_s01_l004",
@@ -67,7 +71,9 @@
     "text_tts": "تَاجٌ مَهِيبٌ يَا فُتَاتْ. لَكِنْ، لِمَاذَا لَهُ كَعْب؟",
     "emotion": "laughing",
     "delivery": "وقار إذاعي يفلت منه ضحك مكتوم عند السؤال",
-    "learning_point": null
+    "learning_point": null,
+    "tts_seed": 138,
+    "tts_style": "warm, playful, clear diction"
   },
   {
     "id": "pilot_s01_l008",
