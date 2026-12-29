@@ -130,6 +130,15 @@ test("الترجمة: سطران على الأكثر و42 حرفاً، ولا ك
   }
 });
 
+test("الترجمة: الفواصل اليدوية لا تضيع كلمة ولا تكشف القادم", () => {
+  const text = "تاج مهيب يا فُتات. لكن، لماذا له كعب؟";
+  const cards = E.cardsAt(text, [[4, 61], [7, 112]], 122);
+  assert.equal(cards.flatMap((c) => c.lines).join(" "), text);
+  assert.deepEqual(cards.map((c) => c.lines.length), [1, 1, 1]);
+  assert.ok(Math.abs(cards[2].from - 112 / 122) < 1e-9);
+  assert.equal(cards.at(-1).to, 1);
+});
+
 test("الدخول ينتهي عند anchor، والخروج يغادر الإطار", () => {
   const s = one({ characters: [{ id: "nuwayr", anchor: "a", enter: { side: "left" }, exit: { side: "right", motion: "run" } }] }, 9);
   const [t] = tracksOf(s);

@@ -4,12 +4,12 @@
  "fps": 24,
  "width": 1920,
  "height": 1080,
- "durationInFrames": 1704,
+ "durationInFrames": 1714,
  "scenes": [
   {
    "scene": 1,
    "from": 0,
-   "durationInFrames": 1704
+   "durationInFrames": 1714
   }
  ],
  "shots": [
@@ -47,14 +47,14 @@
       "to": "close",
       "move": "push_in",
       "focus": {
-       "x": 1430,
-       "y": 810,
-       "h": 570
+       "x": 1450,
+       "y": 725,
+       "h": 480
       },
       "toFocus": {
-       "x": 1445,
-       "y": 790,
-       "h": 500
+       "x": 1470,
+       "y": 712,
+       "h": 440
       }
      }
     }
@@ -178,6 +178,18 @@
    "padFrames": 4,
    "allowSilence": false,
    "allowBlack": false,
+   "captionBreaks": {
+    "pilot_s01_l001": [
+     [
+      2,
+      33
+     ],
+     [
+      5,
+      97
+     ]
+    ]
+   },
    "from": 0,
    "durationInFrames": 180
   },
@@ -193,13 +205,13 @@
     "move": "push_in",
     "focus": {
      "x": 1190,
-     "y": 850,
-     "h": 740
+     "y": 845,
+     "h": 775
     },
     "toFocus": {
-     "x": 1200,
-     "y": 830,
-     "h": 640
+     "x": 1185,
+     "y": 842,
+     "h": 745
     }
    },
    "cuts": [],
@@ -222,15 +234,15 @@
        },
        "motion": "count_fingers",
        "params": {
-        "tempo": 1.2,
-        "count": 4
+        "count": 4,
+        "every": 12
        }
       },
       {
        "at": {
         "line": "pilot_s01_l002",
         "edge": "start",
-        "offset": 110
+        "offset": 116
        },
        "motion": "shrug"
       }
@@ -252,7 +264,24 @@
      "view": "three_quarter",
      "flip": true,
      "anchor": "tala_mic",
-     "beats": []
+     "beats": [
+      {
+       "at": {
+        "line": "pilot_s01_l002",
+        "edge": "start",
+        "offset": 44
+       },
+       "emotion": "thinking"
+      },
+      {
+       "at": {
+        "line": "pilot_s01_l002",
+        "edge": "start",
+        "offset": 118
+       },
+       "emotion": "surprised"
+      }
+     ]
     },
     {
      "id": "futat",
@@ -294,7 +323,7 @@
      "at": {
       "line": "pilot_s01_l002",
       "edge": "start",
-      "offset": 34
+      "offset": 40
      },
      "gain": 0
     },
@@ -303,7 +332,7 @@
      "at": {
       "line": "pilot_s01_l002",
       "edge": "start",
-      "offset": 46
+      "offset": 52
      },
      "gain": 0
     },
@@ -312,7 +341,16 @@
      "at": {
       "line": "pilot_s01_l002",
       "edge": "start",
-      "offset": 58
+      "offset": 64
+     },
+     "gain": 0
+    },
+    {
+     "id": "tick",
+     "at": {
+      "line": "pilot_s01_l002",
+      "edge": "start",
+      "offset": 76
      },
      "gain": 0
     },
@@ -321,7 +359,7 @@
      "at": {
       "line": "pilot_s01_l002",
       "edge": "start",
-      "offset": 112
+      "offset": 122
      },
      "gain": 0
     }
@@ -332,6 +370,22 @@
    "padFrames": 10,
    "allowSilence": false,
    "allowBlack": false,
+   "captionBreaks": {
+    "pilot_s01_l002": [
+     [
+      1,
+      18
+     ],
+     [
+      5,
+      94
+     ],
+     [
+      6,
+      120
+     ]
+    ]
+   },
    "from": 180,
    "durationInFrames": 148
   },
@@ -351,9 +405,9 @@
      "h": 1000
     },
     "toFocus": {
-     "x": 1890,
-     "y": 660,
-     "h": 700
+     "x": 1900,
+     "y": 690,
+     "h": 790
     }
    },
    "cuts": [],
@@ -449,6 +503,18 @@
    "padFrames": 8,
    "allowSilence": false,
    "allowBlack": false,
+   "captionBreaks": {
+    "pilot_s01_l003": [
+     [
+      3,
+      37
+     ],
+     [
+      6,
+      89
+     ]
+    ]
+   },
    "from": 328,
    "durationInFrames": 152
   },
@@ -609,6 +675,22 @@
    "padFrames": 6,
    "allowSilence": false,
    "allowBlack": false,
+   "captionBreaks": {
+    "pilot_s01_l004": [
+     [
+      1,
+      17
+     ],
+     [
+      3,
+      63
+     ],
+     [
+      5,
+      118
+     ]
+    ]
+   },
    "from": 480,
    "durationInFrames": 160
   },
@@ -623,14 +705,14 @@
     "to": "two_shot",
     "move": "push_in",
     "focus": {
-     "x": 1240,
-     "y": 830,
-     "h": 700
+     "x": 1190,
+     "y": 845,
+     "h": 775
     },
     "toFocus": {
-     "x": 1250,
-     "y": 825,
-     "h": 650
+     "x": 1185,
+     "y": 842,
+     "h": 745
     }
    },
    "cuts": [],
@@ -656,8 +738,8 @@
        },
        "motion": "count_fingers",
        "params": {
-        "tempo": 1.3,
-        "count": 4
+        "count": 4,
+        "every": 12
        }
       }
      ]
@@ -736,16 +818,7 @@
      "at": {
       "line": "pilot_s01_l005",
       "edge": "start",
-      "offset": 80
-     },
-     "gain": 0
-    },
-    {
-     "id": "tick",
-     "at": {
-      "line": "pilot_s01_l005",
-      "edge": "start",
-      "offset": 90
+      "offset": 88
      },
      "gain": 0
     },
@@ -763,7 +836,16 @@
      "at": {
       "line": "pilot_s01_l005",
       "edge": "start",
-      "offset": 110
+      "offset": 112
+     },
+     "gain": 0
+    },
+    {
+     "id": "tick",
+     "at": {
+      "line": "pilot_s01_l005",
+      "edge": "start",
+      "offset": 124
      },
      "gain": 0
     }
@@ -774,6 +856,18 @@
    "padFrames": 12,
    "allowSilence": false,
    "allowBlack": false,
+   "captionBreaks": {
+    "pilot_s01_l005": [
+     [
+      1,
+      20
+     ],
+     [
+      5,
+      77
+     ]
+    ]
+   },
    "from": 640,
    "durationInFrames": 151
   },
@@ -928,6 +1022,22 @@
    "padFrames": 8,
    "allowSilence": false,
    "allowBlack": false,
+   "captionBreaks": {
+    "pilot_s01_l006": [
+     [
+      1,
+      28
+     ],
+     [
+      4,
+      68
+     ],
+     [
+      7,
+      101
+     ]
+    ]
+   },
    "from": 791,
    "durationInFrames": 147
   },
@@ -943,16 +1053,55 @@
     "move": "push_in",
     "focus": {
      "x": 1740,
-     "y": 800,
-     "h": 1000
+     "y": 790,
+     "h": 985
     },
     "toFocus": {
-     "x": 1840,
-     "y": 690,
-     "h": 760
+     "x": 1710,
+     "y": 785,
+     "h": 955
     }
    },
-   "cuts": [],
+   "cuts": [
+    {
+     "at": {
+      "line": "pilot_s01_l007",
+      "edge": "start",
+      "offset": 76
+     },
+     "camera": {
+      "from": "close",
+      "to": "close",
+      "move": "push_in",
+      "focus": {
+       "x": 1420,
+       "y": 1020,
+       "h": 330
+      },
+      "toFocus": {
+       "x": 1440,
+       "y": 1035,
+       "h": 270
+      }
+     }
+    },
+    {
+     "at": {
+      "line": "pilot_s01_l007",
+      "edge": "start",
+      "offset": 122
+     },
+     "camera": {
+      "from": "medium",
+      "move": "static",
+      "focus": {
+       "x": 1760,
+       "y": 700,
+       "h": 790
+      }
+     }
+    }
+   ],
    "transition": "cut",
    "transitionFrames": 12,
    "fadeOut": 0,
@@ -1022,7 +1171,20 @@
       }
      ],
      "anchor": "futat_desk",
-     "beats": []
+     "beats": [
+      {
+       "at": {
+        "line": "pilot_s01_l007",
+        "edge": "start",
+        "offset": 98
+       },
+       "emotion": "surprised",
+       "lookAt": {
+        "x": 1,
+        "y": 0.6
+       }
+      }
+     ]
     }
    ],
    "props": [
@@ -1057,11 +1219,23 @@
    "music": "studio_bed",
    "leadFrames": 0,
    "gapFrames": 5,
-   "padFrames": 12,
+   "padFrames": 22,
    "allowSilence": false,
    "allowBlack": false,
+   "captionBreaks": {
+    "pilot_s01_l007": [
+     [
+      4,
+      61
+     ],
+     [
+      5,
+      77
+     ]
+    ]
+   },
    "from": 938,
-   "durationInFrames": 134
+   "durationInFrames": 144
   },
   {
    "id": "pilot_s01_sh08",
@@ -1073,9 +1247,9 @@
     "from": "close",
     "move": "static",
     "focus": {
-     "x": 1270,
-     "y": 810,
-     "h": 670
+     "x": 1200,
+     "y": 841,
+     "h": 760
     }
    },
    "cuts": [
@@ -1091,13 +1265,13 @@
       "move": "push_in",
       "focus": {
        "x": 1580,
-       "y": 790,
-       "h": 990
+       "y": 785,
+       "h": 985
       },
       "toFocus": {
-       "x": 1570,
-       "y": 765,
-       "h": 910
+       "x": 1575,
+       "y": 778,
+       "h": 955
       }
      }
     }
@@ -1212,7 +1386,7 @@
    "lines": [
     {
      "id": "pilot_s01_l008",
-     "from": 1076,
+     "from": 1086,
      "durationInFrames": 143,
      "character": "tala",
      "text": "هذا جوربي! تصحيح عاجل! الجبل بريء، وأنا المتسرّعة!",
@@ -1244,7 +1418,23 @@
    "padFrames": 10,
    "allowSilence": false,
    "allowBlack": false,
-   "from": 1072,
+   "captionBreaks": {
+    "pilot_s01_l008": [
+     [
+      2,
+      26
+     ],
+     [
+      4,
+      69
+     ],
+     [
+      6,
+      102
+     ]
+    ]
+   },
+   "from": 1082,
    "durationInFrames": 157
   },
   {
@@ -1330,7 +1520,7 @@
    "lines": [
     {
      "id": "pilot_s01_l009",
-     "from": 1229,
+     "from": 1239,
      "durationInFrames": 127,
      "character": "futat",
      "text": "خذوا الجورب، واتركوا لي هيبتي! فقرني العظيم يشعر بالبرد!",
@@ -1357,7 +1547,19 @@
    "padFrames": 14,
    "allowSilence": false,
    "allowBlack": false,
-   "from": 1229,
+   "captionBreaks": {
+    "pilot_s01_l009": [
+     [
+      2,
+      25
+     ],
+     [
+      5,
+      62
+     ]
+    ]
+   },
+   "from": 1239,
    "durationInFrames": 141
   },
   {
@@ -1372,13 +1574,13 @@
     "move": "push_in",
     "focus": {
      "x": 1190,
-     "y": 850,
-     "h": 740
+     "y": 845,
+     "h": 765
     },
     "toFocus": {
-     "x": 1200,
-     "y": 840,
-     "h": 680
+     "x": 1185,
+     "y": 842,
+     "h": 745
     },
     "frames": 86
    },
@@ -1416,6 +1618,7 @@
      "hold": "sock",
      "anchor": "nuwayr_desk",
      "dx": -50,
+     "warm": 20,
      "beats": [
       {
        "at": {
@@ -1431,9 +1634,6 @@
         "edge": "end",
         "offset": 6
        },
-       "motion": "idle",
-       "emotion": "surprised",
-       "flip": true,
        "lookAt": "window"
       }
      ]
@@ -1512,7 +1712,7 @@
    "lines": [
     {
      "id": "pilot_s01_l010",
-     "from": 1370,
+     "from": 1380,
      "durationInFrames": 88,
      "character": "nuwayr",
      "text": "لحظة... هذا جورب من اثنين. أين الثاني؟",
@@ -1539,7 +1739,19 @@
    "padFrames": 26,
    "allowSilence": false,
    "allowBlack": false,
-   "from": 1370,
+   "captionBreaks": {
+    "pilot_s01_l010": [
+     [
+      1,
+      18
+     ],
+     [
+      5,
+      63
+     ]
+    ]
+   },
+   "from": 1380,
    "durationInFrames": 114
   },
   {
@@ -1634,7 +1846,7 @@
    "lines": [
     {
      "id": "pilot_s01_l011",
-     "from": 1484,
+     "from": 1494,
      "durationInFrames": 130,
      "character": "futat",
      "text": "لستُ أنا! اسألوا الجبل... بهدوء من فضلكم!",
@@ -1651,7 +1863,19 @@
    "padFrames": 6,
    "allowSilence": false,
    "allowBlack": false,
-   "from": 1484,
+   "captionBreaks": {
+    "pilot_s01_l011": [
+     [
+      2,
+      34
+     ],
+     [
+      4,
+      77
+     ]
+    ]
+   },
+   "from": 1494,
    "durationInFrames": 136
   },
   {
@@ -1703,7 +1927,8 @@
    "padFrames": 84,
    "allowSilence": true,
    "allowBlack": false,
-   "from": 1620,
+   "captionBreaks": {},
+   "from": 1630,
    "durationInFrames": 84
   }
  ]

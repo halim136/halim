@@ -33,14 +33,14 @@
      "to": "close",
      "move": "push_in",
      "focus": {
-      "x": 1430,
-      "y": 810,
-      "h": 570
+      "x": 1450,
+      "y": 725,
+      "h": 480
      },
      "toFocus": {
-      "x": 1445,
-      "y": 790,
-      "h": 500
+      "x": 1470,
+      "y": 712,
+      "h": 440
      }
     }
    }
@@ -129,7 +129,19 @@
   ],
   "lines": [
    "pilot_s01_l001"
-  ]
+  ],
+  "captionBreaks": {
+   "pilot_s01_l001": [
+    [
+     2,
+     33
+    ],
+    [
+     5,
+     97
+    ]
+   ]
+  }
  },
  {
   "id": "pilot_s01_sh02",
@@ -143,13 +155,13 @@
    "move": "push_in",
    "focus": {
     "x": 1190,
-    "y": 850,
-    "h": 740
+    "y": 845,
+    "h": 775
    },
    "toFocus": {
-    "x": 1200,
-    "y": 830,
-    "h": 640
+    "x": 1185,
+    "y": 842,
+    "h": 745
    }
   },
   "characters": [
@@ -167,13 +179,13 @@
       "motion": "count_fingers",
       "params": {
        "count": 4,
-       "tempo": 1.2
+       "every": 12
       }
      },
      {
       "at": {
        "line": "pilot_s01_l002",
-       "offset": 110
+       "offset": 116
       },
       "motion": "shrug"
      }
@@ -189,7 +201,23 @@
     "id": "tala",
     "anchor": "tala_mic",
     "emotion": "surprised",
-    "flip": true
+    "flip": true,
+    "beats": [
+     {
+      "at": {
+       "line": "pilot_s01_l002",
+       "offset": 44
+      },
+      "emotion": "thinking"
+     },
+     {
+      "at": {
+       "line": "pilot_s01_l002",
+       "offset": 118
+      },
+      "emotion": "surprised"
+     }
+    ]
    },
    {
     "id": "futat",
@@ -212,34 +240,57 @@
     "id": "tick",
     "at": {
      "line": "pilot_s01_l002",
-     "offset": 34
+     "offset": 40
     }
    },
    {
     "id": "tick",
     "at": {
      "line": "pilot_s01_l002",
-     "offset": 46
+     "offset": 52
     }
    },
    {
     "id": "tick",
     "at": {
      "line": "pilot_s01_l002",
-     "offset": 58
+     "offset": 64
+    }
+   },
+   {
+    "id": "tick",
+    "at": {
+     "line": "pilot_s01_l002",
+     "offset": 76
     }
    },
    {
     "id": "pop",
     "at": {
      "line": "pilot_s01_l002",
-     "offset": 112
+     "offset": 122
     }
    }
   ],
   "lines": [
    "pilot_s01_l002"
-  ]
+  ],
+  "captionBreaks": {
+   "pilot_s01_l002": [
+    [
+     1,
+     18
+    ],
+    [
+     5,
+     94
+    ],
+    [
+     6,
+     120
+    ]
+   ]
+  }
  },
  {
   "id": "pilot_s01_sh03",
@@ -257,9 +308,9 @@
     "h": 1000
    },
    "toFocus": {
-    "x": 1890,
-    "y": 660,
-    "h": 700
+    "x": 1900,
+    "y": 690,
+    "h": 790
    }
   },
   "characters": [
@@ -319,7 +370,19 @@
   ],
   "lines": [
    "pilot_s01_l003"
-  ]
+  ],
+  "captionBreaks": {
+   "pilot_s01_l003": [
+    [
+     3,
+     37
+    ],
+    [
+     6,
+     89
+    ]
+   ]
+  }
  },
  {
   "id": "pilot_s01_sh04",
@@ -440,7 +503,23 @@
   ],
   "lines": [
    "pilot_s01_l004"
-  ]
+  ],
+  "captionBreaks": {
+   "pilot_s01_l004": [
+    [
+     1,
+     17
+    ],
+    [
+     3,
+     63
+    ],
+    [
+     5,
+     118
+    ]
+   ]
+  }
  },
  {
   "id": "pilot_s01_sh05",
@@ -453,14 +532,14 @@
    "to": "two_shot",
    "move": "push_in",
    "focus": {
-    "x": 1240,
-    "y": 830,
-    "h": 700
+    "x": 1190,
+    "y": 845,
+    "h": 775
    },
    "toFocus": {
-    "x": 1250,
-    "y": 825,
-    "h": 650
+    "x": 1185,
+    "y": 842,
+    "h": 745
    }
   },
   "characters": [
@@ -481,7 +560,7 @@
       "motion": "count_fingers",
       "params": {
        "count": 4,
-       "tempo": 1.3
+       "every": 12
       }
      }
     ]
@@ -534,14 +613,7 @@
     "id": "tick",
     "at": {
      "line": "pilot_s01_l005",
-     "offset": 80
-    }
-   },
-   {
-    "id": "tick",
-    "at": {
-     "line": "pilot_s01_l005",
-     "offset": 90
+     "offset": 88
     }
    },
    {
@@ -555,13 +627,32 @@
     "id": "tick",
     "at": {
      "line": "pilot_s01_l005",
-     "offset": 110
+     "offset": 112
+    }
+   },
+   {
+    "id": "tick",
+    "at": {
+     "line": "pilot_s01_l005",
+     "offset": 124
     }
    }
   ],
   "lines": [
    "pilot_s01_l005"
-  ]
+  ],
+  "captionBreaks": {
+   "pilot_s01_l005": [
+    [
+     1,
+     20
+    ],
+    [
+     5,
+     77
+    ]
+   ]
+  }
  },
  {
   "id": "pilot_s01_sh06",
@@ -679,13 +770,29 @@
   ],
   "lines": [
    "pilot_s01_l006"
-  ]
+  ],
+  "captionBreaks": {
+   "pilot_s01_l006": [
+    [
+     1,
+     28
+    ],
+    [
+     4,
+     68
+    ],
+    [
+     7,
+     101
+    ]
+   ]
+  }
  },
  {
   "id": "pilot_s01_sh07",
   "scene": 1,
   "background": "radio_studio",
-  "padFrames": 12,
+  "padFrames": 22,
   "music": "studio_bed",
   "camera": {
    "from": "medium",
@@ -693,13 +800,13 @@
    "move": "push_in",
    "focus": {
     "x": 1740,
-    "y": 800,
-    "h": 1000
+    "y": 790,
+    "h": 985
    },
    "toFocus": {
-    "x": 1840,
-    "y": 690,
-    "h": 760
+    "x": 1710,
+    "y": 785,
+    "h": 955
    }
   },
   "characters": [
@@ -756,6 +863,19 @@
       "slot": "horn",
       "prop": "sock"
      }
+    ],
+    "beats": [
+     {
+      "at": {
+       "line": "pilot_s01_l007",
+       "offset": 98
+      },
+      "emotion": "surprised",
+      "lookAt": {
+       "x": 1,
+       "y": 0.6
+      }
+     }
     ]
    }
   ],
@@ -773,6 +893,56 @@
   ],
   "lines": [
    "pilot_s01_l007"
+  ],
+  "captionBreaks": {
+   "pilot_s01_l007": [
+    [
+     4,
+     61
+    ],
+    [
+     5,
+     77
+    ]
+   ]
+  },
+  "cuts": [
+   {
+    "at": {
+     "line": "pilot_s01_l007",
+     "offset": 76
+    },
+    "camera": {
+     "from": "close",
+     "to": "close",
+     "move": "push_in",
+     "focus": {
+      "x": 1420,
+      "y": 1020,
+      "h": 330
+     },
+     "toFocus": {
+      "x": 1440,
+      "y": 1035,
+      "h": 270
+     }
+    }
+   },
+   {
+    "at": {
+     "line": "pilot_s01_l007",
+     "offset": 122
+    },
+    "camera": {
+     "from": "medium",
+     "move": "static",
+     "focus": {
+      "x": 1760,
+      "y": 700,
+      "h": 790
+     }
+    }
+   }
   ]
  },
  {
@@ -786,9 +956,9 @@
    "from": "close",
    "move": "static",
    "focus": {
-    "x": 1270,
-    "y": 810,
-    "h": 670
+    "x": 1200,
+    "y": 841,
+    "h": 760
    }
   },
   "cuts": [
@@ -803,13 +973,13 @@
      "move": "push_in",
      "focus": {
       "x": 1580,
-      "y": 790,
-      "h": 990
+      "y": 785,
+      "h": 985
      },
      "toFocus": {
-      "x": 1570,
-      "y": 765,
-      "h": 910
+      "x": 1575,
+      "y": 778,
+      "h": 955
      }
     }
    }
@@ -919,7 +1089,23 @@
   ],
   "lines": [
    "pilot_s01_l008"
-  ]
+  ],
+  "captionBreaks": {
+   "pilot_s01_l008": [
+    [
+     2,
+     26
+    ],
+    [
+     4,
+     69
+    ],
+    [
+     6,
+     102
+    ]
+   ]
+  }
  },
  {
   "id": "pilot_s01_sh09",
@@ -997,7 +1183,19 @@
   ],
   "lines": [
    "pilot_s01_l009"
-  ]
+  ],
+  "captionBreaks": {
+   "pilot_s01_l009": [
+    [
+     2,
+     25
+    ],
+    [
+     5,
+     62
+    ]
+   ]
+  }
  },
  {
   "id": "pilot_s01_sh10",
@@ -1011,13 +1209,13 @@
    "move": "push_in",
    "focus": {
     "x": 1190,
-    "y": 850,
-    "h": 740
+    "y": 845,
+    "h": 765
    },
    "toFocus": {
-    "x": 1200,
-    "y": 840,
-    "h": 680
+    "x": 1185,
+    "y": 842,
+    "h": 745
    },
    "frames": 86
   },
@@ -1060,17 +1258,15 @@
        "edge": "end",
        "offset": 6
       },
-      "flip": true,
-      "lookAt": "window",
-      "emotion": "surprised",
-      "motion": "idle"
+      "lookAt": "window"
      }
     ],
     "params": {
      "aim": -6,
      "hand": "R"
     },
-    "dx": -50
+    "dx": -50,
+    "warm": 20
    },
    {
     "id": "salwan",
@@ -1146,7 +1342,19 @@
   ],
   "lines": [
    "pilot_s01_l010"
-  ]
+  ],
+  "captionBreaks": {
+   "pilot_s01_l010": [
+    [
+     1,
+     18
+    ],
+    [
+     5,
+     63
+    ]
+   ]
+  }
  },
  {
   "id": "pilot_s01_sh11",
@@ -1222,7 +1430,19 @@
   ],
   "lines": [
    "pilot_s01_l011"
-  ]
+  ],
+  "captionBreaks": {
+   "pilot_s01_l011": [
+    [
+     2,
+     34
+    ],
+    [
+     4,
+     77
+    ]
+   ]
+  }
  },
  {
   "id": "pilot_s01_sh12",

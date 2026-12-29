@@ -2,7 +2,7 @@
 import type {FC} from 'react';
 import {CHARACTERS} from '../characters';
 import type {CharacterId} from '../characters';
-import {splitCaption} from './captions-split';
+import {cardsAt} from './captions-split';
 import {FONT} from './font';
 import {HEIGHT, WIDTH} from './schema';
 import type {TimelineShot} from './schema';
@@ -20,7 +20,7 @@ export const Captions: FC<{shot: TimelineShot; frame: number; showNames: boolean
   });
   if (i < 0) return null;
   const line = shot.lines[i];
-  const cards = splitCaption(line.text);
+  const cards = cardsAt(line.text, shot.captionBreaks[line.id], line.durationInFrames);
   const u = Math.min(0.9999, (frame - (line.from - shot.from)) / line.durationInFrames);
   const k = Math.max(0, cards.findIndex((c) => u >= c.from && u < c.to));
   return (

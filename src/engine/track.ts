@@ -105,7 +105,7 @@ export const buildTrack = (shot: TimelineShot, c: ShotCharacter, bg: BackgroundD
   if (c.enter) {
     const m = makeMove(id, edge(c.enter.side), base, c.enter.motion, c.enter.at === undefined ? 0 : resolveAt(c.enter.at, shot), c.enter.frames);
     travel(m, c.motion, c.params);
-  } else addMotion(0, c.motion, c.params);
+  } else addMotion(-(c.warm ?? 0), c.motion, c.params);
 
   const beats = c.beats.map((b) => ({b, f: resolveAt(b.at, shot)})).sort((p, q) => p.f - q.f);
   for (const {b, f} of beats) {
@@ -348,7 +348,7 @@ export const characterAt = (t: Track, rawFrame: number, all: Track[], bg: Backgr
   const sec = line ? (f + 1 - (line.from - t.shot.from)) / FPS : 0;
   return {
     id: t.id, place: placeAt(t, f), view, flip, emotion: emotionOf(t, f), mouth: line ? mouthAt(lipsync[line.id], sec) : 'X',
-    pose: solve(rig, out, cup), blink: blinkAt(t, f), lookAt: local, cup, hold: s.hold, attachments: s.attachments,
+    pose: holds(s) ? {...solve(rig, out, cup), handShapeR: 'fist'} : solve(rig, out, cup), blink: blinkAt(t, f), lookAt: local, cup, hold: s.hold, attachments: s.attachments,
     speaking: line !== undefined, motion: motion.name, sway,
   };
 };

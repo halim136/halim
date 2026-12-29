@@ -50,3 +50,15 @@ export const splitCaption = (text: string): Card[] => {
     return {lines: c, from, to: i === cards.length - 1 ? 1 : t / sum};
   });
 };
+
+/** بطاقات بتوقيت يدوي: كل فاصل يبدأ بطاقة عند كلمة وإطار محددين. */
+export const cardsAt = (text: string, breaks: readonly (readonly [number, number])[] | undefined, frames: number): Card[] => {
+  if (!breaks?.length) return splitCaption(text);
+  const words = text.trim().split(/\s+/);
+  const starts = [[0, 0], ...breaks] as const;
+  return starts.flatMap(([w, f], i) => {
+    const [w1, f1] = starts[i + 1] ?? [words.length, frames];
+    const [a, b] = [Math.min(1, f / frames), i === starts.length - 1 ? 1 : Math.min(1, f1 / frames)];
+    return splitCaption(words.slice(w, w1).join(' ')).map((c) => ({lines: c.lines, from: a + (b - a) * c.from, to: a + (b - a) * c.to}));
+  });
+};

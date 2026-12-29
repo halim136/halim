@@ -111,6 +111,8 @@ export const shotCharacter = z.strictObject({
   view: view.default('three_quarter'),
   /** طبقة الوقوف. الافتراضي من anchor، وإلا front. */
   plane: z.enum(['back', 'front']).optional(),
+  /** إطارات تسبق أول اللقطة، فتبدأ الحركة الأولى وهي مستقرة لا من وضع الوقوف. */
+  warm: frames.optional(),
   enter: travel.optional(),
   exit: travel.optional(),
   beats: z.array(beatSchema).default([]),
@@ -182,12 +184,18 @@ export const shotSchema = z.strictObject({
   /** صمت أو سواد مقصود، فلا يعدّه qa خطأ. */
   allowSilence: z.boolean().default(false),
   allowBlack: z.boolean().default(false),
+  /** بطاقات الترجمة يدوياً: لكل جملة [رقم أول كلمة في البطاقة، إطار ظهورها من أول الجملة]. تمنع كشف النكتة قبل نطقها. */
+  captionBreaks: z.record(id, z.array(z.tuple([z.number().int().min(1), z.number().int().min(1)])).min(1)).default({}),
   note: z.string().optional(),
 }).superRefine((s, ctx) => {
   const seen = new Set<string>();
   for (const c of s.characters) {
     if (seen.has(c.id)) ctx.addIssue({code: 'custom', message: `الشخصية ${c.id} مكررة في اللقطة`, path: ['characters']});
     seen.add(c.id);
+  }
+  for (const [line, breaks] of Object.entries(s.captionBreaks)) {
+    if (!s.lines.includes(line)) ctx.addIssue({code: 'custom', message: `captionBreaks: الجملة ${line} ليست في اللقطة`, path: ['captionBreaks']});
+    if (breaks.some((b, i) => i > 0 && (b[0] <= breaks[i - 1][0] || b[1] <= breaks[i - 1][1]))) ctx.addIssue({code: 'custom', message: `captionBreaks ${line}: الكلمات والإطارات تتصاعد`, path: ['captionBreaks']});
   }
   if (s.lines.length === 0 && s.leadFrames + s.padFrames < 12) ctx.addIssue({code: 'custom', message: 'لقطة بلا جمل: اجعل leadFrames + padFrames ‏12 إطاراً على الأقل', path: ['padFrames']});
 });

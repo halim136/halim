@@ -592,7 +592,7 @@ const count_fingers: Fn = (c) => {
   const on = overshoot(c.t / 9, 1);
   const i = clamp(Math.floor((c.t - 8) / every), 0, n - 1);
   const u = c.t - 8 - i * every;
-  const tap = c.t > 8 && c.t < 8 + n * every ? kf(u, [[0, 0], [3, -1], [6, 1, 'in'], [10, 0]]) : 0;
+  const tap = c.t > 8 && c.t < 8 + n * every ? kf(u, [[0, 0], [3, 1.6], [6, -0.5, 'in'], [10, 0]]) : 0;
   if (c.id === 'futat' || c.cup) {
     // كف واحدة تنقر في الهواء مع كل رقم.
     const a = P(c, side, 'palmMid');
@@ -605,10 +605,10 @@ const count_fingers: Fn = (c) => {
     const cx = c.rig.front ? 36 * m : 92;
     const cy = ch[1] + 176;
     setArm(s, o, mixArm(REST0, armTo(c.rig, o, [cx, cy], c.rig.front ? (o === 'R' ? 1 : -1) : 1, c.rig.front ? -14 * m : 0), on), 'open');
-    const px = cx - m * (52 - i * 7) ;
-    setArm(s, side, mixArm(REST0, armTo(c.rig, side, [px - (c.rig.front ? m * 20 : 18), cy - 34 - tap * 13 + i * 3], c.rig.front ? (side === 'R' ? 1 : -1) : 1, c.rig.front ? 0 : -8), on), 'point');
+    const px = cx - m * (58 - i * 16) ;
+    setArm(s, side, mixArm(REST0, armTo(c.rig, side, [px - (c.rig.front ? m * 20 : 18), cy - 34 - tap * 24 + i * 9], c.rig.front ? (side === 'R' ? 1 : -1) : 1, c.rig.front ? 0 : -8), on), 'point');
   }
-  s.head = (c.rig.front ? 3 : 4) * on + 2.2 * tap;
+  s.head = (c.rig.front ? 3 : 4) * on - 3 * tap;
   s.torso = c.rig.front ? 0 : 1.5 * on;
   return breathe(c, s, 0.5);
 };
