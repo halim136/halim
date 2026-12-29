@@ -1,12 +1,12 @@
 {
   "phase": "foundation",
-  "stage": "character_sheet",
+  "stage": "gate2_characters",
   "stages": {
     "environment_and_scaffold": "done",
     "gate1_concept": "approved",
     "bible_and_season": "done",
-    "character_sheet": "in_progress",
-    "gate2_characters": "pending",
+    "character_sheet": "done",
+    "gate2_characters": "awaiting_approval",
     "engine_and_pilot": "pending",
     "gate3_pilot": "pending"
   },
