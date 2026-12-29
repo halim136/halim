@@ -5,7 +5,7 @@ import type {FaceLayout} from '../_rig/face';
 import {Turn} from '../_rig/core';
 import {palette} from '../palette';
 import type {Pt, PuppetProps, View} from '../types';
-import {Fold, Part} from './paint';
+import {Fold, Part} from '../_rig/paint';
 
 const P = palette.tala;
 

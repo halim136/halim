@@ -1,6 +1,6 @@
-/** أدوات رسم تالة: قطعة بتدرج هادئ ولمعة، وخط خارجي يثخن في جهة الظل. */
+/** أدوات الرسم الغني المشتركة: قطعة بتدرج هادئ ولمعة، وخط خارجي يثخن في جهة الظل. */
 import type {FC, ReactNode} from 'react';
-import {Clip, hashId} from '../_rig/core';
+import {Clip, hashId} from './core';
 import type {RichTone} from '../palette';
 
 type Dir = 'down' | 'right';

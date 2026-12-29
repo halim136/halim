@@ -9,9 +9,9 @@ import type {FC, ReactNode} from 'react';
 import {ang, Clip, isRaised, Joint, Root, Turn} from '../_rig/core';
 import {palette} from '../palette';
 import type {CharacterDef, Pivots, Pose, PuppetProps, View} from '../types';
-import {TalaHand} from './hand';
+import {RichHand} from '../_rig/rich-hand';
 import {HeadBack, HeadFront} from './head';
-import {Fold, Ink, Part, Ribbon} from './paint';
+import {Fold, Ink, Part, Ribbon} from '../_rig/paint';
 
 const P = palette.tala;
 const bones = {upperArm: 116, lowerArm: 104, upperLeg: 132, lowerLeg: 150};
@@ -471,9 +471,9 @@ const Arm: FC<{side: 'L' | 'R'; view: View; pose: Pose; over?: boolean}> = ({sid
   return (
     <Joint x={at[0]} y={at[1]} a={a1}>
       <Joint x={0} y={bones.upperArm} a={a2}>
-        <Joint x={0} y={bones.lowerArm} a={a3}><TalaHand c={P.skin} shape={shape} thumb={thumb} pass="line" /></Joint>
+        <Joint x={0} y={bones.lowerArm} a={a3}><RichHand c={P.skin} shape={shape} thumb={thumb} pass="line" /></Joint>
         {mir(m < 0, <Part d={FOREARM} c={P.skin} g={false} shade="M 30 -20 L 30 120 L 5 120 C 8 70 12 40 8 20 L -30 22 L -30 -20 Z" />)}
-        <Joint x={0} y={bones.lowerArm} a={a3}><TalaHand c={P.skin} shape={shape} thumb={thumb} pass="fill" /></Joint>
+        <Joint x={0} y={bones.lowerArm} a={a3}><RichHand c={P.skin} shape={shape} thumb={thumb} pass="fill" /></Joint>
       </Joint>
       {over ? <Clip d="M -200 40 L 200 40 L 200 500 L -200 500 Z">{sleeve}</Clip> : sleeve}
       <Joint x={0} y={bones.upperArm} a={a2 * 0.36}>

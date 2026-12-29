@@ -1,4 +1,4 @@
-/** كف تالة: أربع أصابع نحيلة وإبهام. الأصل عند الرسغ، الأصابع نحو +y والإبهام نحو +x. */
+/** الكف الغنية المشتركة: أربع أصابع نحيلة وإبهام. الأصل عند الرسغ، الأصابع نحو +y والإبهام نحو +x. */
 import type {FC} from 'react';
 import type {RichTone} from '../palette';
 import type {HandShape} from '../types';
@@ -54,7 +54,7 @@ const ART: Record<HandShape, Art> = {
 
 const cap = {fill: 'none', strokeLinecap: 'round', strokeLinejoin: 'round'} as const;
 
-export const TalaHand: FC<{c: RichTone; shape?: HandShape; thumb?: 1 | -1; pass: 'line' | 'fill'}> = ({c, shape = 'relaxed', thumb = 1, pass}) => {
+export const RichHand: FC<{c: RichTone; shape?: HandShape; thumb?: 1 | -1; pass: 'line' | 'fill'}> = ({c, shape = 'relaxed', thumb = 1, pass}) => {
   const a = ART[shape];
   const ink = 7;
   return (
