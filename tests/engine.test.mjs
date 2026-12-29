@@ -111,8 +111,9 @@ test("حجم الوهموش يتغير بنعومة وتأطيره من حجمه
   assert.equal(at(0).vest, true);
   assert.equal(at(40).size, 2);
   for (let f = 2; f <= 40; f += 2) assert.ok(at(f).size > 0 && at(f).size - at(f - 2).size < 0.6, `إطار ${f}`);
+  const small = one({ camera: { from: "medium", focus: "baqbaq" }, characters: [{ id: "baqbaq", anchor: "a", size: 0.3 }] });
   const big = one({ camera: { from: "medium", focus: "baqbaq" }, characters: [{ id: "baqbaq", anchor: "a", size: 2 }] });
-  assert.ok(E.cameraAt(big, 0, tracksOf(big), BG).view.h > E.cameraAt(s, 0, tr, BG).view.h, "الإطار أوسع للوهموش الأكبر");
+  assert.ok(E.cameraAt(big, 0, tracksOf(big), BG).view.h > E.cameraAt(small, 0, tracksOf(small), BG).view.h, "الإطار أوسع للوهموش الأكبر");
 });
 
 test("الفم من Rhubarb عند الكلام وX عند الصمت", () => {
