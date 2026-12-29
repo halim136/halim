@@ -1,0 +1,51 @@
+{
+  "model": "openbmb/VoxCPM2",
+  "characters": {
+    "tala": {
+      "design": "An 11-year-old girl, bright clear childlike voice, energetic, excited like a young news reporter, clear Modern Standard Arabic",
+      "text": "خَبَرٌ عَاجِل! أَنَا تَالَة، وَهَذَا أَجْمَلُ صَبَاحٍ فِي بَلْدَتِنَا!",
+      "seeds": [
+        11,
+        23
+      ],
+      "chosen": 11
+    },
+    "nuwayr": {
+      "design": "A shy 10-year-old boy, soft childlike voice, calm, careful and precise, slightly slow, clear Modern Standard Arabic",
+      "text": "لَحْظَة... أَنَا نُوَيْر، وَأُحِبُّ أَنْ أَقِيسَ كُلَّ شَيْءٍ بِهُدُوء.",
+      "seeds": [
+        31,
+        47
+      ],
+      "chosen": 31
+    },
+    "salwan": {
+      "design": "A 60-year-old woman, warm deep mature voice, dignified veteran radio announcer, gentle humor, measured pace, clear Modern Standard Arabic",
+      "text": "هُنَا إِذَاعَةُ رَجْع. مَعَكُمُ الْعَمَّةُ سَلْوَان، وَفِنْجَانُ الشَّايِ سَاخِن.",
+      "seeds": [
+        53,
+        67
+      ],
+      "chosen": 67
+    },
+    "futat": {
+      "design": "A tiny cartoon creature, very high-pitched squeaky thin voice, pompous and theatrical, giving a grand villain speech, comedic, clear Modern Standard Arabic",
+      "text": "اِرْتَجِفُوا أَمَامِي! أَنَا الْعَظِيم! أَنَا الْكَبِير! أَنَا فُتَات!",
+      "seeds": [
+        71,
+        89
+      ],
+      "chosen": 71
+    }
+  },
+  "emotionStyles": {
+    "neutral": "calm, natural",
+    "happy": "cheerful, lively",
+    "sad": "sulky, sad",
+    "angry": "loud, theatrical, commanding",
+    "surprised": "astonished, quick",
+    "scared": "nervous, whispering",
+    "thinking": "thoughtful, slower",
+    "laughing": "amused, almost laughing"
+  }
+}

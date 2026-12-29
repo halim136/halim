@@ -1,0 +1,6 @@
+# Python 3.12. على Windows مع بطاقة NVIDIA ثبّت torch من فهرس CUDA الرسمي أولاً
+voxcpm==2.0.3
+torch==2.8.0
+torchaudio==2.8.0
+torchcodec<0.8
+soundfile
