@@ -1,4 +1,4 @@
-import type {FC} from 'react';
+import type {FC, ReactNode} from 'react';
 
 export const VIEWS = ['front', 'three_quarter', 'side'] as const;
 export type View = (typeof VIEWS)[number];
@@ -47,6 +47,16 @@ export type Pose = {
   handShapeR?: HandShape;
 };
 
+/** نقطة تعليق: قرن فتات، أو الكف اليمنى لبقية الشخصيات. */
+export type AttachSlot = 'horn' | 'handR';
+export type Attachment = {
+  slot: AttachSlot;
+  /** يُرسم بوحدات رسم الشخصية، والأصل (0,0) عند نقطة التعليق. */
+  node: ReactNode;
+  /** يلغي دوران الأجزاء الأم فيبقى المعلَّق رأسياً (قبل flip). */
+  upright?: boolean;
+};
+
 export type PuppetProps = {
   view?: View;
   emotion?: Emotion;
@@ -59,6 +69,8 @@ export type PuppetProps = {
   flip?: boolean;
   /** إظهار الغرض الملازم (فنجان سلوان). الافتراضي true. */
   prop?: boolean;
+  /** أغراض معلّقة بنقاط ثابتة على الدمية. */
+  attachments?: Attachment[];
 };
 
 export type Pt = readonly [number, number];

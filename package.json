@@ -5,7 +5,14 @@
   "type": "module",
   "scripts": {
     "check-env": "node scripts/check-env.mjs",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "test": "node --test tests/engine.test.mjs tests/motions.test.mjs tests/scripts.test.mjs",
+    "studio": "remotion studio src/index.ts",
+    "timeline": "node scripts/build-timeline.mjs",
+    "lipsync": "node scripts/lipsync.mjs",
+    "render": "node scripts/render.mjs",
+    "mix": "node scripts/mix.mjs",
+    "qa": "node scripts/qa.mjs"
   },
   "dependencies": {
     "@fontsource/baloo-bhaijaan-2": "6.0.1",
@@ -21,6 +28,7 @@
     "@types/node": "26.6.12",
     "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
+    "esbuild": "0.28.1",
     "typescript": "5.9.3"
   }
 }

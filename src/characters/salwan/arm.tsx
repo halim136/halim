@@ -1,10 +1,10 @@
 /** ذراع سلوان: كم عباءة واسع تتدلى حافته مع الجاذبية ويكشف بطانته، تحته كم كريمي ضيق يستر الساعد. */
 import type {FC} from 'react';
-import {Clip, isRaised, Joint} from '../_rig/core';
+import {Attached, Clip, GRIP, isRaised, Joint} from '../_rig/core';
 import {Fold, Ink, Part} from '../_rig/paint';
 import {RichHand} from '../_rig/rich-hand';
 import {palette} from '../palette';
-import type {Pose, View} from '../types';
+import type {Attachment, Pose, View} from '../types';
 import {armAngles, bones, diamond, f, flatten, motif, PIVOTS} from './geom';
 
 const P = palette.salwan;
@@ -95,7 +95,7 @@ const bell = (g: number): Bell => {
   };
 };
 
-export const Arm: FC<{side: 'L' | 'R'; view: View; pose: Pose; torso: number; cup: boolean; /** إعادة رسم الساعد وحده فوق الحجاب، والعضد تحته. */ foreOnly?: boolean}> = ({side, view, pose, torso, cup, foreOnly = false}) => {
+export const Arm: FC<{side: 'L' | 'R'; view: View; pose: Pose; torso: number; cup: boolean; /** إعادة رسم الساعد وحده فوق الحجاب، والعضد تحته. */ foreOnly?: boolean; items?: Attachment[]}> = ({side, view, pose, torso, cup, foreOnly = false, items}) => {
   const isR = side === 'R';
   const at = isR ? PIVOTS[view].shoulderR : PIVOTS[view].shoulderL;
   const [a1, a2, a3] = armAngles(side, view, pose);
@@ -132,6 +132,7 @@ export const Arm: FC<{side: 'L' | 'R'; view: View; pose: Pose; torso: number; cu
               <g transform={`translate(${f(47 * reachX)} ${f(-2 - 26 * (1 - Math.abs(reachX)))}) scale(${reachX < 0 ? 1 : -1} 1)`}><Cup /></g>
             </Joint>
           ) : null}
+          {isR && items ? <Attached items={items} slot="handR" at={GRIP} turn={g + a3} /> : null}
           <g transform="translate(0 6) scale(1.1)">
             <RichHand c={P.skin} shape={shape} thumb={thumb} pass="line" />
             <RichHand c={P.skin} shape={shape} thumb={thumb} pass="fill" />

@@ -1,5 +1,5 @@
 /** أطراف نوير. كل طرف: الخطوط أولاً ثم التعبئة فوقها، فيلتحم المرفق والركبة بلا فجوة ولا خط. */
-import type {FC} from 'react';
+import type {FC, ReactNode} from 'react';
 import {Clip, Joint} from '../_rig/core';
 import {Fold, Ink, Part} from '../_rig/paint';
 import {RichHand} from '../_rig/rich-hand';
@@ -15,7 +15,7 @@ const UPPER = 'M -20 6 C -24 32 -20 74 -15 110 A 15 15 0 0 0 15 110 C 18 76 20 3
 const LOWER = 'M -15 0 C -21 26 -20 58 -14 88 L 14 88 C 19 62 17 26 15 0 A 15 15 0 0 0 -15 0 Z';
 const CUFF = 'M -16 82 C -6 87 6 87 16 82 C 18.5 88 18.5 95 16 101 C 6 106 -6 106 -16 101 C -18.5 95 -18.5 88 -16 82 Z';
 
-export const ArmArt: FC<{a: [number, number, number]; len: [number, number]; shape?: HandShape; thumb: 1 | -1; /** يُخفي أعلى العضد حين يُرسم خلف الجذع */ over?: boolean; /** مرآة العضد للذراع التي على يمين الشاشة */ flip?: boolean}> = ({a, len, shape, thumb, over, flip}) => {
+export const ArmArt: FC<{a: [number, number, number]; len: [number, number]; shape?: HandShape; thumb: 1 | -1; /** يُخفي أعلى العضد حين يُرسم خلف الجذع */ over?: boolean; /** مرآة العضد للذراع التي على يمين الشاشة */ flip?: boolean; /** غرض في القبضة، خلف الأصابع */ held?: ReactNode}> = ({a, len, shape, thumb, over, flip, held}) => {
   const bend = Math.min(1, Math.abs(a[1]) / 60);
   const inn = a[1] < 0 ? 1 : -1;
   const upper = (
@@ -29,7 +29,7 @@ export const ArmArt: FC<{a: [number, number, number]; len: [number, number]; sha
   return (
     <>
       <Joint x={0} y={len[0]} a={a[1]}>
-        <Joint x={0} y={len[1]} a={a[2]}><RichHand c={P.skin} shape={shape} thumb={thumb} pass="line" /></Joint>
+        <Joint x={0} y={len[1]} a={a[2]}>{held}<RichHand c={P.skin} shape={shape} thumb={thumb} pass="line" /></Joint>
         <Joint x={0} y={len[1]} a={a[2]}><RichHand c={P.skin} shape={shape} thumb={thumb} pass="fill" /></Joint>
         <Ink d={LOWER} c={P.shirt.line} w={IW} />
       </Joint>

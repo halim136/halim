@@ -1,6 +1,6 @@
 import type {FC, ReactNode} from 'react';
 import type {Tone} from '../palette';
-import type {Pose, Pt} from '../types';
+import type {Attachment, AttachSlot, Pose, Pt} from '../types';
 
 /** سماكة الخط الخارجي عند ارتفاع 900 وحدة. */
 export const SW = 6;
@@ -192,6 +192,15 @@ export const reach = (at: Pt, len: readonly [number, number], a1: number, a2: nu
   const t = s(a1 + a2, len[1]);
   return [at[0] + p[0] + t[0], at[1] + p[1] + t[1]];
 };
+
+/** أغراض نقطة تعليق واحدة. turn مجموع دوران الأجزاء الأم، ويُلغى للمعلَّق الرأسي. */
+export const Attached: FC<{items?: Attachment[]; slot: AttachSlot; at: Pt; turn: number}> = ({items, slot, at, turn}) => (
+  <>
+    {items?.map((t, i) => (t.slot === slot ? <Joint key={i} x={at[0]} y={at[1]} a={t.upright ? -turn : 0}>{t.node}</Joint> : null))}
+  </>
+);
+/** مركز القبضة في إطار الرسغ. */
+export const GRIP: Pt = [0, 34];
 
 /** الجذر: إزاحة وانضغاط وانعكاس. */
 export const Root: FC<{pose: Pose; flip?: boolean; children?: ReactNode}> = ({pose, flip, children}) => {

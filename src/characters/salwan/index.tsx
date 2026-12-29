@@ -24,7 +24,7 @@ export const Salwan: FC<PuppetProps> = (props) => {
     const [a1, a2] = armAngles(s, view, pose);
     return reach(s === 'L' ? pv.shoulderL : pv.shoulderR, [bones.upperArm, bones.lowerArm], a1, a2)[1] < -690;
   };
-  const arm = (s: 'L' | 'R', foreOnly = false) => <Arm side={s} view={view} pose={pose} torso={torso} cup={s === 'R' && prop} foreOnly={foreOnly} />;
+  const arm = (s: 'L' | 'R', foreOnly = false) => <Arm side={s} view={view} pose={pose} torso={torso} cup={s === 'R' && prop} foreOnly={foreOnly} items={props.attachments} />;
   return (
     <Root pose={pose} flip={flip}>
       <Feet view={view} pose={pose} />

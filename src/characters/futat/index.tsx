@@ -5,7 +5,7 @@
  * الملفات: body (الحصاة والقرن والورق)، face (العينان والحاجبان)، hand (الكف)، paint (الخط بمقياسه).
  */
 import type {FC} from 'react';
-import {ang, Joint, Limb, Root, Turn} from '../_rig/core';
+import {ang, Attached, Joint, Limb, Root, Turn} from '../_rig/core';
 import {Fold} from '../_rig/paint';
 import {palette} from '../palette';
 import type {CharacterDef, Pivots, Pose, PuppetProps, View} from '../types';
@@ -18,13 +18,16 @@ const P = palette.futat;
 const LW = 14;
 const bones = {upperArm: 38, lowerArm: 36, upperLeg: 34, lowerLeg: 30};
 
+/** طرف القرن المعقوف حيث يُعلَّق شيء. المعلَّق أمام القرن وخلف الجسم، فلا يغطي الوجه. */
+const HORN_TIP: Record<View, [number, number]> = {front: [172, -470], three_quarter: [182, -470], side: [164, -470]};
+
 const PIVOTS: Record<View, Pivots> = {
   front: {hips: [0, -96], neck: [0, -250], shoulderL: [150, -196], shoulderR: [-148, -196], hipL: [66, -92], hipR: [-62, -92], bones},
   three_quarter: {hips: [0, -96], neck: [0, -250], shoulderL: [146, -196], shoulderR: [-104, -190], hipL: [70, -92], hipR: [-48, -92], bones},
   side: {hips: [0, -96], neck: [0, -250], shoulderL: [54, -188], shoulderR: [-30, -186], hipL: [36, -92], hipR: [-34, -92], bones},
 };
 
-const REST: Record<View, {armR: [number, number]; armL: [number, number]}> = {
+export const REST: Record<View, {armR: [number, number]; armL: [number, number]}> = {
   front: {armR: [38, -20], armL: [-38, 20]},
   three_quarter: {armR: [22, -24], armL: [-44, 12]},
   side: {armR: [10, -34], armL: [-50, -14]},
@@ -121,11 +124,16 @@ export const Futat: FC<PuppetProps> = (props) => {
       <Leg side="L" view={view} pose={pose} />
       <Leg side="R" view={view} pose={pose} />
       <Turn at={pv.hips} a={torso}>
-        <Turn at={pv.neck} a={head}><Horn view={view} /></Turn>
+        <Turn at={pv.neck} a={head}>
+          <Horn view={view} />
+          <Attached items={props.attachments} slot="horn" at={HORN_TIP[view]} turn={torso + head} />
+        </Turn>
         <Pebble view={view} />
         <BellyShine view={view} />
         <Wrap view={view} />
-        <Turn at={pv.neck} a={head}><FutatFace {...props} view={view} /></Turn>
+        <Turn at={pv.neck} a={head}>
+          <FutatFace {...props} view={view} />
+        </Turn>
         {front ? <Arm side="L" view={view} pose={pose} /> : null}
         <Arm side="R" view={view} pose={pose} />
       </Turn>

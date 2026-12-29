@@ -6,10 +6,10 @@
  * وثنية البنطال تغطي أعلى الحذاء، وطرف الكم يغطي الرسغ، والشريط يغطي أسفل الرقبة.
  */
 import type {FC} from 'react';
-import {ang, isRaised, Joint, reach, Root, Turn} from '../_rig/core';
+import {ang, Attached, GRIP, isRaised, Joint, reach, Root, Turn} from '../_rig/core';
 import {Fold} from '../_rig/paint';
 import {palette} from '../palette';
-import type {CharacterDef, Pivots, Pose, PuppetProps, View} from '../types';
+import type {Attachment, CharacterDef, Pivots, Pose, PuppetProps, View} from '../types';
 import {Neck, Torso} from './body';
 import {Head} from './head';
 import {ArmArt, LegArt} from './limbs';
@@ -26,7 +26,7 @@ const PIVOTS: Record<View, Pivots> = {
 
 type Side = 'L' | 'R';
 type Rest = {torso: number; head: number; armR: [number, number]; armL: [number, number]; legR: [number, number]; legL: [number, number]};
-const REST: Record<View, Rest> = {
+export const REST: Record<View, Rest> = {
   front: {torso: 0, head: 0, armR: [20, -17], armL: [-20, 17], legR: [3, -3], legL: [-3, 3]},
   three_quarter: {torso: 0, head: 1, armR: [6, -10], armL: [-9, -4], legR: [3, -2], legL: [-3, 1]},
   side: {torso: 1, head: 2, armR: [5, -16], armL: [-10, -14], legR: [3, 1], legL: [-5, 4]},
@@ -35,7 +35,7 @@ const REST: Record<View, Rest> = {
 const raised = (side: Side, view: View, pose: Pose): boolean =>
   view !== 'side' && isRaised(REST[view][`arm${side}`][0] + ang(pose, `upperArm${side}`), side === 'L' ? 1 : -1);
 
-const Arm: FC<{side: Side; view: View; pose: Pose; over?: boolean}> = ({side, view, pose, over}) => {
+const Arm: FC<{side: Side; view: View; pose: Pose; over?: boolean; items?: Attachment[]}> = ({side, view, pose, over, items}) => {
   const at = PIVOTS[view][`shoulder${side}`];
   const rest = REST[view][`arm${side}`];
   return (
@@ -46,6 +46,7 @@ const Arm: FC<{side: Side; view: View; pose: Pose; over?: boolean}> = ({side, vi
         shape={pose[`handShape${side}`]}
         thumb={view === 'front' && side === 'L' ? -1 : 1}
         over={over}
+        held={side === 'R' && items ? <Attached items={items} slot="handR" at={GRIP} turn={REST[view].torso + ang(pose, 'torso') + rest[0] + ang(pose, 'upperArmR') + rest[1] + ang(pose, 'lowerArmR') + ang(pose, 'handR')} /> : null}
         flip={view !== 'side' && side === 'L'}
       />
     </Joint>
@@ -95,7 +96,7 @@ export const Nuwayr: FC<PuppetProps> = (props) => {
       <Turn at={pv.hips} a={torso}>
         <TapeFly sway={sway} />
         {!front || upL ? <Arm side="L" view={view} pose={pose} /> : null}
-        {upR ? <Arm side="R" view={view} pose={pose} /> : null}
+        {upR ? <Arm side="R" view={view} pose={pose} items={props.attachments} /> : null}
       </Turn>
       <Pelvis view={view} pose={pose} />
       <Leg side="L" view={view} pose={pose} />
@@ -117,7 +118,7 @@ export const Nuwayr: FC<PuppetProps> = (props) => {
           <Head {...props} view={view} />
         </Joint>
         {front ? <Arm side="L" view={view} pose={pose} over={upL} /> : null}
-        <Arm side="R" view={view} pose={pose} over={upR} />
+        <Arm side="R" view={view} pose={pose} over={upR} items={props.attachments} />
       </Turn>
     </Root>
   );

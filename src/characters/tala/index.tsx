@@ -6,9 +6,9 @@
  * والحذاء يدور حول الكاحل ويغطي أسفل الجورب.
  */
 import type {FC, ReactNode} from 'react';
-import {ang, Clip, isRaised, Joint, Root, Turn} from '../_rig/core';
+import {ang, Attached, Clip, GRIP, isRaised, Joint, Root, Turn} from '../_rig/core';
 import {palette} from '../palette';
-import type {CharacterDef, Pivots, Pose, PuppetProps, View} from '../types';
+import type {Attachment, CharacterDef, Pivots, Pose, PuppetProps, View} from '../types';
 import {RichHand} from '../_rig/rich-hand';
 import {HeadBack, HeadFront} from './head';
 import {Fold, Ink, Part, Ribbon} from '../_rig/paint';
@@ -23,7 +23,7 @@ const PIVOTS: Record<View, Pivots> = {
 };
 
 type Rest = {torso: number; head: number; armR: [number, number]; armL: [number, number]; legR: [number, number]; legL: [number, number]};
-const REST: Record<View, Rest> = {
+export const REST: Record<View, Rest> = {
   front: {torso: 0, head: 0, armR: [23, -11], armL: [-24, 10], legR: [3, 0], legL: [-3, 0]},
   three_quarter: {torso: 2, head: -2, armR: [17, -18], armL: [-20, -4], legR: [4, 0], legL: [-5, 3]},
   side: {torso: 4, head: -3, armR: [3, -18], armL: [-5, -14], legR: [4, 2], legL: [-7, 5]},
@@ -448,7 +448,7 @@ const SLEEVE_OPEN = 'M 4 -25 C -6 -28 -17 -22 -22 -12 C -32 12 -48 48 -48 80 C -
 const CUFF = 'M -32 -15 C -14 -8 12 -8 29 -15 C 33 -6 33 6 30 14 C 12 22 -14 22 -33 14 C -36 6 -36 -6 -32 -15 Z';
 const FOREARM = 'M -15 -4 A 15 15 0 0 1 15 -4 C 18 24 13 56 11 104 L -11 104 C -12 70 -20 36 -15 -4 Z';
 
-const Arm: FC<{side: 'L' | 'R'; view: View; pose: Pose; over?: boolean}> = ({side, view, pose, over}) => {
+const Arm: FC<{side: 'L' | 'R'; view: View; pose: Pose; over?: boolean; items?: Attachment[]}> = ({side, view, pose, over, items}) => {
   const isR = side === 'R';
   const at = isR ? PIVOTS[view].shoulderR : PIVOTS[view].shoulderL;
   const rest = isR ? REST[view].armR : REST[view].armL;
@@ -471,7 +471,10 @@ const Arm: FC<{side: 'L' | 'R'; view: View; pose: Pose; over?: boolean}> = ({sid
   return (
     <Joint x={at[0]} y={at[1]} a={a1}>
       <Joint x={0} y={bones.upperArm} a={a2}>
-        <Joint x={0} y={bones.lowerArm} a={a3}><RichHand c={P.skin} shape={shape} thumb={thumb} pass="line" /></Joint>
+        <Joint x={0} y={bones.lowerArm} a={a3}>
+          {isR && items ? <Attached items={items} slot="handR" at={GRIP} turn={REST[view].torso + ang(pose, 'torso') + a1 + a2 + a3} /> : null}
+          <RichHand c={P.skin} shape={shape} thumb={thumb} pass="line" />
+        </Joint>
         {mir(m < 0, <Part d={FOREARM} c={P.skin} g={false} shade="M 30 -20 L 30 120 L 5 120 C 8 70 12 40 8 20 L -30 22 L -30 -20 Z" />)}
         <Joint x={0} y={bones.lowerArm} a={a3}><RichHand c={P.skin} shape={shape} thumb={thumb} pass="fill" /></Joint>
       </Joint>
@@ -504,7 +507,7 @@ export const Tala: FC<PuppetProps> = (props) => {
           <HeadBack view={view} sway={sway} />
         </Joint>
         {front && upL ? <Arm side="L" view={view} pose={pose} /> : null}
-        {upR ? <Arm side="R" view={view} pose={pose} /> : null}
+        {upR ? <Arm side="R" view={view} pose={pose} items={props.attachments} /> : null}
       </Turn>
       <Turn at={pv.hips} a={torso * 0.4}><Ink d={PELVIS[view]} c={P.shorts.line} /></Turn>
       <Leg side="L" view={view} pose={pose} />
@@ -520,7 +523,7 @@ export const Tala: FC<PuppetProps> = (props) => {
           <HeadFront {...props} view={view} sway={sway} />
         </Joint>
         {front ? <Arm side="L" view={view} pose={pose} over={upL} /> : null}
-        <Arm side="R" view={view} pose={pose} over={upR} />
+        <Arm side="R" view={view} pose={pose} over={upR} items={props.attachments} />
       </Turn>
     </Root>
   );
