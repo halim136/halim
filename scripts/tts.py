@@ -25,7 +25,18 @@ CAST = json.loads(CAST_PATH.read_text(encoding="utf-8"))
 def load():
     device = "cuda" if torch.cuda.is_available() else "cpu"
     # VOXCPM_DIR: مجلد النموذج المحلي، وإلا يُنزَّل من Hugging Face
-    return VoxCPM.from_pretrained(os.environ.get("VOXCPM_DIR", CAST["model"]), load_denoiser=False, optimize=False, device=device)
+    model = VoxCPM.from_pretrained(os.environ.get("VOXCPM_DIR", CAST["model"]), load_denoiser=False, optimize=False, device=device)
+    # مرجع كل صوت يُحلَّل مرة واحدة، لا مع كل جملة
+    build, cache = model.tts_model.build_prompt_cache, {}
+
+    def cached(**kw):
+        key = tuple(sorted(kw.items()))
+        if key not in cache:
+            cache[key] = build(**kw)
+        return dict(cache[key])
+
+    model.tts_model.build_prompt_cache = cached
+    return model
 
 
 def trim(wav, sr, pad=0.06, floor_db=-42):

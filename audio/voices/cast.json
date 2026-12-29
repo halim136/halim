@@ -45,7 +45,7 @@
         113,
         127
       ],
-      "chosen": null
+      "chosen": 127
     },
     "haddar": {
       "design": "A cheerful 50-year-old ferry captain, hearty warm baritone male voice, jolly and courteous, proud of his ship, clear Modern Standard Arabic",
@@ -55,7 +55,7 @@
         149,
         157
       ],
-      "chosen": null
+      "chosen": 149
     },
     "sunbula": {
       "design": "A lively 45-year-old woman baker at a busy market, loud cheerful expressive voice, talkative and excitable, clear Modern Standard Arabic",
@@ -65,7 +65,7 @@
         179,
         191
       ],
-      "chosen": null
+      "chosen": 179
     }
   },
   "emotionStyles": {
