@@ -1,6 +1,6 @@
 """توليد أصوات الشخصيات بـ VoxCPM2 (يعمل على Windows وLinux، بلا إنترنت بعد تنزيل النموذج).
 
-python scripts/tts.py design                    يصمّم مرشحي صوت كل شخصية من وصف مكتوب
+python scripts/tts.py design [character ...]    يصمّم مرشحي صوت كل شخصية من وصف مكتوب
 python scripts/tts.py lines episodes/pilot/script.json audio/raw/pilot [line_id ...]
 
 لا يُستنسخ صوت أي شخص: المرجع الصوتي لكل شخصية مولّد من الوصف في cast.json.
@@ -50,15 +50,22 @@ def say(model, text, out, seed, style=None, ref=None):
     sr = model.tts_model.sample_rate
     wav = trim(np.asarray(wav, dtype=np.float32), sr)
     out.parent.mkdir(parents=True, exist_ok=True)
-    sf.write(out, wav * (0.7 / max(1e-6, np.abs(wav).max())), sr, subtype="PCM_16")
+    part = out.with_suffix(".part")  # كتابة ثم تسمية: الانقطاع لا يترك ملفاً ناقصاً
+    sf.write(part, wav * (0.7 / max(1e-6, np.abs(wav).max())), sr, format="WAV", subtype="PCM_16")
+    part.replace(out)
     print(f"{out.name}: {len(wav) / sr:.2f}s, took {time.time() - start:.0f}s", flush=True)
 
 
 def main():
     mode = sys.argv[1] if len(sys.argv) > 1 else ""
     if mode == "design":
+        names = sys.argv[2:] or list(CAST["characters"])
+        unknown = [n for n in names if n not in CAST["characters"]]
+        if unknown:
+            sys.exit(f"cast.json: unknown characters {unknown}")
         model = load()
-        for name, c in CAST["characters"].items():
+        for name in names:
+            c = CAST["characters"][name]
             for seed in c["seeds"]:
                 say(model, c["text"], REFS / f"{name}_{seed}.wav", seed, style=c["design"])
     elif mode == "lines" and len(sys.argv) >= 4:
@@ -68,11 +75,15 @@ def main():
         for line in lines:
             if wanted and line["id"] not in wanted:
                 continue
+            out = Path(sys.argv[3]) / f"{line['id']}.wav"
+            if out.exists() and not wanted:
+                continue  # استئناف بعد انقطاع. لإعادة جملة اذكر معرّفها
             c = CAST["characters"][line["character"]]
             if c["chosen"] is None:
-                sys.exit(f"cast.json: choose a seed for {line['character']}")
+                print(f"{line['id']}: skipped, no chosen seed for {line['character']} in cast.json", flush=True)
+                continue
             seed = line.get("tts_seed", c["chosen"])
-            say(model, line["text_tts"], Path(sys.argv[3]) / f"{line['id']}.wav", seed,
+            say(model, line["text_tts"], out, seed,
                 style=line.get("tts_style", CAST["emotionStyles"][line["emotion"]]), ref=REFS / f"{line['character']}_{c['chosen']}.wav")
     else:
         sys.exit(__doc__)

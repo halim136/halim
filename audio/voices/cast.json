@@ -36,6 +36,36 @@
         89
       ],
       "chosen": 89
+    },
+    "baqbaq": {
+      "design": "A big gentle cartoon stone creature, deep slow mournful voice, very polite, worried and gloomy in a funny way, clear Modern Standard Arabic",
+      "text": "أَنَا بَقْبَاق. وُلِدْتُ الْآنْ، وَأَنَا قَلِقٌ جِدًّا. مَسْأَلَةُ وَقْتْ.",
+      "seeds": [
+        101,
+        113,
+        127
+      ],
+      "chosen": null
+    },
+    "haddar": {
+      "design": "A cheerful 50-year-old ferry captain, hearty warm baritone male voice, jolly and courteous, proud of his ship, clear Modern Standard Arabic",
+      "text": "صَبَاحُ الْخَيْرِ يَا سَيِّدَتِي الْعَبَّارَة! السُّتْرَاتُ الْمُقْفَلَةُ أَوَّلًا، ثُمَّ الْكَلَامْ.",
+      "seeds": [
+        131,
+        149,
+        157
+      ],
+      "chosen": null
+    },
+    "sunbula": {
+      "design": "A lively 45-year-old woman baker at a busy market, loud cheerful expressive voice, talkative and excitable, clear Modern Standard Arabic",
+      "text": "خُبْزٌ سَاخِنْ! أَنَا الْخَالَةُ سُنْبُلَة، وَالْخَبَرُ عِنْدِي سَاخِنٌ مِثْلُ الرَّغِيفْ!",
+      "seeds": [
+        163,
+        179,
+        191
+      ],
+      "chosen": null
     }
   },
   "emotionStyles": {
