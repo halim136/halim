@@ -30,7 +30,7 @@ export const placeOf = (bg: BackgroundDef, p: PlaceRef, prev?: Place): Place => 
 
 type Move = {f0: number; f1: number; a: Place; b: Place; kind: TravelMotion; stride: number; hops: number};
 type MotionSeg = {f: number; name: MotionName; params: MotionParams; seed: string; move?: Move};
-type StateSeg = {f: number; emotion?: Emotion; view: View; flip?: boolean; lookAt: LookAt; hold: string | null; attachments: AttachmentRef[]; cup: boolean; vest: boolean; size: number};
+type StateSeg = {f: number; emotion?: Emotion; view: View; flip?: boolean; lookAt: LookAt; hold: string | null; attachments: AttachmentRef[]; cup: boolean; vest: boolean; asleep: boolean; size: number};
 export type Track = {
   id: CharacterId; shot: TimelineShot; base: Place; motions: MotionSeg[]; states: StateSeg[]; moves: Move[]; exitAt: number;
 };
@@ -100,7 +100,7 @@ export const buildTrack = (shot: TimelineShot, c: ShotCharacter, bg: BackgroundD
     addMotion(m.f1, then, params);
   };
   const states: StateSeg[] = [{
-    f: 0, emotion: c.emotion, view: c.view, flip: c.flip, lookAt: c.lookAt ?? 'auto', hold: c.hold ?? null, attachments: c.attachments ?? [], cup: c.cup ?? true, vest: c.vest ?? false, size: c.size ?? 1,
+    f: 0, emotion: c.emotion, view: c.view, flip: c.flip, lookAt: c.lookAt ?? 'auto', hold: c.hold ?? null, attachments: c.attachments ?? [], cup: c.cup ?? true, vest: c.vest ?? false, asleep: c.asleep ?? false, size: c.size ?? 1,
   }];
   let pos = base;
   if (c.enter) {
@@ -113,7 +113,7 @@ export const buildTrack = (shot: TimelineShot, c: ShotCharacter, bg: BackgroundD
     const last = states[states.length - 1];
     states.push({
       f, emotion: b.emotion ?? last.emotion, view: b.view ?? last.view, flip: b.flip ?? last.flip, lookAt: b.lookAt ?? last.lookAt,
-      hold: b.hold === undefined ? last.hold : b.hold, attachments: b.attachments ?? last.attachments, cup: b.cup ?? last.cup, vest: b.vest ?? last.vest, size: b.size ?? last.size,
+      hold: b.hold === undefined ? last.hold : b.hold, attachments: b.attachments ?? last.attachments, cup: b.cup ?? last.cup, vest: b.vest ?? last.vest, asleep: b.asleep ?? last.asleep, size: b.size ?? last.size,
     });
     if (b.x !== undefined || b.anchor !== undefined || b.dx !== undefined) {
       const to = placeOf(bg, b, pos);
@@ -364,7 +364,7 @@ export const characterAt = (t: Track, rawFrame: number, all: Track[], bg: Backgr
   const sec = line ? (f + 1 - (line.from - t.shot.from)) / FPS : 0;
   return {
     id: t.id, place: placeAt(t, f), view, flip, emotion: emotionOf(t, f), mouth: line ? mouthAt(lipsync[line.id], sec) : 'X',
-    pose: holds(s) ? {...solve(rig, out, cup), handShapeR: 'fist'} : solve(rig, out, cup), blink: blinkAt(t, f), lookAt: local, cup, vest: s.vest, size: sizeAt(t, f), hold: s.hold, attachments: s.attachments,
+    pose: holds(s) ? {...solve(rig, out, cup), handShapeR: 'fist'} : solve(rig, out, cup), blink: s.asleep ? 1 : blinkAt(t, f), lookAt: local, cup, vest: s.vest, size: sizeAt(t, f), hold: s.hold, attachments: s.attachments,
     speaking: line !== undefined, motion: motion.name, sway,
   };
 };

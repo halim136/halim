@@ -76,6 +76,8 @@ const state = {
   cup: z.boolean().optional(),
   /** سترة نجاة مقفلة. */
   vest: z.boolean().optional(),
+  /** عينان مغمضتان: نوم أو تمنٍّ. */
+  asleep: z.boolean().optional(),
   /** حجم الوهموش نسبةً إلى حجمه المرجعي. تغييره في beat ينمو أو يتقلص بنعومة. */
   size: z.number().min(0.1).max(8).optional(),
 };
@@ -150,11 +152,20 @@ export const cameraSchema = z.strictObject({
   .refine((c) => (c.move !== 'push_in' && c.move !== 'pull_out') || c.to !== undefined, {message: 'push_in وpull_out يحتاجان to'});
 export type Camera = z.infer<typeof cameraSchema>;
 
+/**
+ * قيم رقمية تتغير داخل اللقطة (حمولة العبّارة، مستوى الماء). رقم ثابت، أو مفاتيح:
+ * أول مفتاح قيمة البداية، وكل مفتاح بعده ينتقل إلى قيمته بنعومة خلال frames من لحظته.
+ */
+const valueKey = z.strictObject({at: atSchema.default(0), to: z.number(), frames: z.number().int().min(0).default(24)});
+export const valuesSchema = z.record(z.string(), z.union([z.number(), z.array(valueKey).min(1)]));
+export type Values = z.infer<typeof valuesSchema>;
+
 const propObject = z.strictObject({
   id, ...place, y: z.number().optional(), dy: z.number().optional(),
   plane: z.enum(['back', 'front']).optional(), scale: z.number().positive().optional(), flip: z.boolean().optional(),
   /** ظهور الغرض واختفاؤه داخل اللقطة (حين تلتقطه شخصية مثلاً). */
   from: atSchema.optional(), until: atSchema.optional(),
+  values: valuesSchema.optional(),
 });
 export type ShotProp = z.infer<typeof propObject>;
 /** اسم وحده: يوضع عند anchor بالاسم نفسه أو `<id>_desk`. */
@@ -170,6 +181,7 @@ export const shotSchema = z.strictObject({
   background: id,
   time: z.enum(['day', 'evening']).default('day'),
   flags: z.record(z.string(), z.boolean()).default({}),
+  values: valuesSchema.default({}),
   camera: cameraSchema,
   /** قطع الكاميرا داخل اللقطة الواحدة، بلا قطع في التمثيل. */
   cuts: z.array(z.strictObject({at: atSchema, camera: cameraSchema})).default([]),

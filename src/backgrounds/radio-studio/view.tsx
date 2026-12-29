@@ -11,12 +11,12 @@ import {Glow, rr, wave} from './kit';
 /** قمة الجبل، حيث يقف صاحب العلم. */
 export const SUMMIT = {x: 655, y: 446} as const;
 
-const MOUNT =
+export const MOUNT =
   'M 190 760 C 270 712 318 700 372 648 C 412 610 430 600 462 560 C 492 524 520 520 548 488 C 566 466 584 452 606 446 ' +
   'C 640 440 676 440 706 444 C 736 446 758 456 764 470 C 744 476 722 484 712 504 C 700 530 712 556 742 572 ' +
   'C 782 592 804 598 842 632 C 890 676 960 700 1090 760 Z';
 
-const House: FC<{C: StudioColors; x: number; y: number; w: number; h: number; k: number; dome?: boolean; lit: boolean}> = ({C, x, y, w, h, k, dome, lit}) => {
+export const House: FC<{C: StudioColors; x: number; y: number; w: number; h: number; k: number; dome?: boolean; lit: boolean}> = ({C, x, y, w, h, k, dome, lit}) => {
   const fill = C.houses[k % C.houses.length];
   const win = (wx: number, wy: number, on: boolean) => (
     <path d={`M ${wx} ${wy + 13} v -8 a 4.5 5 0 0 1 9 0 v 8 z`} fill={on || !lit ? C.pane : C.houseLine} />
@@ -35,14 +35,14 @@ const House: FC<{C: StudioColors; x: number; y: number; w: number; h: number; k:
   );
 };
 
-const Cypress: FC<{C: StudioColors; x: number; y: number; h: number}> = ({C, x, y, h}) => (
+export const Cypress: FC<{C: StudioColors; x: number; y: number; h: number}> = ({C, x, y, h}) => (
   <Part d={`M ${x} ${y - h} C ${x + h * 0.2} ${y - h * 0.6} ${x + h * 0.2} ${y - h * 0.1} ${x} ${y} C ${x - h * 0.2} ${y - h * 0.1} ${x - h * 0.2} ${y - h * 0.6} ${x} ${y - h} Z`} c={C.tree} g="right" w={2.4} />
 );
-const Bush: FC<{C: StudioColors; x: number; y: number; r: number}> = ({C, x, y, r}) => (
+export const Bush: FC<{C: StudioColors; x: number; y: number; r: number}> = ({C, x, y, r}) => (
   <Part d={`M ${x - r * 1.4} ${y} C ${x - r * 1.7} ${y - r} ${x - r * 0.8} ${y - r * 1.5} ${x - r * 0.4} ${y - r * 1.2} C ${x} ${y - r * 2} ${x + r} ${y - r * 1.5} ${x + r * 0.8} ${y - r} C ${x + r * 1.7} ${y - r * 0.9} ${x + r * 1.6} ${y} ${x + r * 1.3} ${y} Z`} c={C.tree} w={2.2} />
 );
 
-const Cloud: FC<{C: StudioColors; x: number; y: number; s: number; o?: number}> = ({C, x, y, s, o = 0.9}) => (
+export const Cloud: FC<{C: StudioColors; x: number; y: number; s: number; o?: number}> = ({C, x, y, s, o = 0.9}) => (
   <path transform={`translate(${x} ${y}) scale(${s})`} opacity={o} fill={C.cloud}
     d="M -110 0 C -128 -26 -92 -44 -70 -34 C -62 -70 -14 -78 4 -48 C 26 -66 64 -52 62 -26 C 94 -34 122 -14 106 0 C 80 16 20 6 0 12 C -30 18 -90 14 -110 0 Z" />
 );

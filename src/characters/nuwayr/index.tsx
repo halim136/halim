@@ -8,12 +8,14 @@
 import type {FC} from 'react';
 import {ang, Attached, GRIP, isRaised, Joint, reach, Root, Turn} from '../_rig/core';
 import {Fold} from '../_rig/paint';
+import {Vest} from '../_rig/vest';
 import {palette} from '../palette';
 import type {Attachment, CharacterDef, Pivots, Pose, PuppetProps, View} from '../types';
 import {Neck, Torso} from './body';
 import {Head} from './head';
 import {ArmArt, LegArt} from './limbs';
 import {TapeBack, TapeFly, TapeScarf} from './tape';
+import {VEST} from './vest';
 
 const P = palette.nuwayr;
 const bones = {upperArm: 110, lowerArm: 98, upperLeg: 164, lowerLeg: 155};
@@ -83,7 +85,7 @@ const Pelvis: FC<{view: View; pose: Pose}> = ({view, pose}) => {
 };
 
 export const Nuwayr: FC<PuppetProps> = (props) => {
-  const {view = 'front', pose = {}, flip} = props;
+  const {view = 'front', pose = {}, flip, vest = false} = props;
   const pv = PIVOTS[view];
   const torso = REST[view].torso + ang(pose, 'torso');
   const head = REST[view].head + ang(pose, 'head');
@@ -113,7 +115,8 @@ export const Nuwayr: FC<PuppetProps> = (props) => {
             </>
           }
         />
-        <TapeScarf view={view} sway={sway} />
+        {vest ? <Vest a={VEST[view]} u={15} /> : null}
+        <TapeScarf view={view} sway={sway} short={vest} />
         <Joint x={pv.neck[0]} y={pv.neck[1]} a={head}>
           <Head {...props} view={view} />
         </Joint>

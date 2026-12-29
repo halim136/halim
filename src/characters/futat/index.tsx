@@ -7,11 +7,13 @@
 import type {FC} from 'react';
 import {ang, Attached, Joint, Limb, Root, Turn} from '../_rig/core';
 import {Fold} from '../_rig/paint';
+import {Vest} from '../_rig/vest';
 import {palette} from '../palette';
 import type {CharacterDef, Pivots, Pose, PuppetProps, View} from '../types';
 import {BellyShine, CapeBack, Epaulette, Horn, Pebble, Wrap} from './body';
 import {FutatFace} from './face';
 import {StubHand} from './hand';
+import {VEST} from './vest';
 
 const P = palette.futat;
 /** خط الأطراف: Limb يُظهر 0.85 منه خارج الشكل. */
@@ -83,7 +85,7 @@ const Leg: FC<{side: 'L' | 'R'; view: View; pose: Pose}> = ({side, view, pose}) 
 };
 
 /** ذراع قصيرة تستدق نحو كف مكتنزة. الكتفية الورقية تغطي المفصل. */
-const Arm: FC<{side: 'L' | 'R'; view: View; pose: Pose}> = ({side, view, pose}) => {
+const Arm: FC<{side: 'L' | 'R'; view: View; pose: Pose; /** بالسترة تخرج الذراع من فتحتها بلا كتفية ورقية. */ vest: boolean}> = ({side, view, pose, vest}) => {
   const pv = PIVOTS[view];
   const isR = side === 'R';
   const rest = isR ? REST[view].armR : REST[view].armL;
@@ -104,13 +106,13 @@ const Arm: FC<{side: 'L' | 'R'; view: View; pose: Pose}> = ({side, view, pose}) 
         shade={9}
         tip={{line: hand('line'), fill: hand('fill')}}
       />
-      <Joint x={at[0]} y={at[1]} a={(a1 - rest[0]) * 0.3}><Epaulette m={isR ? 1 : -1} open={view !== 'front'} /></Joint>
+      {vest ? null : <Joint x={at[0]} y={at[1]} a={(a1 - rest[0]) * 0.3}><Epaulette m={isR ? 1 : -1} open={view !== 'front'} /></Joint>}
     </g>
   );
 };
 
 export const Futat: FC<PuppetProps> = (props) => {
-  const {view = 'front', pose = {}, flip} = props;
+  const {view = 'front', pose = {}, flip, vest = false} = props;
   const pv = PIVOTS[view];
   const torso = ang(pose, 'torso');
   const head = ang(pose, 'head');
@@ -119,7 +121,7 @@ export const Futat: FC<PuppetProps> = (props) => {
     <Root pose={pose} flip={flip}>
       <Turn at={pv.hips} a={torso}>
         <Turn at={[0, -280]} a={ang(pose, 'secondary')}><CapeBack view={view} /></Turn>
-        {front ? null : <Arm side="L" view={view} pose={pose} />}
+        {front ? null : <Arm side="L" view={view} pose={pose} vest={vest} />}
       </Turn>
       <Leg side="L" view={view} pose={pose} />
       <Leg side="R" view={view} pose={pose} />
@@ -130,12 +132,12 @@ export const Futat: FC<PuppetProps> = (props) => {
         </Turn>
         <Pebble view={view} />
         <BellyShine view={view} />
-        <Wrap view={view} />
+        {vest ? <Vest a={VEST[view]} u={13} b={21} w={16.5} /> : <Wrap view={view} />}
         <Turn at={pv.neck} a={head}>
           <FutatFace {...props} view={view} />
         </Turn>
-        {front ? <Arm side="L" view={view} pose={pose} /> : null}
-        <Arm side="R" view={view} pose={pose} />
+        {front ? <Arm side="L" view={view} pose={pose} vest={vest} /> : null}
+        <Arm side="R" view={view} pose={pose} vest={vest} />
       </Turn>
     </Root>
   );

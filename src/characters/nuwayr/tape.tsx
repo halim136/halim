@@ -108,11 +108,12 @@ export const TapeBack: FC<{view: View}> = ({view}) => (
   <path d={WRAP[view].back} fill={P.tape.shade} stroke={P.tape.line} strokeWidth={4} strokeLinejoin="round" />
 );
 
-export const TapeScarf: FC<{view: View; sway: number}> = ({view, sway}) => {
+/** short: بالسترة يبقى الشريط حول الرقبة وحدها، فلا يغطي طرفه المشبك. */
+export const TapeScarf: FC<{view: View; sway: number; short?: boolean}> = ({view, sway, short = false}) => {
   const {low, high, hang, clasp} = WRAP[view];
   return (
     <g>
-      {hang && clasp ? (
+      {hang && clasp && !short ? (
         <Turn at={hang.from} a={sway * 0.5}>
           <Band c={hang} w={22} />
           <Joint x={clasp[0]} y={clasp[1]} a={clasp[2]}><Clasp w={22} /></Joint>

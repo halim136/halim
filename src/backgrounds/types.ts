@@ -12,6 +12,8 @@ export type LayerProps = {
   time: 'day' | 'evening';
   /** مفاتيح حالة المشهد، مثل {mountain_flag: true}. */
   flags?: Record<string, boolean>;
+  /** قيم متصلة لحالة المشهد، مثل {ferry_load: 0.5}. كل طبقة تقرؤها بقيمة افتراضية. */
+  values?: Record<string, number>;
 };
 
 export type BackgroundLayer = {
@@ -38,5 +40,5 @@ export type BackgroundDef = {
 export type PropDef = {
   id: string;
   /** يُرسم والأصل (0,0) عند نقطة الارتكاز أو التعليق، بوحدات العالم. */
-  Component: FC<{frame: number; secondary?: number}>;
+  Component: FC<{frame: number; secondary?: number; values?: Record<string, number>}>;
 };

@@ -57,12 +57,13 @@ const mapHex = (hex: string, f: (r: number, g: number, b: number) => [number, nu
     .map((v) => Math.max(0, Math.min(255, Math.round(v))).toString(16).padStart(2, '0'))
     .join('')}`;
 };
-const deep = <T,>(v: T, f: (h: string) => string): T => {
+/** يطبّق دالة على كل لون في بنية متداخلة. */
+export const deep = <T,>(v: T, f: (h: string) => string): T => {
   if (typeof v === 'string') return f(v) as T;
   if (Array.isArray(v)) return v.map((x) => deep(x, f)) as T;
   return Object.fromEntries(Object.entries(v as object).map(([k, x]) => [k, deep(x, f)])) as T;
 };
-const dusk = (h: string): string => mapHex(h, (r, g, b) => [r * 0.75 + 2, g * 0.675 + 4, b * 0.68 + 10]);
+export const dusk = (h: string): string => mapHex(h, (r, g, b) => [r * 0.75 + 2, g * 0.675 + 4, b * 0.68 + 10]);
 
 const evening: StudioColors = {
   ...deep(day, dusk),

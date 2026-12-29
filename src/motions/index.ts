@@ -657,9 +657,48 @@ const sad_slump: Fn = (c) => {
   return s;
 };
 
+/** يغلق فمه بيديه كي لا تفلت الكلمة. */
+const cover_mouth: Fn = (c) => {
+  const s = zero();
+  const v = overshoot((c.t - 1) / 9, 1.1);
+  const f = c.rig.front;
+  for (const side of ['L', 'R'] as const) {
+    if (side === 'R' && c.cup) continue;
+    const a: ArmO = c.id === 'baqbaq'
+      ? (f ? (side === 'R' ? [-93, -43, 30] : [92, 46, -32]) : (side === 'R' ? [-85, -46, 37] : [80, 109, -65]))
+      : isWahmoush(c.id) ? P(c, side, 'chest')
+        : armTo(c.rig, side, [CHIN[c.id][c.rig.view][0] + (f ? (side === 'R' ? -14 : 14) : 34), CHIN[c.id][c.rig.view][1] - 6], f ? (side === 'R' ? 1 : -1) : 1);
+    setArm(s, side, mixArm(REST0, a, v), 'relaxed');
+  }
+  s.squash = 1 - 0.03 * v * Math.exp(-c.t / 14);
+  s.head = (f ? 0 : 3) * v;
+  s.secondary = kf(c.t, [[0, 0], [5, -6, 'out'], [12, 3], [18, 0]]);
+  return breathe(c, s, 0.5);
+};
+
+/** يعجن على طاولة أمام البطن: يدفع بالكفين ثم يطوي، بثقل الجذع. */
+const knead: Fn = (c) => {
+  const s = zero();
+  const on = smooth(c.t / 14);
+  const u = (c.t / 20) * TAU * c.tempo;
+  const push = 0.5 - 0.5 * Math.cos(u);
+  const f = c.rig.front;
+  const hip = c.rig.piv.hips[1];
+  for (const side of ['L', 'R'] as const) {
+    if (side === 'R' && c.cup) continue;
+    const m = side === 'R' ? -1 : 1;
+    const to: Pair = [f ? m * (44 - 12 * push) : 118 + 26 * push + m * 14, hip - 88 + 22 * push + m * 5 * sin(u)];
+    setArm(s, side, mixArm(REST0, armTo(c.rig, side, to, f ? (side === 'R' ? 1 : -1) : 1), on), push > 0.5 ? 'fist' : 'relaxed');
+  }
+  s.torso = (f ? 1.2 * sin(u / 2) : 5 + 4 * push) * on * c.amp;
+  s.head = (f ? 1.5 : 5) * push * on;
+  s.squash = 1 - 0.02 * push * on;
+  return s;
+};
+
 const FNS: Record<MotionName, Fn> = {
   idle, walk, run, jump, wave, think, laugh, scared, pick_up, sit, look_around, fall,
-  talk, point, explain, proud_speech, shrug, gasp, lean_in, count_fingers, sip_tea, sad_slump,
+  talk, point, explain, proud_speech, shrug, gasp, lean_in, count_fingers, sip_tea, sad_slump, cover_mouth, knead,
 };
 
 /** حركات تشمل إيماءات كلام، فلا يضيف المحرّك فوقها. */
@@ -675,13 +714,14 @@ export const gazeAt = (name: MotionName, frame: number): {x: number; y: number} 
       };
     case 'think': return {x: 0.55, y: -0.75};
     case 'count_fingers': return {x: 0.25, y: 0.7};
+    case 'knead': return {x: 0.2, y: 0.8};
     case 'sad_slump': return {x: 0.1, y: 0.85};
     case 'pick_up': return {x: 0.6, y: frame < 24 ? 0.9 : 0.3};
     case 'sip_tea': return {x: 0.2, y: 0.55};
     default: return {x: 0, y: 0};
   }
 };
-export const HAS_GAZE: readonly MotionName[] = ['look_around', 'think', 'count_fingers', 'sad_slump', 'pick_up', 'sip_tea'];
+export const HAS_GAZE: readonly MotionName[] = ['look_around', 'think', 'count_fingers', 'sad_slump', 'pick_up', 'sip_tea', 'knead'];
 
 export const specOf = (name: MotionName, frame: number, fps: number, seed: string, p: MotionInput): {rig: Rig; spec: Spec; cup: boolean} => {
   const rig = rigOf(p.character, p.view ?? 'three_quarter');

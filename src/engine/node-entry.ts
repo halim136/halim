@@ -7,3 +7,4 @@ export * from './captions-split';
 export * as motions from '../motions';
 export {BACKGROUNDS, PROPS} from '../backgrounds';
 export {CHARACTERS, CHARACTER_IDS, VIEWS} from '../characters';
+export * from './values';

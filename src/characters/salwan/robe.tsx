@@ -5,6 +5,7 @@
 import type {FC} from 'react';
 import {ang, Clip, Joint, reach, Turn} from '../_rig/core';
 import {Fold, Part} from '../_rig/paint';
+import {Vest} from '../_rig/vest';
 import {palette} from '../palette';
 import type {Pose, View} from '../types';
 import {bones, diamond, f, flatten, motif, PIVOTS, poly, triangle} from './geom';
@@ -164,6 +165,61 @@ export const Abaya: FC<{view: View; pose: Pose; torso: number}> = ({view, pose, 
         ) : null;
       })}
     </g>
+  );
+};
+
+/* ---------- سترة النجاة ---------- */
+
+/** أسفل السترة، وأعلاها تحت الحجاب. */
+const VEST_Y = {top: -780, hem: -432};
+/**
+ * سترة نجاة فوق العباءة. جانباها من منحنى العباءة نفسه، وتمر بالتحويل نفسه،
+ * فتبقى محكمة على الجسم حين يميل الجذع أو تتسع الخطوة.
+ */
+export const AbayaVest: FC<{view: View; pose: Pose; torso: number}> = ({view, pose, torso}) => {
+  const {l, r, ml, mr, w, x: c, px} = hemOf(view, pose);
+  const G = grounded(torso);
+  // العباءة تحوّل نقاط التحكم لا نقاط المنحنى، فتُحسب الحافة بالطريقة نفسها كي تتطابقا.
+  const edge = (s: 1 | -1): {raw: P2; at: P2}[] => {
+    const [x0, y0] = hemPt(l, r, s > 0 ? 1 : 0);
+    const curve = (m: (p: P2) => P2): P2[] => {
+      const q = (x: number, y: number): string => m([x, y]).map(f).join(' ');
+      return flatten(`M ${q(x0, y0)} C ${q(s > 0 ? mr : ml, -262)} ${q(c + s * (w + 14), -560)} ${q(c + s * (w + 2), -730)} C ${q(c + s * w, -790)} ${q(c + s * w * 0.84, -826)} ${q(c + s * 52, -846)}`, 40);
+    };
+    const moved = curve(G);
+    return curve((p) => p).map((raw, i) => ({raw, at: [moved[i][0] + s * 6, moved[i][1]] as P2})).filter(({raw: [, y]}) => y <= VEST_Y.hem && y >= VEST_Y.top);
+  };
+  const R = edge(1);
+  const L = edge(-1).reverse();
+  const bow = (y: number, a: number, b: number, dip: number): P2[] =>
+    Array.from({length: 17}, (_, i): P2 => { const t = i / 16; return [a + (b - a) * t, y + dip * 4 * t * (1 - t)]; });
+  const hemL = L[L.length - 1].raw;
+  const hemR = R[0].raw;
+  const side = view === 'side';
+  // فتحة V تظهر أسفل الحجاب مباشرة. في الجانبي تختفي تحته.
+  const neck: P2[] = side ? [] : [[px + 58, -770], [px, -622], [px - 58, -770]];
+  const line = (p: P2[]): string => poly(p.map(G));
+  const hem = bow(hemL[1], hemL[0], hemR[0], 14).slice(1, -1);
+  const d = `${poly([...L.map((e) => e.at), ...hem.map(G), ...R.map((e) => e.at), ...neck.map(G)])} Z`;
+  const [near, far] = [Math.min(hemL[0], c - w) - 30, Math.max(hemR[0], c + w) + 30];
+  const at = (y: number): [number, number, number, number] => {
+    const [x, v] = G([side ? c + w - 14 + (y + 560) * 0.05 : px, y]);
+    return [x, v, side ? -3 : 0, side ? 0.66 : 1];
+  };
+  const chest = -556;
+  const waist = -480;
+  return (
+    <Vest
+      u={19}
+      a={{
+        d,
+        seam: side ? undefined : line([[px, -624], [px, -400]]),
+        belts: [line(bow(chest - 12, near, far, 12)), line(bow(waist - 12, near, far, 12))],
+        bands: side ? [line(bow(-648, near, far, 6))] : [line([[near, -664], [px, -630]]), line([[px, -630], [far, -664]])],
+        buckles: [at(chest), at(waist)],
+        shade: `${line([[c + w - 26, -800], [c + w - 20, -600], [c + w - 4, -400], [far + 60, -400], [far + 60, -800]])} Z`,
+      }}
+    />
   );
 };
 

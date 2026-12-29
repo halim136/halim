@@ -10,6 +10,7 @@ import {Character, propOf} from './Character';
 import {HEIGHT, WIDTH} from './schema';
 import type {Lipsync, TimelineShot} from './schema';
 import {resolveAt} from './timeline';
+import {valuesAt} from './values';
 import {buildTrack, characterAt, onTwos, placeOf} from './track';
 import type {Track} from './track';
 
@@ -40,8 +41,9 @@ export const Scene: FC<{shot: TimelineShot; /** إطار اللقطة */ frame: 
   const tracks = useMemo(() => buildTracks(shot, bg), [shot, bg]);
   const cam = cameraAt(shot, frame, tracks, bg);
   const cast = tracks.map((t) => characterAt(t, frame, tracks, bg, lipsync, {x: cam.view.cx, y: cam.view.cy}));
+  const values = valuesAt(shot.values, frame, shot);
   const layer = (l: BackgroundLayer): ReactNode => (
-    <Cam key={l.id} f={layerFraming(cam, l.depth)}><l.Component frame={sceneFrame} time={shot.time} flags={shot.flags} /></Cam>
+    <Cam key={l.id} f={layerFraming(cam, l.depth)}><l.Component frame={sceneFrame} time={shot.time} flags={shot.flags} values={values} /></Cam>
   );
   const props = shot.props.map((q) => {
     const named = q.anchor === undefined && q.x === undefined;
@@ -52,7 +54,7 @@ export const Scene: FC<{shot: TimelineShot; /** إطار اللقطة */ frame: 
     <Cam f={cam.view}>
       {props.filter((p) => p.place.plane === name).map(({q, place}, i) => {
         const P = propOf(q.id).Component;
-        return <g key={`${q.id}${i}`} transform={`translate(${place.x} ${place.y}) scale(${(q.scale ?? 1) * (q.flip ? -1 : 1)} ${q.scale ?? 1})`}><P frame={onTwos(sceneFrame)} /></g>;
+        return <g key={`${q.id}${i}`} transform={`translate(${place.x} ${place.y}) scale(${(q.scale ?? 1) * (q.flip ? -1 : 1)} ${q.scale ?? 1})`}><P frame={onTwos(sceneFrame)} values={q.values ? valuesAt(q.values, frame, shot) : undefined} /></g>;
       })}
       {cast.filter((c) => c.place.plane === name).sort((a, b) => a.place.y - b.place.y).map((c) => <Character key={c.id} c={c} frame={onTwos(sceneFrame)} />)}
     </Cam>

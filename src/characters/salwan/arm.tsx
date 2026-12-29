@@ -95,14 +95,14 @@ const bell = (g: number): Bell => {
   };
 };
 
-export const Arm: FC<{side: 'L' | 'R'; view: View; pose: Pose; torso: number; cup: boolean; /** إعادة رسم الساعد وحده فوق الحجاب، والعضد تحته. */ foreOnly?: boolean; items?: Attachment[]}> = ({side, view, pose, torso, cup, foreOnly = false, items}) => {
+export const Arm: FC<{side: 'L' | 'R'; view: View; pose: Pose; torso: number; cup: boolean; /** إعادة رسم الساعد وحده فوق الحجاب، والعضد تحته. */ foreOnly?: boolean; items?: Attachment[]; /** كتف بخط كامل فوق السترة */ closed?: boolean}> = ({side, view, pose, torso, cup, foreOnly = false, items, closed = false}) => {
   const isR = side === 'R';
   const at = isR ? PIVOTS[view].shoulderR : PIVOTS[view].shoulderL;
   const [a1, a2, a3] = armAngles(side, view, pose);
   const g = torso + a1 + a2;
   const b = bell(g);
   const front = view === 'front';
-  const line = !isR && !front ? UPPER : raised(side, view, pose) ? upperRaised(side, a1) : UPPER_OPEN[!front ? 'both' : isR ? 'in' : 'out'];
+  const line = closed || (!isR && !front) ? UPPER : raised(side, view, pose) ? upperRaised(side, a1) : UPPER_OPEN[!front ? 'both' : isR ? 'in' : 'out'];
   const shape = isR ? (pose.handShapeR ?? (cup ? 'fist' : undefined)) : pose.handShapeL;
   const thumb = front && !isR ? -1 : 1;
   const bend = Math.min(1, Math.abs(a2) / 80) * Math.max(0, Math.min(1, (125 - Math.abs(a2)) / 25));

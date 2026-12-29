@@ -2,6 +2,7 @@
 export const MOTION_NAMES = [
   'idle', 'walk', 'run', 'jump', 'wave', 'think', 'laugh', 'scared', 'pick_up', 'sit', 'look_around', 'fall',
   'talk', 'point', 'explain', 'proud_speech', 'shrug', 'gasp', 'lean_in', 'count_fingers', 'sip_tea', 'sad_slump',
+  'cover_mouth', 'knead',
 ] as const;
 export type MotionName = (typeof MOTION_NAMES)[number];
 

@@ -12,6 +12,8 @@ import type {Attachment, CharacterDef, Pivots, Pose, PuppetProps, View} from '..
 import {RichHand} from '../_rig/rich-hand';
 import {HeadBack, HeadFront} from './head';
 import {Fold, Ink, Part, Ribbon} from '../_rig/paint';
+import {Vest} from '../_rig/vest';
+import {VEST} from './vest';
 
 const P = palette.tala;
 const bones = {upperArm: 116, lowerArm: 104, upperLeg: 132, lowerLeg: 150};
@@ -401,7 +403,7 @@ const Buckle: FC<{at: [number, number, number]}> = ({at}) => (
 const raised = (side: 'L' | 'R', view: View, pose: Pose): boolean =>
   view !== 'side' && isRaised((side === 'L' ? REST[view].armL : REST[view].armR)[0] + ang(pose, `upperArm${side}`), side === 'L' ? 1 : -1);
 
-const Body: FC<{view: View; pose: Pose}> = ({view, pose}) => {
+const Body: FC<{view: View; pose: Pose; vest: boolean}> = ({view, pose, vest}) => {
   const pv = PIVOTS[view];
   const panel = PANEL[view];
   const collar = COLLAR[view];
@@ -411,12 +413,13 @@ const Body: FC<{view: View; pose: Pose}> = ({view, pose}) => {
     <g>
       <path d={collar.back} fill={P.jacketInside} stroke={P.jacket.line} strokeWidth={5} strokeLinejoin="round" />
       <Neck view={view} />
-      {view === 'side' ? <Part d={panel.far} c={{...P.jacket, base: P.jacket.shade, light: P.jacket.base}} /> : null}
+      {view === 'side' && !vest ? <Part d={panel.far} c={{...P.jacket, base: P.jacket.shade, light: P.jacket.base}} /> : null}
       <Part d={SHIRT[view]} c={P.shirt} g="right" shade={view === 'front' ? 'M -60 -440 L -30 -560 C -30 -500 -36 -440 -40 -410 L -60 -410 Z' : undefined}>
         <Gear x={view === 'front' ? 0 : view === 'three_quarter' ? 24 : 46} sx={view === 'side' ? 0.45 : view === 'front' ? 1 : 0.94} />
         <Fold d={view === 'side' ? 'M 62 -436 C 54 -428 46 -426 40 -426' : 'M -36 -428 C -20 -424 -8 -426 0 -432 M 20 -420 C 32 -424 40 -430 44 -438'} c={P.shirt.shade} w={3} />
       </Part>
       <Part d={RIB[view]} c={P.rib} w={3} />
+      {vest ? <Vest a={VEST[view]} u={15} /> : <>
       {view === 'side' ? null : (
         <Part d={panel.far} c={flatJacket}>
           <Fold d={view === 'front' ? 'M 32 -570 C 42 -520 47 -450 48 -400' : 'M 46 -570 C 60 -520 68 -450 69 -402'} c={P.jacket.shade} w={2.2} dash="8 5" />
@@ -432,6 +435,7 @@ const Body: FC<{view: View; pose: Pose}> = ({view, pose}) => {
       <Clip d={panel.near}><Ribbon d={strap.near} c={P.strap} w={19} /></Clip>
       {strap.far ? <Clip d={panel.far}><Ribbon d={strap.far} c={P.strap} w={19} /></Clip> : null}
       {strap.buckle.map((b) => <Buckle key={b[0]} at={b} />)}
+      </>}
       {collar.far ? <Part d={collar.far} c={P.jacket} /> : null}
       <Part d={collar.near} c={P.jacket}>
         {view === 'side' ? <Fold d="M -40 -627 C -20 -623 0 -616 16 -604" c={P.jacket.shade} w={2} dash="7 5" /> : null}
@@ -448,7 +452,7 @@ const SLEEVE_OPEN = 'M 4 -25 C -6 -28 -17 -22 -22 -12 C -32 12 -48 48 -48 80 C -
 const CUFF = 'M -32 -15 C -14 -8 12 -8 29 -15 C 33 -6 33 6 30 14 C 12 22 -14 22 -33 14 C -36 6 -36 -6 -32 -15 Z';
 const FOREARM = 'M -15 -4 A 15 15 0 0 1 15 -4 C 18 24 13 56 11 104 L -11 104 C -12 70 -20 36 -15 -4 Z';
 
-const Arm: FC<{side: 'L' | 'R'; view: View; pose: Pose; over?: boolean; items?: Attachment[]}> = ({side, view, pose, over, items}) => {
+const Arm: FC<{side: 'L' | 'R'; view: View; pose: Pose; over?: boolean; items?: Attachment[]; /** كتف بخط كامل فوق السترة */ closed?: boolean}> = ({side, view, pose, over, items, closed = false}) => {
   const isR = side === 'R';
   const at = isR ? PIVOTS[view].shoulderR : PIVOTS[view].shoulderL;
   const rest = isR ? REST[view].armR : REST[view].armL;
@@ -462,7 +466,7 @@ const Arm: FC<{side: 'L' | 'R'; view: View; pose: Pose; over?: boolean; items?: 
   const behind = !isR && view !== 'front';
   const sleeve = mir(
     m < 0,
-    <Part d={SLEEVE} lineD={up || behind ? SLEEVE : SLEEVE_OPEN} c={{...P.jacket, light: P.jacket.base}} shade="M 44 20 C 34 60 20 86 -50 98 L -50 130 L 50 130 Z">
+    <Part d={SLEEVE} lineD={up || behind || closed ? SLEEVE : SLEEVE_OPEN} c={{...P.jacket, light: P.jacket.base}} shade="M 44 20 C 34 60 20 86 -50 98 L -50 130 L 50 130 Z">
       <Fold d="M -40 70 C -38 84 -28 94 -12 98 M 30 70 C 26 84 18 92 8 96" c={P.jacket.line} w={2.4} o={0.55} />
       <Fold d="M -36 62 C -32 74 -22 80 -8 82" c={P.jacket.light} w={3} />
       <Fold d="M -14 116 C -14 108 -10 102 -6 98 M 12 116 C 12 110 14 106 18 102" c={P.jacket.line} w={2.4} o={0.7} />
@@ -489,7 +493,7 @@ const Arm: FC<{side: 'L' | 'R'; view: View; pose: Pose; over?: boolean; items?: 
 };
 
 export const Tala: FC<PuppetProps> = (props) => {
-  const {view = 'front', pose = {}, flip} = props;
+  const {view = 'front', pose = {}, flip, vest = false} = props;
   const pv = PIVOTS[view];
   const rest = REST[view];
   const torso = rest.torso + ang(pose, 'torso');
@@ -502,7 +506,7 @@ export const Tala: FC<PuppetProps> = (props) => {
     <Root pose={pose} flip={flip}>
       <Turn at={pv.hips} a={torso}>
         {!front ? <Arm side="L" view={view} pose={pose} /> : null}
-        <Backpack view={view} />
+        {vest ? null : <Backpack view={view} />}
         <Joint x={pv.neck[0]} y={pv.neck[1]} a={head}>
           <HeadBack view={view} sway={sway} />
         </Joint>
@@ -517,13 +521,13 @@ export const Tala: FC<PuppetProps> = (props) => {
         <Belt view={view} />
       </Turn>
       <Turn at={pv.hips} a={torso}>
-        <Body view={view} pose={pose} />
+        <Body view={view} pose={pose} vest={vest} />
         <Tools view={view} />
         <Joint x={pv.neck[0]} y={pv.neck[1]} a={head}>
           <HeadFront {...props} view={view} sway={sway} />
         </Joint>
-        {front ? <Arm side="L" view={view} pose={pose} over={upL} /> : null}
-        <Arm side="R" view={view} pose={pose} over={upR} items={props.attachments} />
+        {front ? <Arm side="L" view={view} pose={pose} over={upL} closed={vest} /> : null}
+        <Arm side="R" view={view} pose={pose} over={upR} items={props.attachments} closed={vest} />
       </Turn>
     </Root>
   );

@@ -11,10 +11,10 @@ import type {CharacterDef, PuppetProps} from '../types';
 import {Arm} from './arm';
 import {armAngles, bones, PIVOTS, REST} from './geom';
 import {Head} from './head';
-import {Abaya, Drape, Feet} from './robe';
+import {Abaya, AbayaVest, Drape, Feet} from './robe';
 
 export const Salwan: FC<PuppetProps> = (props) => {
-  const {view = 'front', pose = {}, flip, prop = true} = props;
+  const {view = 'front', pose = {}, flip, prop = true, vest = false} = props;
   const pv = PIVOTS[view];
   const torso = REST[view].torso + ang(pose, 'torso');
   const head = REST[view].head + ang(pose, 'head');
@@ -24,13 +24,14 @@ export const Salwan: FC<PuppetProps> = (props) => {
     const [a1, a2] = armAngles(s, view, pose);
     return reach(s === 'L' ? pv.shoulderL : pv.shoulderR, [bones.upperArm, bones.lowerArm], a1, a2)[1] < -690;
   };
-  const arm = (s: 'L' | 'R', foreOnly = false) => <Arm side={s} view={view} pose={pose} torso={torso} cup={s === 'R' && prop} foreOnly={foreOnly} items={props.attachments} />;
+  const arm = (s: 'L' | 'R', foreOnly = false) => <Arm side={s} view={view} pose={pose} torso={torso} cup={s === 'R' && prop} foreOnly={foreOnly} items={props.attachments} closed={vest} />;
   return (
     <Root pose={pose} flip={flip}>
       <Feet view={view} pose={pose} />
       <Turn at={pv.hips} a={torso}>
         {front ? null : arm('L')}
         <Abaya view={view} pose={pose} torso={torso} />
+        {vest ? <AbayaVest view={view} pose={pose} torso={torso} /> : null}
         {front ? arm('L') : null}
         {arm('R')}
         <Drape view={view} sway={ang(pose, 'secondary')} />

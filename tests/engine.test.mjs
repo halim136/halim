@@ -116,6 +116,13 @@ test("حجم الوهموش يتغير بنعومة وتأطيره من حجمه
   assert.ok(E.cameraAt(big, 0, tracksOf(big), BG).view.h > E.cameraAt(small, 0, tracksOf(small), BG).view.h, "الإطار أوسع للوهموش الأكبر");
 });
 
+test("القيم المتدرجة ثابتة أو تنتقل بنعومة من لحظتها", () => {
+  const s = one({ values: { a: 0.4, b: [{ to: 1 }, { at: 10, to: 0, frames: 10 }] } });
+  assert.deepEqual(E.valuesAt(s.values, 0, s), { a: 0.4, b: 1 });
+  assert.equal(E.valuesAt(s.values, 20, s).b, 0);
+  for (let f = 1; f < 30; f++) assert.ok(E.valuesAt(s.values, f, s).b <= E.valuesAt(s.values, f - 1, s).b, `إطار ${f}`);
+});
+
 test("الفم من Rhubarb عند الكلام وX عند الصمت", () => {
   const cues = { metadata: { soundFile: "", duration: 2 }, mouthCues: [{ start: 0, end: 1, value: "D" }, { start: 1, end: 2, value: "B" }] };
   const s = one({ leadFrames: 10 });

@@ -41,7 +41,7 @@ test("حدود الرسم: secondary ضمن ±9، وذراع سلوان ≤130،
 test("لا قفزة مفاجئة بين وضعيتين متتاليتين", () => {
   // حد لكل إطارين. الحركات السريعة بطبعها لها حد أعلى.
   const take = new Set(["jump", "fall", "scared", "gasp"]);
-  const fast = new Set([...take, "think", "point", "wave", "run", "proud_speech", "talk", "explain", "shrug", "count_fingers", "pick_up", "sip_tea"]);
+  const fast = new Set([...take, "think", "point", "wave", "run", "proud_speech", "talk", "explain", "shrug", "count_fingers", "pick_up", "sip_tea", "cover_mouth"]);
   const worst = [];
   for (const c of ALL) {
     let prev = null;
