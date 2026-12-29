@@ -7,8 +7,8 @@ import type {SpeakerId, TimelineShot} from './schema';
 
 /** اسم كل متكلم ولونه: نسخة فاتحة من لون الشخصية، مقروءة فوق اللوحة الداكنة. */
 export const SPEAKERS: Record<SpeakerId, {name: string; color: string}> = {
-  tala: {name: 'تالة', color: '#FF9A6E'}, nuwayr: {name: 'نوير', color: '#FFD257'}, salwan: {name: 'سلوان', color: '#EBAEDB'}, futat: {name: 'فتات', color: '#C9BDF0'},
-  baqbaq: {name: 'بقباق', color: '#A9D3EC'}, haddar: {name: 'القبطان هدار', color: '#9FE0C4'}, sunbula: {name: 'الخالة سنبلة', color: '#F6DDA0'},
+  tala: {name: 'تالة', color: '#FF9A6E'}, nuwayr: {name: 'نُوَيْر', color: '#FFD257'}, salwan: {name: 'العمّة سَلْوان', color: '#EBAEDB'}, futat: {name: 'فُتات', color: '#C9BDF0'},
+  baqbaq: {name: 'بَقْباق', color: '#A9D3EC'}, haddar: {name: 'القبطان هَدّار', color: '#9FE0C4'}, sunbula: {name: 'الخالة سُنبلة', color: '#F6DDA0'},
 };
 const SIZE = 56;
 const HOLD = 6;
