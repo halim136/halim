@@ -579,9 +579,16 @@
      {
       "at": {
        "line": "pilot_s01_l005",
-       "offset": 40
+       "offset": 22
       },
       "emotion": "surprised"
+     },
+     {
+      "at": {
+       "line": "pilot_s01_l005",
+       "offset": 58
+      },
+      "emotion": "neutral"
      },
      {
       "at": {
@@ -745,8 +752,11 @@
        "offset": 74
       },
       "view": "three_quarter",
-      "motion": "proud_speech",
-      "emotion": "happy"
+      "motion": "point",
+      "emotion": "happy",
+      "params": {
+       "aim": 25
+      }
      }
     ]
    }
@@ -938,8 +948,8 @@
      "move": "static",
      "focus": {
       "x": 1760,
-      "y": 700,
-      "h": 790
+      "y": 735,
+      "h": 850
      }
     }
    }
@@ -1304,7 +1314,7 @@
        "offset": 8
       },
       "lookAt": "window",
-      "motion": "gasp"
+      "motion": "idle"
      }
     ],
     "dx": 30
@@ -1381,8 +1391,15 @@
    {
     "id": "nuwayr",
     "anchor": "nuwayr_desk",
-    "flip": true,
-    "lookAt": "window"
+    "lookAt": "window",
+    "hold": "sock",
+    "motion": "point",
+    "params": {
+     "aim": 8,
+     "hand": "R"
+    },
+    "warm": 30,
+    "dx": -50
    },
    {
     "id": "salwan",
@@ -1394,7 +1411,8 @@
     "id": "tala",
     "anchor": "tala_mic",
     "flip": true,
-    "lookAt": "window"
+    "lookAt": "window",
+    "dx": 30
    },
    {
     "id": "futat",

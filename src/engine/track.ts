@@ -280,6 +280,9 @@ const gazeRaw = (t: Track, f: number, all: Track[], bg: BackgroundDef, camera: G
 
 /** رمش من البذرة كل ثانيتين إلى ثلاث، ومع تغيّر التعبير أو الزاوية. */
 const blinkAt = (t: Track, f: number): number => {
+  // لا رمش على القطع: عين مغمضة في أول إطار من اللقطة تُقرأ خطأً.
+  const cuts = [0, t.shot.durationInFrames, ...t.shot.cuts.map((c) => resolveAt(c.at, t.shot))];
+  if (cuts.some((c) => f >= c - 5 && f < c + 6)) return 0;
   const shape = (u: number): number => (u === 0 ? 0.55 : u === 2 ? 1 : u === 4 ? 0.45 : 0);
   const e = emotionOf(t, f);
   const len = e === 'scared' || e === 'surprised' ? 92 : e === 'sad' ? 58 : 68;

@@ -764,9 +764,17 @@
        "at": {
         "line": "pilot_s01_l005",
         "edge": "start",
-        "offset": 40
+        "offset": 22
        },
        "emotion": "surprised"
+      },
+      {
+       "at": {
+        "line": "pilot_s01_l005",
+        "edge": "start",
+        "offset": 58
+       },
+       "emotion": "neutral"
       },
       {
        "at": {
@@ -975,9 +983,12 @@
         "edge": "start",
         "offset": 74
        },
-       "motion": "proud_speech",
+       "motion": "point",
        "emotion": "happy",
-       "view": "three_quarter"
+       "view": "three_quarter",
+       "params": {
+        "aim": 25
+       }
       }
      ]
     }
@@ -1096,8 +1107,8 @@
       "move": "static",
       "focus": {
        "x": 1760,
-       "y": 700,
-       "h": 790
+       "y": 735,
+       "h": 850
       }
      }
     }
@@ -1679,7 +1690,7 @@
         "edge": "end",
         "offset": 8
        },
-       "motion": "gasp",
+       "motion": "idle",
        "lookAt": "window"
       }
      ]
@@ -1782,11 +1793,17 @@
    "characters": [
     {
      "id": "nuwayr",
-     "motion": "idle",
+     "motion": "point",
      "view": "three_quarter",
-     "flip": true,
      "lookAt": "window",
+     "params": {
+      "hand": "R",
+      "aim": 8
+     },
+     "hold": "sock",
      "anchor": "nuwayr_desk",
+     "dx": -50,
+     "warm": 30,
      "beats": []
     },
     {
@@ -1805,6 +1822,7 @@
      "flip": true,
      "lookAt": "window",
      "anchor": "tala_mic",
+     "dx": 30,
      "beats": []
     },
     {
