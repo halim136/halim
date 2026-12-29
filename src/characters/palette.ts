@@ -6,6 +6,11 @@ export type Tone = {base: string; shade: string; line: string};
 
 const tone = (base: string, shade: string, line: string): Tone => ({base, shade, line});
 
+/** خامة أغنى: لمعة رابعة يُبنى منها التدرج الهادئ (تالة). */
+export type RichTone = Tone & {light: string};
+
+const rich = (base: string, shade: string, line: string, light: string): RichTone => ({base, shade, line, light});
+
 export const palette = {
   common: {
     eyeWhite: '#FFFDF6',
@@ -18,20 +23,41 @@ export const palette = {
     sole: tone('#FBF1DC', '#E3D2B2', '#9A7F5C'),
   },
   tala: {
-    skin: tone('#E3A877', '#CC8A5C', '#8A4F35'),
-    blush: '#E98B6B',
-    lip: '#B4574A',
-    hair: tone('#4A2C24', '#351D19', '#22110F'),
-    hairLight: '#6E4535',
-    band: tone('#F6C445', '#DDA02B', '#9A6714'),
-    jacket: tone('#1FA6A2', '#178481', '#0D5557'),
-    jacketTrim: tone('#F4EBD6', '#D9CBAE', '#0D5557'),
-    skirt: tone('#27406B', '#1B2F53', '#101D38'),
-    pants: tone('#7F98B8', '#647D9F', '#3B5072'),
-    shoe: tone('#F0705A', '#D15443', '#8C2F28'),
-    recorder: tone('#F28C28', '#CF6E17', '#863F0B'),
-    recorderDark: '#4B2A1C',
-    strap: tone('#8A5636', '#6E4128', '#4A2919'),
+    skin: rich('#F5A867', '#DC8049', '#6B3320', '#FFBE80'),
+    lidShade: '#E8965A',
+    blush: '#EE7F55',
+    freckle: '#B5602F',
+    lip: '#C4573F',
+    hair: rich('#5B2A42', '#3E1A2F', '#250E1D', '#7A3D55'),
+    hairLight: '#96566B',
+    brow: '#43193A',
+    mint: rich('#7FE3AE', '#4DB98A', '#23674D', '#BDF6D3'),
+    copper: rich('#D0692F', '#9E4520', '#5A2413', '#F2A262'),
+    lampCase: rich('#D98E2C', '#A8611A', '#643409', '#F7C35A'),
+    glow: '#FFE566',
+    glowCore: '#FFFDE8',
+    star: rich('#FFCB3E', '#E9A021', '#75420F', '#FFE17A'),
+    metal: rich('#B9BABD', '#83858C', '#45434A', '#ECEDEE'),
+    iris: {...rich('#1FB866', '#0D7F45', '#0A4A2C', '#5EE08F'), pupil: '#0F1A17'},
+    glasses: rich('#D9352E', '#A81F20', '#6E1114', '#FF7A66'),
+    lens: '#FFF4E6',
+    jacket: rich('#FC6A3B', '#D8451F', '#6B1F10', '#FF8A58'),
+    jacketInside: '#A93116',
+    shirt: rich('#FBE7B8', '#E5C587', '#7A4F22', '#FFF3D2'),
+    rib: rich('#E0A136', '#BD7C1E', '#74430F', '#F0BA55'),
+    gear: '#E39A2A',
+    shorts: rich('#F8B02C', '#DC8915', '#70400C', '#FFC552'),
+    belt: rich('#1F5A3A', '#123C27', '#0A2116', '#358057'),
+    leather: rich('#7A4526', '#552C17', '#2C150A', '#A0673E'),
+    pack: rich('#3F97B8', '#276E90', '#12384C', '#6DBCD4'),
+    packDark: rich('#2B5F7C', '#1E425C', '#10283A', '#3F7D9B'),
+    strap: rich('#2F7088', '#1F5068', '#0F2D3C', '#5597AC'),
+    clasp: rich('#FFC02E', '#D98E15', '#704207', '#FFE07A'),
+    sockTeal: '#3E958F',
+    sock: rich('#F1F5EE', '#CFDDD8', '#24413F', '#FFFFFF'),
+    boot: rich('#8A2136', '#631325', '#360912', '#BE4A5C'),
+    lace: rich('#FFBA32', '#DD8D18', '#6E3E0A', '#FFD26A'),
+    sole: rich('#F6DCA6', '#D9B474', '#63391A', '#FFEFCB'),
   },
   nuwayr: {
     skin: tone('#A9693F', '#8D5230', '#54301F'),

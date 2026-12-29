@@ -36,7 +36,7 @@ export type Pose = {
   lowerLegR?: number;
   footL?: number;
   footR?: number;
-  /** حركة ثانوية: شعر تالة، طرفا شريط نوير، ذيل حجاب سلوان، رداء فتات. */
+  /** حركة ثانوية: هوائي تالة وكعكتاها، طرفا شريط نوير، ذيل حجاب سلوان، رداء فتات. */
   secondary?: number;
   /** إزاحة الجذر بوحدات رسم الشخصية. y السالبة إلى أعلى. */
   rootX?: number;
@@ -86,6 +86,8 @@ export type CharacterDef = {
   height: number;
   /** معامل التحويل من وحدات الرسم إلى عالم السلسلة، حيث رأس تالة = 250 وحدة. */
   worldScale: number;
+  /** ما يعلو قمة الجمجمة (هوائي تالة) بوحدات الرسم، لتوسيع الإطارات. */
+  overhead?: number;
   viewBox: string;
   /** مركز الرأس ونصف قطر الإطار، للقطات القريبة. */
   headFrame: {x: number; y: number; r: number};

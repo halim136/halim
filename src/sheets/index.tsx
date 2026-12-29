@@ -18,14 +18,22 @@ const EMOTION_AR: Record<Emotion, string> = {
   neutral: 'هدوء', happy: 'فرح', sad: 'حزن', angry: 'غضب', surprised: 'دهشة', scared: 'خوف', thinking: 'تفكير', laughing: 'ضحك',
 };
 const TAG: Record<CharacterId, string> = {
-  tala: 'البطلة، 11 سنة. الطول 3.6 رأس',
+  tala: 'البطلة، 11 سنة. الطول 3.5 رأس',
   nuwayr: 'الشريك، 10 سنوات. الطول 3.65 رأس',
   salwan: 'المذيعة، نحو 60 سنة. الطول 4.4 رأس',
   futat: 'الوهموش الصغير. الطول 0.55 رأس',
 };
 
 /** الزاوية الأوضح ظلاً لكل شخصية. */
-const SHADOW_VIEW: Record<CharacterId, View> = {tala: 'side', nuwayr: 'three_quarter', salwan: 'front', futat: 'three_quarter'};
+const SHADOW_VIEW: Record<CharacterId, View> = {tala: 'front', nuwayr: 'three_quarter', salwan: 'front', futat: 'three_quarter'};
+
+/** توهج مصباح تالة شبه شفاف، فيُقطع كي يبقى ظلها مصمتاً. */
+const SHADOW = (id: CharacterId): string => (id === 'tala' ? 'url(#solid-shadow)' : 'brightness(0)');
+const ShadowFilter: FC = () => (
+  <filter id="solid-shadow" x="-10%" y="-10%" width="120%" height="120%">
+    <feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 3 -2" />
+  </filter>
+);
 
 /** لا لقطة قبل تحميل الخط العربي فعلاً. */
 const FontGate: FC<{children: ReactNode}> = ({children}) => {
@@ -100,11 +108,12 @@ const Sheet: FC<{id: CharacterId}> = ({id}) => {
         <Card key={g} x={left} y={rowY} w={w} h={rowH} color={g === 1 ? S.cardAlt : S.card} />
       ))}
       <svg width={W} height={rowH} viewBox={`0 0 ${W} ${rowH}`} style={{position: 'absolute', left: 0, top: rowY}}>
+        <ShadowFilter />
         {groups.map(({g, left, w}) => (
           <line key={g} x1={left + 24} x2={left + w - 24} y1={ground} y2={ground} stroke={S.rule} strokeWidth={4} strokeLinecap="round" />
         ))}
         {placed.map((c) => (
-          <g key={c.label + c.x} transform={`translate(${c.x + c.px / 2 + (c.dx ?? (id === 'nuwayr' ? 18 : c.props.view === 'side' && id === 'tala' ? 22 : 0))} ${ground}) scale(${k})`} style={c.black ? {filter: 'brightness(0)'} : undefined}>
+          <g key={c.label + c.x} transform={`translate(${c.x + c.px / 2 + (c.dx ?? (id === 'nuwayr' ? 18 : c.props.view === 'side' && id === 'tala' ? 22 : 0))} ${ground}) scale(${k})`} style={c.black ? {filter: SHADOW(id)} : undefined}>
             <Puppet {...c.props} />
           </g>
         ))}
@@ -141,7 +150,7 @@ const Lineup: FC = () => {
   const draw = (id: CharacterId, x: number, black: boolean, zoom = 1) => {
     const {Component, worldScale} = CHARACTERS[id];
     return (
-      <g key={id} transform={`translate(${x} 0) scale(${worldScale * zoom})`} style={black ? {filter: 'brightness(0)'} : undefined}>
+      <g key={id} transform={`translate(${x} 0) scale(${worldScale * zoom})`} style={black ? {filter: SHADOW(id)} : undefined}>
         <Component view={black ? SHADOW_VIEW[id] : 'three_quarter'} />
       </g>
     );
@@ -154,6 +163,7 @@ const Lineup: FC = () => {
         <span style={{fontWeight: 600, fontSize: 38, color: S.soft}}>الأطوال النسبية بوحدة رأس تالة</span>
       </div>
       <svg width={W} height={H} viewBox={`0 0 ${W} ${H}`} style={{position: 'absolute'}}>
+        <ShadowFilter />
         {[1, 2, 3, 4].map((n) => (
           <line key={n} x1={150} x2={W - 60} y1={G - n * 250 * K} y2={G - n * 250 * K} stroke={S.rule} strokeWidth={3} strokeDasharray="4 14" strokeLinecap="round" />
         ))}
@@ -231,7 +241,7 @@ const TestSheet: FC = () => {
           return (
             <div key={id}>
               {heads.map((t, i) => cell(t, (i % 4) * hw, r * rowH + (Math.floor(i / 4) * rowH) / 2, hw, rowH / 2, `${hf.x - hf.r} ${hf.y - hf.r} ${2 * hf.r} ${2 * hf.r}`))}
-              {bodies.map((t, i) => cell(t, half * 0.92 + i * bw, r * rowH, bw, rowH, `${-def.height * 0.42} ${-def.height * 1.2} ${def.height * 0.84} ${def.height * 1.25}`))}
+              {bodies.map((t, i) => cell(t, half * 0.92 + i * bw, r * rowH, bw, rowH, `${-def.height * 0.42} ${-def.height * 1.2 - (def.overhead ?? 0)} ${def.height * 0.84} ${def.height * 1.25 + (def.overhead ?? 0)}`))}
             </div>
           );
         })}

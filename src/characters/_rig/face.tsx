@@ -1,6 +1,6 @@
-import type {FC} from 'react';
+import type {FC, ReactNode} from 'react';
 import {palette} from '../palette';
-import type {Tone} from '../palette';
+import type {RichTone, Tone} from '../palette';
 import type {Emotion, Mouth, PuppetProps} from '../types';
 import {Clip, Line, Shape} from './core';
 
@@ -18,13 +18,15 @@ export type EyeSpec = {
 export type FaceLayout = {
   eyes: EyeSpec[];
   /** ارتفاع الحاجب فوق مركز العين وطوله وسماكته. */
-  brow: {up: number; len: number; w: number; /** ميل ثابت يعبر عن الطبع: موجب = قلق أو لطف، سالب = غرور. */ tilt?: number};
+  brow: {up: number; len: number; w: number; /** ميل ثابت يعبر عن الطبع: موجب = قلق أو لطف، سالب = غرور. */ tilt?: number; /** تقوّس إضافي */ arch?: number; /** معامل ارتفاع الحاجب، كي لا يختفي في الغرّة */ rise?: number};
   /** معامل سماكة خطوط العين للشخصيات المرسومة بمقياس مختلف. */
   lw?: number;
-  mouth: {x: number; y: number; hw: number; sx: number; rot?: number; profile?: boolean; /** معامل فتح الفم، كي يبقى داخل الذقن */ open?: number};
+  /** معامل اتساع العين في الدهشة والخوف، كي تبقى داخل النظارة. */
+  widen?: number;
+  mouth: {x: number; y: number; hw: number; sx: number; rot?: number; profile?: boolean; /** معامل فتح الفم، كي يبقى داخل الذقن */ open?: number; /** فراغ بين السنّين الأماميتين */ gap?: boolean};
 };
 
-export type FaceColors = {skin: Tone; brow: string; lip: string; lash: string; lid?: Tone};
+export type FaceColors = {skin: Tone; brow: string; lip: string; lash: string; lid?: Tone; /** قزحية ملوّنة بحدقة سوداء ولمعتين وأهداب إضافية. الافتراضي بؤبؤ داكن واحد. */ iris?: RichTone & {pupil: string}};
 
 type EyeMood = {
   top: number; tilt: number; bot: number; scale: number; pupil: number; px: number; py: number; arc?: boolean;
@@ -57,6 +59,28 @@ const BROW: Record<Emotion, BrowMood> = {
 
 const f = (n: number): string => n.toFixed(1);
 const poly = (p: [number, number][]): string => p.map(([x, y], i) => `${i ? 'L' : 'M'} ${f(x)} ${f(y)}`).join(' ');
+
+/** هدب يثخن نحو الخارج وينتهي بجناح، والطرف الداخلي خط رفيع. */
+const IrisLashes: FC<{upper: [number, number][]; open: boolean; s: -1 | 1; c: FaceColors; lw: number}> = ({upper, open, s, c, lw}) => {
+  const p = s < 0 ? upper : [...upper].reverse();
+  const i = open ? 7 : 3;
+  const [ox, oy] = p[i];
+  const [mx, my] = p[i + 4];
+  return (
+    <g>
+      <Line d={poly(p)} stroke={c.skin.line} w={2.6 * lw} />
+      <Line d={poly(p.slice(i, 25))} stroke={c.lash} w={4.4 * lw} />
+      <Line d={poly(p.slice(i, 17))} stroke={c.lash} w={6.6 * lw} />
+      <path
+        d={`M ${f(ox - s * 5)} ${f(oy + 3)} Q ${f(ox + s * 5)} ${f(oy + 1)} ${f(ox + s * 12)} ${f(oy - 7)} Q ${f(ox + s * 5)} ${f(oy - 5)} ${f(ox + s * 1)} ${f(oy - 6)} L ${f(mx + s * 7)} ${f(my - 10)} L ${f(mx - s * 2)} ${f(my - 2)} Z`}
+        fill={c.lash}
+        stroke={c.lash}
+        strokeWidth={1.4}
+        strokeLinejoin="round"
+      />
+    </g>
+  );
+};
 
 const Eye: FC<{e: EyeSpec; m: EyeMood; blink: number; look: {x: number; y: number}; c: FaceColors; flick: boolean; lw: number}> = ({
   e, m, blink, look, c, flick, lw,
@@ -102,6 +126,10 @@ const Eye: FC<{e: EyeSpec; m: EyeMood; blink: number; look: {x: number; y: numbe
   const px = clampL(look.x + m.px) * (rx - pr * 0.72) * 0.72 + -e.s * rx * 0.07;
   const py = clampL(look.y + m.py) * (ry - pr) * 0.72;
   const pry = pr * 1.16;
+  // القزحية الملوّنة تتقلص أقل من الحدقة، فيبقى اللون مقروءاً في الخوف والدهشة.
+  const ir = Math.min(rx * 0.66, ry * 0.6) * (0.5 + 0.5 * m.pupil);
+  const ix = clampL(look.x + m.px) * (rx - ir * 0.72) * 0.72 + -e.s * rx * 0.2 * (1 - 0.6 * Math.min(1, Math.abs(look.x + m.px)));
+  const iy = clampL(look.y + m.py) * (ry - ir) * 0.72;
   const outer = e.s < 0 ? upper[2] : upper[n - 2];
   const o = e.s * 1;
   return (
@@ -110,13 +138,27 @@ const Eye: FC<{e: EyeSpec; m: EyeMood; blink: number; look: {x: number; y: numbe
       {b < 0.97 ? (
         <Clip d={vis}>
           <path d={ball} fill={eyeWhite} />
-          <ellipse cx={f(px)} cy={f(py)} rx={f(pr)} ry={f(pry)} fill={PUPIL} />
-          <circle cx={f(px - pr * 0.32)} cy={f(py - pry * 0.38)} r={f(Math.max(3.2, pr * 0.32))} fill={shine} />
+          {c.iris ? (
+            <g transform={`translate(${f(ix)} ${f(iy)})`}>
+              <ellipse rx={f(ir)} ry={f(ir * 1.08)} fill={c.iris.shade} />
+              <ellipse cy={f(ir * 0.16)} rx={f(ir * 0.86)} ry={f(ir * 0.9)} fill={c.iris.base} />
+              <ellipse cy={f(ir * 0.56)} rx={f(ir * 0.56)} ry={f(ir * 0.4)} fill={c.iris.light} opacity={0.6} />
+              <ellipse rx={f(ir * 0.56 * m.pupil)} ry={f(ir * 0.6 * m.pupil)} fill={c.iris.pupil} />
+              <ellipse rx={f(ir)} ry={f(ir * 1.08)} fill="none" stroke={c.iris.line} strokeWidth={1.6} />
+              <circle cx={f(-ir * 0.42)} cy={f(-ir * 0.44)} r={f(ir * 0.29)} fill={shine} />
+              <circle cx={f(ir * 0.46)} cy={f(-ir * 0.42)} r={f(ir * 0.16)} fill={shine} />
+            </g>
+          ) : (
+            <>
+              <ellipse cx={f(px)} cy={f(py)} rx={f(pr)} ry={f(pry)} fill={PUPIL} />
+              <circle cx={f(px - pr * 0.32)} cy={f(py - pry * 0.38)} r={f(Math.max(3.2, pr * 0.32))} fill={shine} />
+            </>
+          )}
         </Clip>
       ) : null}
       <Line d={poly(lower)} stroke={c.skin.line} w={3 * lw} />
-      <Line d={poly(upper)} stroke={c.lash} w={6.5 * lw} />
-      {flick ? (
+      {c.iris ? <IrisLashes upper={upper} open={m.top < 0} s={e.s} c={c} lw={lw} /> : <Line d={poly(upper)} stroke={c.lash} w={6.5 * lw} />}
+      {flick && !c.iris ? (
         <Line d={`M ${f(outer[0])} ${f(outer[1])} q ${f(o * 6)} ${f(-2)} ${f(o * 11)} ${f(-8)}`} stroke={c.lash} w={5} />
       ) : null}
     </g>
@@ -131,14 +173,14 @@ const Brow: FC<{e: EyeSpec; m: BrowMood; emotion: Emotion; spec: FaceLayout['bro
   const m = profile && emotion === 'scared' ? {up: 0.24, inner: 0.5, outer: -0.12, arch: -0.24} : mood;
   // التفكير: حاجب مرفوع وآخر منخفض.
   const asym = emotion === 'thinking' ? (e.s < 0 ? {up: -0.12, inner: -0.1} : {up: 0.32, inner: 0.05}) : {up: 0, inner: 0};
-  const y = e.y - spec.up - (m.up + asym.up) * u;
+  const y = e.y - spec.up - (m.up + asym.up) * (m.up + asym.up > 0 ? (spec.rise ?? 1) : 1) * u;
   const L = spec.len * k;
   const xi = e.x - e.s * L * 0.46;
   const xo = e.x + e.s * L * 0.54;
   const yi = y - (m.inner + asym.inner + (spec.tilt ?? 0)) * u;
   const yo = y - m.outer * u;
   const cx = e.x + e.s * L * 0.08;
-  const cy = (yi + yo) / 2 - m.arch * u * 1.5;
+  const cy = (yi + yo) / 2 - (m.arch + (spec.arch ?? 0)) * u * 1.5;
   const w = spec.w;
   return (
     <path
@@ -249,6 +291,21 @@ const MouthShape: FC<{emotion: Emotion; mouth: Mouth; spec: FaceLayout['mouth'];
   const lineCol = c.skin.line;
   const mid = (up + dn) / 2;
 
+  // سنّان أماميتان كبيرتان بينهما فراغ يظهر منه جوف الفم.
+  const lipY = (x: number): number => up + (yc - up) * (x / hw) ** 2;
+  const gapTeeth = (h: number, end: number): ReactNode =>
+    ([-1, 1] as const).map((s) => {
+      const g = 1.9 * u;
+      const e1 = Math.max(hw * end, 12 * u);
+      return (
+        <path
+          key={s}
+          d={`M ${f(s * g * 0.7)} ${f(up - 26 * u)} L ${f(s * e1)} ${f(lipY(e1) - 26 * u)} L ${f(s * e1)} ${f(lipY(e1) + h * 0.1)} Q ${f(s * e1 * 0.92)} ${f(lipY(e1 * 0.8) + h)} ${f(s * e1 * 0.62)} ${f(lipY(e1 * 0.6) + h * 1.04)} L ${f(s * g * 2.6)} ${f(up + h * 1.18)} Q ${f(s * g * 1.3)} ${f(up + h * 1.18)} ${f(s * g * 1.15)} ${f(up + h * 0.85)} Z`}
+          fill={TEETH}
+        />
+      );
+    });
+
   let body;
   if (open <= 0) {
     body = (
@@ -275,7 +332,9 @@ const MouthShape: FC<{emotion: Emotion; mouth: Mouth; spec: FaceLayout['mouth'];
           ) : null}
           {art.tongue === 'low' ? <ellipse cx={0} cy={f(dn + 3 * u)} rx={f(hw * 0.62)} ry={f(open * 0.34)} fill={TONGUE} /> : null}
           {art.tongue === 'big' ? <ellipse cx={f(hw * 0.04)} cy={f(dn + 2 * u)} rx={f(hw * 0.66)} ry={f(open * 0.42)} fill={TONGUE} /> : null}
-          {art.teethTop ? (
+          {art.teethTop && spec.gap && !profile ? gapTeeth(art.teethTop * u * 1.15, 0.7) : null}
+          {art.clench && spec.gap && !profile ? <path d={`M ${f(-2.2 * u)} ${f(up - 9 * u)} L ${f(2.2 * u)} ${f(up - 9 * u)} L ${f(1.6 * u)} ${f(mid)} L ${f(-1.6 * u)} ${f(mid)} Z`} fill={mouthInside} /> : null}
+          {art.teethTop && !(spec.gap && !profile) ? (
             <path
               d={`M ${f(L)} ${f(yl - 30 * u)} L ${f(R)} ${f(yr - 30 * u)} L ${f(R)} ${f(yr + 2 * u)} C ${f(hx)} ${f(topY + art.teethTop * u * 1.25)} ${f(-hx)} ${f(topY + art.teethTop * u * 1.25)} ${f(L)} ${f(yl + 2 * u)} Z`}
               fill={TEETH}
@@ -289,7 +348,8 @@ const MouthShape: FC<{emotion: Emotion; mouth: Mouth; spec: FaceLayout['mouth'];
               strokeWidth={3 * u}
             />
           ) : null}
-          {art.bite ? (
+          {art.bite && spec.gap && !profile ? gapTeeth(12 * u, 0.6) : null}
+          {art.bite && !(spec.gap && !profile) ? (
             <path
               d={`M ${f(-hw * 0.62)} ${f(-40 * u)} L ${f(hw * 0.62)} ${f(-40 * u)} L ${f(hw * 0.56)} ${f(up + 11 * u)} Q 0 ${f(up + 17 * u)} ${f(-hw * 0.56)} ${f(up + 11 * u)} Z`}
               fill={TEETH}
@@ -317,14 +377,15 @@ const MouthShape: FC<{emotion: Emotion; mouth: Mouth; spec: FaceLayout['mouth'];
   );
 };
 
-export const Face: FC<{layout: FaceLayout; c: FaceColors; flick?: boolean; sweatAt?: [number, number]} & PuppetProps> = ({
-  layout, c, flick = false, sweatAt, emotion = 'neutral', mouth = 'X', blink = 0, lookAt = {x: 0, y: 0},
+export const Face: FC<{layout: FaceLayout; c: FaceColors; flick?: boolean; sweatAt?: [number, number]; /** يُرسم فوق العينين وتحت الحاجبين. */ glasses?: ReactNode} & PuppetProps> = ({
+  layout, c, flick = false, sweatAt, glasses, emotion = 'neutral', mouth = 'X', blink = 0, lookAt = {x: 0, y: 0},
 }) => (
   <g>
     <MouthShape emotion={emotion} mouth={mouth} spec={layout.mouth} c={c} />
     {layout.eyes.map((e) => (
-      <Eye key={e.x} e={e} m={EYE[emotion]} blink={blink} look={lookAt} c={c} flick={flick} lw={layout.lw ?? 1} />
+      <Eye key={e.x} e={e} m={layout.widen === undefined ? EYE[emotion] : {...EYE[emotion], scale: 1 + (EYE[emotion].scale - 1) * layout.widen}} blink={blink} look={lookAt} c={c} flick={flick} lw={layout.lw ?? 1} />
     ))}
+    {glasses}
     {layout.eyes.map((e) => (
       <Brow key={e.x} e={e} m={BROW[emotion]} emotion={emotion} spec={layout.brow} color={c.brow} k={e.rx / layout.eyes[0].rx} profile={layout.mouth.profile === true} />
     ))}

@@ -8,7 +8,7 @@ export const SHEET_POSES: Record<CharacterId, SheetPose[]> = {
   tala: [
     {label: 'إشارة', props: {emotion: 'happy', mouth: 'D', pose: {upperArmL: -108, lowerArmL: -48, handShapeL: 'open', torso: -3, head: 5, secondary: 3, upperArmR: 20, lowerArmR: -70, handShapeR: 'fist'}}},
     {label: 'مشي', dx: 40, props: {view: 'side', emotion: 'happy', pose: {torso: 2, upperLegR: -30, lowerLegR: 8, footR: -4, upperLegL: 34, lowerLegL: 24, footL: 18, upperArmR: 36, lowerArmR: -26, upperArmL: -24, lowerArmL: -34, rootY: 15, secondary: 4}}},
-    {label: 'قفز', dx: 34, props: {view: 'three_quarter', emotion: 'laughing', pose: {upperLegR: 26, lowerLegR: 62, upperLegL: -46, lowerLegL: 78, footL: 10, upperArmR: 118, lowerArmR: 14, upperArmL: -106, lowerArmL: -16, rootY: -70, handShapeL: 'open', handShapeR: 'open', secondary: -9}}},
+    {label: 'قفز', dx: 40, props: {view: 'three_quarter', emotion: 'laughing', pose: {upperLegR: 14, lowerLegR: 70, upperLegL: -46, lowerLegL: 78, footL: 10, upperArmR: 118, lowerArmR: 14, upperArmL: -106, lowerArmL: -16, rootY: -70, handShapeL: 'open', handShapeR: 'open', secondary: -9}}},
   ],
   nuwayr: [
     {label: 'تفكير', props: {emotion: 'thinking', pose: {upperArmR: -14, lowerArmR: -138, handR: -4, handShapeR: 'point', upperArmL: 14, lowerArmL: 78, head: -5}}},
