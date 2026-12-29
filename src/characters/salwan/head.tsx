@@ -195,6 +195,9 @@ const WRINKLES: Record<View, string[]> = {
   side: ['M 74 -62 C 58 -58 50 -46 54 -28', 'M 46 -71 C 52 -66 60 -66 66 -70', 'M 34 -92 L 25 -90 M 35 -84 L 27 -79'],
 };
 
+/** خط ما تحت العين محذوف في الأسلوب المبسط، والبقية تحفظ عمرها. */
+const UNDER_EYE = /C [-\d]+ -6[56] /;
+
 const Nose: FC<{view: View}> = ({view}) =>
   view === 'side' ? (
     <Fold d="M 91 -57 C 84 -54 80 -60 85 -66" c={P.skin.line} w={2.8} />
@@ -225,7 +228,7 @@ export const Head: FC<{view: View} & PuppetProps> = ({view, ...p}) => (
       ))}
     </Part>
     <Clip d={FACE_SHAPE[view]}>
-      {WRINKLES[view].map((d) => <Fold key={d} d={d} c={P.skin.line} w={2.4} o={0.55} />)}
+      {WRINKLES[view].filter((d) => !UNDER_EYE.test(d)).map((d) => <Fold key={d} d={d} c={P.skin.line} w={2.8} o={0.45} keep />)}
     </Clip>
     <Nose view={view} />
     <Face

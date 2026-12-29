@@ -1,4 +1,4 @@
-/** أدوات الرسم الغني المشتركة: قطعة بتدرج هادئ ولمعة، وخط خارجي يثخن في جهة الظل. */
+/** أدوات الرسم المشتركة: قطعة شبه مسطحة وخط خارجي رفيع. */
 import type {FC, ReactNode} from 'react';
 import {Clip, hashId} from './core';
 import type {RichTone} from '../palette';
@@ -18,10 +18,7 @@ const Grad: FC<{c: RichTone; dir: Dir}> = ({c, dir}) => (
 );
 
 export const Ink: FC<{d: string; c: string; w?: number}> = ({d, c, w = 4.6}) => (
-  <g fill="none" stroke={c} strokeLinejoin="round" strokeLinecap="round">
-    <path d={d} strokeWidth={w * 0.78} />
-    <path d={d} strokeWidth={w * 0.66} transform="translate(0.8 1.2)" />
-  </g>
+  <path d={d} fill="none" stroke={c} strokeWidth={w * 0.62} strokeLinejoin="round" strokeLinecap="round" />
 );
 
 export const Part: FC<{
@@ -39,10 +36,14 @@ export const Part: FC<{
   </g>
 );
 
-/** خط تفصيلي رفيع: ثنية قماش أو درزة أو خصلة. */
-export const Fold: FC<{d: string; c: string; w?: number; o?: number; dash?: string}> = ({d, c, w = 2.4, o = 1, dash}) => (
-  <path d={d} fill="none" stroke={c} strokeWidth={w} strokeLinecap="round" strokeLinejoin="round" opacity={o} strokeDasharray={dash} />
-);
+/**
+ * خط تفصيلي رفيع: ثنية قماش أو خصلة. الأسلوب المبسط يحذف الخط الباهت (o أقل من 0.85) والدرزات،
+ * إلا ما وُسم keep لأنه يحمل ملمح الشخصية.
+ */
+export const Fold: FC<{d: string; c: string; w?: number; o?: number; dash?: string; keep?: boolean}> = ({d, c, w = 2.4, o = 1, dash, keep}) =>
+  !keep && (o < 0.85 || dash) ? null : (
+    <path d={d} fill="none" stroke={c} strokeWidth={w * 0.72} strokeLinecap="round" strokeLinejoin="round" opacity={o} strokeDasharray={dash} />
+  );
 
 /** شريط بعرض ثابت على مسار، بحافتين داكنتين. */
 export const Ribbon: FC<{d: string; c: RichTone; w: number}> = ({d, c, w}) => (

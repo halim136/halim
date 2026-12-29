@@ -1,5 +1,5 @@
 /**
- * نسخة محلية من أدوات _rig/paint.tsx بفارق واحد: إزاحة الخط تكبر مع سماكته،
+ * نسخة محلية من أدوات _rig/paint.tsx بفارق واحد: خط أسمك،
  * لأن فتات يُرسم أكبر من حجمه أربع مرات (worldScale = 0.25).
  */
 import type {FC, ReactNode} from 'react';
@@ -11,8 +11,7 @@ export const W = 16.5;
 
 export const Ink: FC<{d: string; c: string; w?: number}> = ({d, c, w = W}) => (
   <g fill="none" stroke={c} strokeLinejoin="round" strokeLinecap="round">
-    <path d={d} strokeWidth={w * 0.78} />
-    <path d={d} strokeWidth={w * 0.66} transform={`translate(${w * 0.17} ${w * 0.26})`} />
+    <path d={d} strokeWidth={w * 0.66} />
   </g>
 );
 

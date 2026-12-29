@@ -272,12 +272,6 @@ const Glasses: FC<{view: View}> = ({view}) =>
     </g>
   );
 
-const FRECKLES: Record<View, [number, number, number][]> = {
-  front: [[-9, -88, 1.7], [-3, -92, 1.3], [4, -90, 1.8], [10, -86, 1.5], [0, -85, 1.3], [-60, -60, 1.6], [-68, -65, 1.4], [60, -60, 1.6], [68, -65, 1.4]],
-  three_quarter: [[24, -87, 1.7], [31, -91, 1.4], [37, -87, 1.7], [29, -83, 1.3], [-28, -58, 1.7], [-37, -62, 1.4], [-32, -52, 1.3], [80, -58, 1.5], [86, -62, 1.3]],
-  side: [[66, -66, 1.7], [58, -61, 2], [50, -66, 1.6], [44, -60, 1.8], [52, -55, 1.5], [62, -54, 1.4], [38, -66, 1.3]],
-};
-
 const Nose: FC<{view: View}> = ({view}) => {
   if (view === 'side') return <Fold d="M 97 -50 C 92 -47 87 -51 90 -57" c={P.skin.line} w={2.8} />;
   const x = view === 'front' ? 0 : 38;
@@ -342,9 +336,6 @@ export const HeadFront: FC<{view: View; sway: number} & PuppetProps> = ({view, s
       </Turn>
     ))}
     <Lamp view={view} />
-    {FRECKLES[view].map(([x, y, r]) => (
-      <circle key={`${x} ${y}`} cx={x} cy={y} r={r} fill={P.freckle} opacity={0.75} />
-    ))}
     <Nose view={view} />
     <Face
       layout={FACE[view]}

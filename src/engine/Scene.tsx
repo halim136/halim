@@ -2,6 +2,7 @@
 import {useMemo} from 'react';
 import type {FC, ReactNode} from 'react';
 import {BACKGROUNDS} from '../backgrounds';
+import {Wash} from '../backgrounds/Wash';
 import type {BackgroundDef, BackgroundLayer} from '../backgrounds/types';
 import {cameraAt, edgesFor, layerFraming} from './camera';
 import type {Framing} from './camera';
@@ -59,6 +60,7 @@ export const Scene: FC<{shot: TimelineShot; /** إطار اللقطة */ frame: 
   return (
     <svg width={WIDTH} height={HEIGHT} viewBox={`0 0 ${WIDTH} ${HEIGHT}`} style={{position: 'absolute', inset: 0}}>
       {bg.layers.filter((l) => l.plane === 'behind').map(layer)}
+      <Cam f={layerFraming(cam, 0.98)}><Wash time={shot.time} /></Cam>
       {plane('back')}
       {bg.layers.filter((l) => l.plane === 'mid').map(layer)}
       {plane('front')}
