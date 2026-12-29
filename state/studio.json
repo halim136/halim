@@ -5,14 +5,21 @@
     "environment_and_scaffold": "done",
     "gate1_concept": "approved",
     "bible_and_season": "done",
-    "character_sheet": "done",
-    "gate2_characters": "awaiting_approval",
+    "character_sheet": "in_progress",
+    "gate2_characters": "pending",
     "engine_and_pilot": "pending",
     "gate3_pilot": "pending",
-    "voice_trial": "in_progress"
+    "voice_trial": "awaiting_approval"
   },
   "chosen_concept": "وادي الوهاميش",
   "series_name": "وادي الوهاميش",
   "voice_source": "tts_trial: VoxCPM2 (Apache-2.0)",
-  "updated_at": "2026-12-29"
+  "updated_at": "2026-12-29",
+  "tala_design": "user-supplied design 2026-12-29, made by the user with Muse; user states they own it",
+  "voices_chosen": {
+    "tala": 23,
+    "nuwayr": 47,
+    "salwan": 53,
+    "futat": 89
+  }
 }

@@ -8,7 +8,7 @@
         11,
         23
       ],
-      "chosen": 11
+      "chosen": 23
     },
     "nuwayr": {
       "design": "A shy 10-year-old boy, soft childlike voice, calm, careful and precise, slightly slow, clear Modern Standard Arabic",
@@ -17,7 +17,7 @@
         31,
         47
       ],
-      "chosen": 31
+      "chosen": 47
     },
     "salwan": {
       "design": "A 60-year-old woman, warm deep mature voice, dignified veteran radio announcer, gentle humor, measured pace, clear Modern Standard Arabic",
@@ -26,7 +26,7 @@
         53,
         67
       ],
-      "chosen": 67
+      "chosen": 53
     },
     "futat": {
       "design": "A tiny cartoon creature, very high-pitched squeaky thin voice, pompous and theatrical, giving a grand villain speech, comedic, clear Modern Standard Arabic",
@@ -35,7 +35,7 @@
         71,
         89
       ],
-      "chosen": 71
+      "chosen": 89
     }
   },
   "emotionStyles": {
