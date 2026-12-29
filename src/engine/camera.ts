@@ -5,7 +5,7 @@ import {CHARACTERS} from '../characters';
 import {clamp, lerp, smooth} from '../motions';
 import type {Camera, Focus, TimelineShot} from './schema';
 import {resolveAt} from './timeline';
-import {ASPECT, placeAt, WORLD_H, WORLD_W} from './track';
+import {ASPECT, placeAt, sizeAt, WORLD_H, WORLD_W} from './track';
 import type {Track} from './track';
 
 /** مركز الإطار وارتفاعه بوحدات العالم. العرض = h × 16/9. */
@@ -25,7 +25,7 @@ const subjectOf = (ref: string, tracks: Track[], bg: BackgroundDef, at: (t: Trac
   if (t) {
     const d = CHARACTERS[t.id];
     const p = placeAt(t, at(t));
-    const ws = d.worldScale;
+    const ws = d.worldScale * sizeAt(t, at(t));
     const st = t.states[t.states.length - 1];
     return {
       x: p.x, half: d.height * ws * 0.22, top: p.y - (d.height + (d.overhead ?? 0)) * ws, bottom: p.y,
@@ -57,6 +57,11 @@ export const frameSubjects = (size: Size, subs: Subject[]): Framing => {
   }
   const tall = s.bottom - s.top;
   if (size === 'medium') {
+    // وهموش كبير: رأسه جسمه، فيظهر كاملاً والترجمة تحت قدميه.
+    if (s.headR * 2 > tall * 0.8 && tall > 340) {
+      const h = tall * 1.35;
+      return {cx: s.x + s.dir * 0.07 * h * ASPECT, cy: s.bottom + 0.2 * h - h / 2, h};
+    }
     const h = Math.max(tall * 0.84, 340);
     return {cx: s.x + s.dir * 0.07 * h * ASPECT, cy: h > tall ? s.bottom - tall / 2 + 0.05 * h : s.top - 0.09 * h + h / 2, h};
   }

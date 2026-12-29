@@ -22,10 +22,13 @@ const TAG: Record<CharacterId, string> = {
   nuwayr: 'الشريك، 10 سنوات. الطول 3.65 رأس',
   salwan: 'المذيعة، نحو 60 سنة. الطول 4.4 رأس',
   futat: 'الوهموش الصغير. الطول 0.55 رأس',
+  baqbaq: 'وهموش الحلقة الأولى. من 0.5 إلى 6 رؤوس',
+  haddar: 'قبطان العبّارة',
+  sunbula: 'خبّازة السوق',
 };
 
 /** الزاوية الأوضح ظلاً لكل شخصية. */
-const SHADOW_VIEW: Record<CharacterId, View> = {tala: 'front', nuwayr: 'three_quarter', salwan: 'front', futat: 'three_quarter'};
+const SHADOW_VIEW: Record<CharacterId, View> = {tala: 'front', nuwayr: 'three_quarter', salwan: 'front', futat: 'three_quarter', baqbaq: 'three_quarter', haddar: 'three_quarter', sunbula: 'three_quarter'};
 
 /** توهج مصباح تالة شبه شفاف، فيُقطع كي يبقى ظلها مصمتاً. */
 const SHADOW = (id: CharacterId): string => (id === 'tala' ? 'url(#solid-shadow)' : 'brightness(0)');
@@ -69,7 +72,7 @@ const Sheet: FC<{id: CharacterId}> = ({id}) => {
   // صف الأجسام: كل الخلايا بالمقياس نفسه وعلى خط أرض واحد.
   const rowY = 160;
   const rowH = 880;
-  const k = {tala: 0.72, nuwayr: 0.72, salwan: 0.6, futat: 0.63}[id];
+  const k = {tala: 0.72, nuwayr: 0.72, salwan: 0.6, futat: 0.63, baqbaq: 0.63, haddar: 0.66, sunbula: 0.68}[id];
   const ground = rowH - 78;
   const cells: {label: string; props: PuppetProps; dx?: number; w: number; black?: boolean; group: number}[] = [
     ...VIEWS.map((view) => ({label: VIEW_AR[view], props: {view}, w: 1, group: 0})),
@@ -143,7 +146,7 @@ const Sheet: FC<{id: CharacterId}> = ({id}) => {
 
 /** الأطوال النسبية الصحيحة: كل شخصية بمقياس worldScale على خط أرض واحد، والظلال تحتها. */
 const Lineup: FC = () => {
-  const xs: Record<CharacterId, number> = {salwan: 2190, nuwayr: 1690, tala: 1230, futat: 830};
+  const xs: Partial<Record<CharacterId, number>> = {salwan: 2190, nuwayr: 1690, tala: 1230, futat: 830};
   const order: CharacterId[] = ['salwan', 'nuwayr', 'tala', 'futat'];
   const G = 1220;
   const K = 0.9;
@@ -155,7 +158,7 @@ const Lineup: FC = () => {
       </g>
     );
   };
-  const sx: Record<CharacterId, number> = {salwan: 1980, nuwayr: 1540, tala: 1120, futat: 800};
+  const sx: Partial<Record<CharacterId, number>> = {salwan: 1980, nuwayr: 1540, tala: 1120, futat: 800};
   return (
     <AbsoluteFill style={{background: S.bg}}>
       <div style={{position: 'absolute', right: 60, top: 14, direction: 'rtl', display: 'flex', alignItems: 'baseline', gap: 36, fontFamily: FONT, color: S.ink}}>
@@ -170,11 +173,11 @@ const Lineup: FC = () => {
         <rect x={0} y={G} width={W} height={8} fill={S.rule} />
         <circle cx={400} cy={690} r={240} fill={S.card} stroke={S.rule} strokeWidth={8} />
         <g transform="translate(400 860)">{draw('futat', 0, false, 2.6)}</g>
-        <g transform={`translate(0 ${G}) scale(${K})`}>{order.map((id) => draw(id, xs[id] / K, false))}</g>
+        <g transform={`translate(0 ${G}) scale(${K})`}>{order.map((id) => draw(id, (xs[id] ?? 0) / K, false))}</g>
         <rect x={60} y={1330} width={W - 120} height={440} rx={26} fill={S.cardAlt} />
         <g transform="translate(0 1744)">
           {order.map((id) => (
-            <g key={id} transform={`translate(${sx[id]} 0) scale(0.35)`}>{draw(id, 0, true)}</g>
+            <g key={id} transform={`translate(${sx[id] ?? 0} 0) scale(0.35)`}>{draw(id, 0, true)}</g>
           ))}
           <g transform="translate(400 0)">{draw('futat', 0, true, 2.4)}</g>
         </g>
@@ -183,7 +186,7 @@ const Lineup: FC = () => {
         <Label key={n} style={{position: 'absolute', left: 60, width: 80, top: G - n * 250 * K - 22, color: S.soft, fontWeight: 800}}>{n}</Label>
       ))}
       {order.map((id) => (
-        <Label key={id} style={{position: 'absolute', width: 360, left: xs[id] - 180, top: G + 30, fontSize: 48, fontWeight: 800}}>{CHARACTERS[id].nameAr}</Label>
+        <Label key={id} style={{position: 'absolute', width: 360, left: (xs[id] ?? 0) - 180, top: G + 30, fontSize: 48, fontWeight: 800}}>{CHARACTERS[id].nameAr}</Label>
       ))}
       <Label style={{position: 'absolute', left: 220, width: 360, top: 940, color: S.soft}}>فُتات مكبّراً</Label>
       <Label style={{position: 'absolute', right: 100, top: 1350, color: S.soft}}>اختبار الظل</Label>

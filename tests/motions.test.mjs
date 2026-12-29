@@ -50,7 +50,7 @@ test("لا قفزة مفاجئة بين وضعيتين متتاليتين", () =
       if (prev) for (const k of JOINTS) {
         const d = Math.abs(p[k] - prev[k]);
         const arm = k.includes("Arm");
-        const lim = arm ? (take.has(c.name) ? 95 : fast.has(c.name) ? 75 : 45) : k.includes("Leg") ? c.character === "futat" ? 360 /* ساقه 64 وحدة ويغطيها جسمه، وتفحصها اختبارات القدم */ : (fast.has(c.name) || c.name === "walk" ? 70 : 34) : 24;
+        const lim = arm ? (take.has(c.name) ? 95 : fast.has(c.name) ? 75 : 45) : k.includes("Leg") ? ["futat", "baqbaq"].includes(c.character) ? 360 /* ساقه 64 وحدة ويغطيها جسمه، وتفحصها اختبارات القدم */ : (fast.has(c.name) || c.name === "walk" ? 70 : 34) : 24;
         if (d > lim) worst.push(`${c.character} ${c.view} ${c.name} f${f} ${k} ${d.toFixed(0)}`);
       }
       prev = p;

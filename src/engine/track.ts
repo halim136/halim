@@ -6,6 +6,7 @@ import {random} from 'remotion';
 import type {BackgroundDef} from '../backgrounds/types';
 import {CHARACTERS} from '../characters';
 import type {CharacterId, Emotion, Mouth, Pose, View} from '../characters';
+import {overshoot} from '../motions/core';
 import {blendWeights, clamp, gazeAt, HAS_GAZE, lerp, mixSpec, PROFILE, smooth, solve, SPEECH_MOTIONS, specOf} from '../motions';
 import type {MotionInput, MotionName, MotionParams, Spec, TravelMotion} from '../motions';
 import {FPS, HEIGHT, WIDTH} from './schema';
@@ -29,7 +30,7 @@ export const placeOf = (bg: BackgroundDef, p: PlaceRef, prev?: Place): Place => 
 
 type Move = {f0: number; f1: number; a: Place; b: Place; kind: TravelMotion; stride: number; hops: number};
 type MotionSeg = {f: number; name: MotionName; params: MotionParams; seed: string; move?: Move};
-type StateSeg = {f: number; emotion?: Emotion; view: View; flip?: boolean; lookAt: LookAt; hold: string | null; attachments: AttachmentRef[]; cup: boolean};
+type StateSeg = {f: number; emotion?: Emotion; view: View; flip?: boolean; lookAt: LookAt; hold: string | null; attachments: AttachmentRef[]; cup: boolean; vest: boolean; size: number};
 export type Track = {
   id: CharacterId; shot: TimelineShot; base: Place; motions: MotionSeg[]; states: StateSeg[]; moves: Move[]; exitAt: number;
 };
@@ -38,8 +39,8 @@ const HOP = 34;
 const hopAir = (t: number): number => smooth((t - 9) / 12);
 
 /** إطارات الانتقال من السرعة الطبيعية للشخصية. */
-const makeMove = (id: CharacterId, a: Place, b: Place, kind: TravelMotion, f0: number, frames?: number, f1?: number): Move => {
-  const ws = CHARACTERS[id].worldScale;
+const makeMove = (id: CharacterId, a: Place, b: Place, kind: TravelMotion, f0: number, frames?: number, f1?: number, size = 1): Move => {
+  const ws = CHARACTERS[id].worldScale * size;
   const pr = PROFILE[id];
   const d = Math.hypot(b.x - a.x, b.y - a.y);
   if (kind === 'jump') {
@@ -84,7 +85,7 @@ export type Edges = {left: number; right: number};
 export const buildTrack = (shot: TimelineShot, c: ShotCharacter, bg: BackgroundDef, edges: Edges = {left: 0, right: WORLD_W}): Track => {
   const id = c.id;
   const base = placeOf(bg, c);
-  const half = 0.26 * CHARACTERS[id].height * CHARACTERS[id].worldScale + 40;
+  const half = 0.26 * CHARACTERS[id].height * CHARACTERS[id].worldScale * Math.max(c.size ?? 1, ...c.beats.map((b) => b.size ?? 0)) + 40;
   const end = shot.durationInFrames;
   const edge = (side: 'left' | 'right' | number): Place => ({...base, x: side === 'left' ? edges.left - half : side === 'right' ? edges.right + half : side * WORLD_W});
   const seedOf = (f: number): string => `${shot.id}/${id}/${f}`;
@@ -99,11 +100,11 @@ export const buildTrack = (shot: TimelineShot, c: ShotCharacter, bg: BackgroundD
     addMotion(m.f1, then, params);
   };
   const states: StateSeg[] = [{
-    f: 0, emotion: c.emotion, view: c.view, flip: c.flip, lookAt: c.lookAt ?? 'auto', hold: c.hold ?? null, attachments: c.attachments ?? [], cup: c.cup ?? true,
+    f: 0, emotion: c.emotion, view: c.view, flip: c.flip, lookAt: c.lookAt ?? 'auto', hold: c.hold ?? null, attachments: c.attachments ?? [], cup: c.cup ?? true, vest: c.vest ?? false, size: c.size ?? 1,
   }];
   let pos = base;
   if (c.enter) {
-    const m = makeMove(id, edge(c.enter.side), base, c.enter.motion, c.enter.at === undefined ? 0 : resolveAt(c.enter.at, shot), c.enter.frames);
+    const m = makeMove(id, edge(c.enter.side), base, c.enter.motion, c.enter.at === undefined ? 0 : resolveAt(c.enter.at, shot), c.enter.frames, undefined, c.size);
     travel(m, c.motion, c.params);
   } else addMotion(-(c.warm ?? 0), c.motion, c.params);
 
@@ -112,12 +113,12 @@ export const buildTrack = (shot: TimelineShot, c: ShotCharacter, bg: BackgroundD
     const last = states[states.length - 1];
     states.push({
       f, emotion: b.emotion ?? last.emotion, view: b.view ?? last.view, flip: b.flip ?? last.flip, lookAt: b.lookAt ?? last.lookAt,
-      hold: b.hold === undefined ? last.hold : b.hold, attachments: b.attachments ?? last.attachments, cup: b.cup ?? last.cup,
+      hold: b.hold === undefined ? last.hold : b.hold, attachments: b.attachments ?? last.attachments, cup: b.cup ?? last.cup, vest: b.vest ?? last.vest, size: b.size ?? last.size,
     });
     if (b.x !== undefined || b.anchor !== undefined || b.dx !== undefined) {
       const to = placeOf(bg, b, pos);
       const kind = b.motion === 'run' || b.motion === 'jump' ? b.motion : 'walk';
-      const m = makeMove(id, pos, to, kind, f, b.frames);
+      const m = makeMove(id, pos, to, kind, f, b.frames, undefined, states[states.length - 1].size);
       travel(m, b.then ?? 'idle', b.params);
       pos = to;
       // الاتجاه بعد الوصول هو اتجاه السير، ما لم يحدده beat.
@@ -126,7 +127,7 @@ export const buildTrack = (shot: TimelineShot, c: ShotCharacter, bg: BackgroundD
   }
   let exitAt = Infinity;
   if (c.exit) {
-    const m = makeMove(id, pos, edge(c.exit.side), c.exit.motion, c.exit.at === undefined ? -1 : resolveAt(c.exit.at, shot), c.exit.frames, end);
+    const m = makeMove(id, pos, edge(c.exit.side), c.exit.motion, c.exit.at === undefined ? -1 : resolveAt(c.exit.at, shot), c.exit.frames, end, states[states.length - 1].size);
     travel(m, 'idle');
     exitAt = m.f0;
   }
@@ -156,6 +157,18 @@ const lastBy = <T extends {f: number}>(list: T[], f: number): T => {
   let r = list[0];
   for (const x of list) if (x.f <= f) r = x;
   return r;
+};
+
+const GROW = 16;
+/** الحجم عند الإطار: ينتقل من حجم الحالة السابقة إلى الحالية مع تجاوز خفيف. */
+export const sizeAt = (t: Pick<Track, 'states'>, f: number): number => {
+  let v = t.states[0].size;
+  for (let i = 1; i < t.states.length; i++) {
+    const s = t.states[i];
+    if (s.size === t.states[i - 1].size || f < s.f) continue;
+    v = lerp(v, s.size, overshoot((f - s.f) / GROW, 1.2));
+  }
+  return v;
 };
 
 export const speakingLine = (shot: TimelineShot, f: number, id?: CharacterId) =>
@@ -197,7 +210,7 @@ const specAt = (t: Track, f: number) => {
   const run = (m: MotionSeg): ReturnType<typeof specOf> => {
     const extra: Partial<MotionInput> = {};
     if (m.move && m.move.kind !== 'jump') {
-      const d = Math.hypot(m.move.b.x - m.move.a.x, m.move.b.y - m.move.a.y) / CHARACTERS[t.id].worldScale;
+      const d = Math.hypot(m.move.b.x - m.move.a.x, m.move.b.y - m.move.a.y) / (CHARACTERS[t.id].worldScale * sizeAt(t, f));
       extra.distance = d * progress(m.move, f);
       extra.stride = m.move.stride;
     }
@@ -220,7 +233,7 @@ const lag = (t: Track, f: number): number => {
   const N = 14;
   const d = (g: number): number => {
     const {spec} = specAt(t, g);
-    const ws = CHARACTERS[t.id].worldScale;
+    const ws = CHARACTERS[t.id].worldScale * sizeAt(t, f);
     const dirn = facing(t, g).flip ? -1 : 1;
     return spec.torso + 0.6 * spec.head + (spec.rootX + (placeAt(t, g).x * dirn) / ws) * 0.045 - spec.rootY * 0.03;
   };
@@ -239,7 +252,7 @@ const lag = (t: Track, f: number): number => {
   return y - last;
 };
 
-const headTop = (id: CharacterId, p: Place): {x: number; y: number} => ({x: p.x, y: p.y + CHARACTERS[id].headFrame.y * CHARACTERS[id].worldScale});
+const headTop = (id: CharacterId, p: Place, size: number): {x: number; y: number} => ({x: p.x, y: p.y + CHARACTERS[id].headFrame.y * CHARACTERS[id].worldScale * size});
 
 export type Gaze = {x: number; y: number};
 /** اتجاه النظر على الشاشة. */
@@ -247,7 +260,7 @@ const gazeRaw = (t: Track, f: number, all: Track[], bg: BackgroundDef, camera: G
   const s = lastBy(t.states, f);
   const {flip, view} = facing(t, f);
   const side = flip ? -1 : 1;
-  const me = headTop(t.id, placeAt(t, f));
+  const me = headTop(t.id, placeAt(t, f), sizeAt(t, f));
   const to = (p: Gaze): Gaze => {
     const dx = p.x - me.x;
     const dy = p.y - me.y;
@@ -260,7 +273,7 @@ const gazeRaw = (t: Track, f: number, all: Track[], bg: BackgroundDef, camera: G
   if (s.lookAt === 'camera') return view === 'front' ? {x: 0, y: 0} : to(camera);
   if (s.lookAt !== 'auto') {
     const other = all.find((o) => o.id === s.lookAt);
-    if (other) return to(headTop(other.id, placeAt(other, f)));
+    if (other) return to(headTop(other.id, placeAt(other, f), sizeAt(other, f)));
     const a = bg.anchors[s.lookAt];
     if (!a) throw new Error(`اللقطة ${t.shot.id}: lookAt "${s.lookAt}" ليس شخصية فيها ولا anchor في ${bg.id}`);
     return to({x: a.x, y: a.y - 120});
@@ -273,7 +286,7 @@ const gazeRaw = (t: Track, f: number, all: Track[], bg: BackgroundDef, camera: G
   const talk = speakingLine(t.shot, f);
   if (talk && talk.character !== t.id && !motion.move) {
     const o = all.find((k) => k.id === talk.character);
-    if (o) return to(headTop(o.id, placeAt(o, f)));
+    if (o) return to(headTop(o.id, placeAt(o, f), sizeAt(o, f)));
   }
   return ahead;
 };
@@ -311,7 +324,7 @@ export const mouthAt = (cues: Lipsync | undefined, sec: number): Mouth => {
 
 export type CharacterFrame = {
   id: CharacterId; place: Place; view: View; flip: boolean; emotion: Emotion; mouth: Mouth; pose: Pose; blink: number;
-  lookAt: Gaze; cup: boolean; hold: string | null; attachments: AttachmentRef[]; speaking: boolean; motion: MotionName; sway: number;
+  lookAt: Gaze; cup: boolean; vest: boolean; size: number; hold: string | null; attachments: AttachmentRef[]; speaking: boolean; motion: MotionName; sway: number;
 };
 
 /** انضغاط قصير يخفي تبديل الزاوية أو الاتجاه. */
@@ -351,7 +364,7 @@ export const characterAt = (t: Track, rawFrame: number, all: Track[], bg: Backgr
   const sec = line ? (f + 1 - (line.from - t.shot.from)) / FPS : 0;
   return {
     id: t.id, place: placeAt(t, f), view, flip, emotion: emotionOf(t, f), mouth: line ? mouthAt(lipsync[line.id], sec) : 'X',
-    pose: holds(s) ? {...solve(rig, out, cup), handShapeR: 'fist'} : solve(rig, out, cup), blink: blinkAt(t, f), lookAt: local, cup, hold: s.hold, attachments: s.attachments,
+    pose: holds(s) ? {...solve(rig, out, cup), handShapeR: 'fist'} : solve(rig, out, cup), blink: blinkAt(t, f), lookAt: local, cup, vest: s.vest, size: sizeAt(t, f), hold: s.hold, attachments: s.attachments,
     speaking: line !== undefined, motion: motion.name, sway,
   };
 };

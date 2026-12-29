@@ -7,9 +7,9 @@ export const FPS = 24;
 export const WIDTH = 1920;
 export const HEIGHT = 1080;
 
-export const CHARACTER_ID = z.enum(['tala', 'nuwayr', 'salwan', 'futat']);
+export const CHARACTER_ID = z.enum(['tala', 'nuwayr', 'salwan', 'futat', 'baqbaq', 'haddar', 'sunbula']);
 /** من يتكلم في السيناريو. الشخصية الجديدة تُضاف هنا أولاً، ثم إلى CHARACTER_ID حين تُرسم دميتها. */
-export const SPEAKER_ID = z.enum([...CHARACTER_ID.options, 'baqbaq', 'haddar', 'sunbula']);
+export const SPEAKER_ID = CHARACTER_ID;
 export type SpeakerId = z.infer<typeof SPEAKER_ID>;
 const id = z.string().regex(/^[A-Za-z0-9_-]+$/, 'معرّف بحروف لاتينية وأرقام و_ و- فقط');
 export const episodeId = id;
@@ -74,6 +74,10 @@ const state = {
   attachments: z.array(attachment).optional(),
   /** إظهار فنجان سلوان. */
   cup: z.boolean().optional(),
+  /** سترة نجاة مقفلة. */
+  vest: z.boolean().optional(),
+  /** حجم الوهموش نسبةً إلى حجمه المرجعي. تغييره في beat ينمو أو يتقلص بنعومة. */
+  size: z.number().min(0.1).max(8).optional(),
 };
 
 const place = {

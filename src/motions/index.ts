@@ -2,6 +2,10 @@
  * مكتبة الحركات: دوال نقية (frame, fps, seed, params) → Pose.
  * SPECS تعطي الوصف قبل الحل، ويستعملها المحرّك للمزج بين الحركات والقدمان على الأرض.
  */
+import {CHIN as BAQBAQ_CHIN, TOE as BAQBAQ_TOE} from '../characters/baqbaq';
+import {CHIN as HADDAR_CHIN, TOE as HADDAR_TOE} from '../characters/haddar';
+import {CHIN as SUNBULA_CHIN, TOE as SUNBULA_TOE} from '../characters/sunbula';
+import {isWahmoush} from '../characters/types';
 import {random} from 'remotion';
 import type {CharacterId, HandShape, Pose, View} from '../characters';
 import {arm, armTo, clamp, dropFor, kf, lerp, mixArm, overshoot, rigOf, smooth, solve, toTorso, zero} from './core';
@@ -29,6 +33,9 @@ export const PROFILE: Record<CharacterId, {amp: number; tempo: number; bounce: n
   nuwayr: {amp: 0.8, tempo: 0.95, bounce: 0.7, walk: [420, 28], run: [680, 18], lift: 34, jump: 0.15},
   salwan: {amp: 0.6, tempo: 0.8, bounce: 0.4, walk: [250, 30], run: [330, 22], lift: 16, jump: 0.04},
   futat: {amp: 1.15, tempo: 1.2, bounce: 1.2, walk: [104, 12], run: [190, 10], lift: 13, jump: 0.34},
+  baqbaq: {amp: 0.75, tempo: 0.65, bounce: 0.8, walk: [104, 22], run: [190, 16], lift: 11, jump: 0.12},
+  haddar: {amp: 1, tempo: 0.9, bounce: 0.8, walk: [400, 28], run: [640, 18], lift: 34, jump: 0.12},
+  sunbula: {amp: 1.15, tempo: 1.1, bounce: 1, walk: [330, 24], run: [520, 17], lift: 26, jump: 0.12},
 };
 
 type Ctx = {rig: Rig; id: CharacterId; t: number; seed: string; p: MotionInput; amp: number; tempo: number; cup: boolean};
@@ -66,11 +73,11 @@ const POSES = {
 /** كتف فتات القريبة وراء وجهه في الزاوية، فتُفتح ذراعه إلى الخارج كي لا تغطيه. */
 const OUTWARD: readonly string[] = ['palmLow', 'palmMid', 'grand', 'up', 'point'];
 const P = (c: Ctx, side: Side, k: keyof typeof POSES): ArmO =>
-  arm(c.rig, side, [...POSES[k][0]], [...POSES[k][c.id === 'futat' && side === 'R' && OUTWARD.includes(k) ? 0 : 1]]);
+  arm(c.rig, side, [...POSES[k][0]], [...POSES[k][isWahmoush(c.id) && side === 'R' && OUTWARD.includes(k) ? 0 : 1]]);
 /** الذراع البعيدة (L) لا تمر أمام الوجه في الزاوية، فهي الأوضح للتلويح. */
 const clear = (c: Ctx): Side => (c.cup || (!c.rig.front && c.p.hand === undefined) ? 'L' : c.p.hand ?? 'R');
 /** الأمامي لا يحتمل ثنياً عميقاً للركبتين: تنفتحان كالمعيّن. */
-const knees = (c: Ctx, front: number): number => (c.rig.front && c.id !== 'futat' ? front : 1);
+const knees = (c: Ctx, front: number): number => (c.rig.front && !isWahmoush(c.id) ? front : 1);
 
 /** تنفس وتحويل وزن خفيف، يُضاف إلى الحركات الواقفة. */
 const breathe = (c: Ctx, s: Spec, k = 1): Spec => {
@@ -90,11 +97,11 @@ const idle: Fn = (c) => breathe(c, zero(), 1.1);
 /* ---------- الانتقال ---------- */
 
 /** بعد مقدمة الحذاء عن الكاحل، وهي محور رفع الكعب. */
-const TOE: Record<CharacterId, number> = {tala: 58, nuwayr: 66, salwan: 54, futat: 40};
+const TOE: Record<CharacterId, number> = {tala: 58, nuwayr: 66, salwan: 54, futat: 40, baqbaq: BAQBAQ_TOE, haddar: HADDAR_TOE, sunbula: SUNBULA_TOE};
 /** كاحل القدم المرتكزة مع دوران الحذاء حول كعبه (r سالب) أو مشطه (r موجب). */
 const pivotFoot = (rig: Rig, x: number, r: number): Foot => {
   const h = -rig.ankle.R[1];
-  const px = r > 0 ? TOE[rig.id] : rig.id === 'futat' ? -14 : -26;
+  const px = r > 0 ? TOE[rig.id] : isWahmoush(rig.id) ? -14 : -26;
   const q = (r * Math.PI) / 180;
   return {x: x + px - px * Math.cos(q) + h * Math.sin(q), y: h - px * Math.sin(q) - h * Math.cos(q), r};
 };
@@ -126,7 +133,7 @@ const phaseOf = (c: Ctx, kind: 'walk' | 'run', duty: number): {ph: number; strid
 const walk: Fn = (c) => {
   const s = zero();
   const pr = PROFILE[c.id];
-  const small = c.id === 'futat';
+  const small = isWahmoush(c.id);
   const g: Gait = {duty: 0.58, lift: pr.lift, toe: small ? 8 : 14, heel: small ? 10 : c.id === 'salwan' ? 16 : 28};
   const {ph, stride} = phaseOf(c, 'walk', g.duty);
   const cy = Math.cos(TAU * ph);
@@ -160,11 +167,11 @@ const run: Fn = (c) => {
   if (c.rig.front || c.id === 'salwan') {
     // سلوان لا تركض: مشي سريع بخطوة أطول. والأمامي مشي في مكانه بإيقاع أسرع.
     const {stride} = phaseOf(c, 'run', 0.58);
-    return walk({...c, p: {...c.p, stride, tempo: (c.p.tempo ?? 1) * (c.id === 'futat' ? 1 : 1.5)}});
+    return walk({...c, p: {...c.p, stride, tempo: (c.p.tempo ?? 1) * (isWahmoush(c.id) ? 1 : 1.5)}});
   }
   const s = zero();
   const pr = PROFILE[c.id];
-  const small = c.id === 'futat';
+  const small = isWahmoush(c.id);
   const g: Gait = {duty: 0.34, lift: small ? 15 : 96, toe: 6, heel: small ? 18 : 40};
   const {ph, stride} = phaseOf(c, 'run', g.duty);
   s.footR = gaitFoot(c.rig, ph, stride, g);
@@ -199,11 +206,11 @@ const jump: Fn = (c) => {
   const air1 = 21;
   const u = clamp((t - air0) / (air1 - air0), 0, 1);
   const air = 4 * H * u * (1 - u);
-  const deep = c.id === 'futat' ? 14 : c.id === 'salwan' ? 12 : 62 * knees(c, 0.5);
+  const deep = isWahmoush(c.id) ? 14 : c.id === 'salwan' ? 12 : 62 * knees(c, 0.5);
   const crouch = kf(t, [[0, 0], [6, deep, 'out'], [9, 0, 'in'], [21, 0], [23.5, deep * 1.1, 'out'], [30, -0, 'io']]);
   s.rootY = crouch - air;
   const tuck = u > 0 && u < 1 ? Math.sin(Math.PI * u) : 0;
-  const small = c.id === 'futat';
+  const small = isWahmoush(c.id);
   s.footR = {x: -10 * tuck, y: -air - tuck * (small ? 4 : 22), r: kf(t, [[7, 0], [10, 26, 'out'], [16, 12], [21, 0]])};
   s.footL = {x: (c.rig.front ? 10 : 22) * tuck, y: -air - tuck * (small ? 8 : 46), r: kf(t, [[7, 0], [10, 26, 'out'], [16, 6], [21, 0]])};
   s.squash = kf(t, [[0, 1], [6, 0.94, 'out'], [10, 1.07, 'out'], [16, 1.01], [20, 1.04], [23, 0.88, 'out'], [28, 1.03], [32, 1]]);
@@ -246,6 +253,9 @@ const CHIN: Record<CharacterId, Record<View, Pair>> = {
   nuwayr: {front: [0, -668], three_quarter: [26, -668], side: [48, -668]},
   salwan: {front: [0, -852], three_quarter: [26, -852], side: [50, -852]},
   futat: {front: [0, -190], three_quarter: [60, -190], side: [150, -190]},
+  baqbaq: BAQBAQ_CHIN,
+  haddar: HADDAR_CHIN,
+  sunbula: SUNBULA_CHIN,
 };
 
 const think: Fn = (c) => {
@@ -253,7 +263,7 @@ const think: Fn = (c) => {
   const side = active(c);
   const on = overshoot((c.t - 1) / 10, 1);
   const tap = Math.max(0, sin((c.t / 14) * TAU * c.tempo)) * smooth((c.t - 12) / 6);
-  if (c.id === 'futat') {
+  if (isWahmoush(c.id)) {
     setArm(s, side, mixArm(REST0, arm(c.rig, side, [30, -140, 0], [-46, -88, 0]), on), 'fist');
   } else if (c.cup && !c.rig.front) {
     // اليسرى خلف العباءة في هذه الزاوية: كف مفتوحة متسائلة بدل يد على الذقن.
@@ -304,14 +314,14 @@ const scared: Fn = (c) => {
   const cower = smooth((c.t - 3) / 7);
   const shake = (random(`${c.seed}/sh${Math.floor(c.t / 2)}`) - 0.5) * 2 * cower;
   s.squash = 1 + 0.07 * jolt * k - (0.04 + (c.rig.front ? 0.02 : 0)) * cower * k;
-  s.rootY = (c.id === 'futat' ? 5 : 26) * cower * k * knees(c, 0.3);
+  s.rootY = (isWahmoush(c.id) ? 5 : 26) * cower * k * knees(c, 0.3);
   s.torso = (c.rig.front ? 0 : -7) * cower * k + 0.7 * shake;
   s.head = (c.rig.front ? 2 : 6) * cower + 1.1 * shake;
   s.rootX = 1.6 * shake;
   const up = smooth((c.t - 0.5) / 5);
   for (const side of ['L', 'R'] as const) {
     if (side === 'R' && c.cup) continue;
-    const a = c.id === 'futat'
+    const a = isWahmoush(c.id)
       ? arm(c.rig, side, [92, 62, 0], [-64, -92, 0])
       : arm(c.rig, side, c.cup ? [36, 88, 0] : [26, -146, 0], side === 'R' ? [10, -140, 0] : [-22, -124, 0]);
     setArm(s, side, mixArm(REST0, [a[0], a[1] + 2 * shake, a[2]], up), 'open');
@@ -325,7 +335,7 @@ const pick_up: Fn = (c) => {
   const side: Side = c.cup ? 'L' : c.p.hand ?? 'R';
   const o = other(side);
   const down = kf(c.t, [[0, 0], [4, -0.06], [14, 1], [20, 1], [31, -0.04], [36, 0]]);
-  const small = c.id === 'futat';
+  const small = isWahmoush(c.id);
   const sal = c.id === 'salwan';
   s.rootY = Math.max(0, down) * (small ? 14 : sal ? 12 : c.rig.front ? 64 : 130);
   s.torso = down * (c.rig.front ? (small ? 8 : 0) : small ? 26 : sal ? 22 : 46);
@@ -347,7 +357,7 @@ const sit: Fn = (c) => {
   const s = zero();
   const on = kf(c.t, [[0, 0], [4, -0.05], [14, 1.05, 'io'], [19, 0.97], [24, 1]]);
   const pos = Math.max(0, on);
-  const small = c.id === 'futat';
+  const small = isWahmoush(c.id);
   if (c.id === 'salwan') {
     // العباءة ثابتة على الأرض: الجلوس انضغاط خفيف، ويُستعمل خلف طاولة.
     s.squash = 1 - 0.14 * pos;
@@ -378,7 +388,7 @@ const look_around: Fn = (c) => {
   const d = gazeAt('look_around', c.t - 3);
   s.head = g.x * 5;
   s.torso = d.x * (c.rig.front ? 1.6 : 3.2);
-  s.rootX = d.x * (c.id === 'futat' ? 5 : 7);
+  s.rootX = d.x * (isWahmoush(c.id) ? 5 : 7);
   s.squash = 1 + 0.02 * Math.max(0, -g.y);
   s.secondary = (g.x - d.x) * -8;
   return breathe(c, s, 0.7);
@@ -386,7 +396,7 @@ const look_around: Fn = (c) => {
 
 const fall: Fn = (c) => {
   const s = zero();
-  const small = c.id === 'futat';
+  const small = isWahmoush(c.id);
   const wob = kf(c.t, [[0, 0], [3, 1, 'out'], [7, -0.8], [10, 0.2]]);
   const flail = sin((c.t / 5) * TAU) * kf(c.t, [[0, 0], [3, 1], [12, 1], [18, 0]]);
   if (c.id === 'salwan') {
@@ -515,7 +525,7 @@ const proud_speech: Fn = (c) => {
 
 const point: Fn = (c) => {
   const s = zero();
-  const side = c.id === 'futat' ? clear(c) : active(c);
+  const side = isWahmoush(c.id) ? clear(c) : active(c);
   const aim = c.p.aim ?? 6;
   const back = kf(c.t, [[0, 0], [4, 1, 'out'], [8, 0]]);
   const on = overshoot((c.t - 3) / 7, 1.8);
@@ -547,7 +557,7 @@ const shrug: Fn = (c) => {
 
 const gasp: Fn = (c) => {
   const s = zero();
-  const v = overshoot((c.t - 1) / (c.id === 'futat' ? 8 : 6), 2.2);
+  const v = overshoot((c.t - 1) / (isWahmoush(c.id) ? 8 : 6), 2.2);
   const antic = kf(c.t, [[0, 0], [2, 1], [5, 0]]);
   const hold = smooth((c.t - 8) / 8);
   s.squash = 1 - 0.04 * antic + 0.05 * v * c.amp - 0.02 * hold;
@@ -556,7 +566,7 @@ const gasp: Fn = (c) => {
   s.rootX = (c.rig.front ? 0 : -10) * v;
   for (const side of ['L', 'R'] as const) {
     if (side === 'R' && c.cup) continue;
-    setArm(s, side, mixArm(REST0, P(c, side, c.id === 'futat' ? 'up' : 'palmMid'), v * (side === 'R' ? 1 : 0.9)), c.t > 2 ? 'open' : undefined);
+    setArm(s, side, mixArm(REST0, P(c, side, isWahmoush(c.id) ? 'up' : 'palmMid'), v * (side === 'R' ? 1 : 0.9)), c.t > 2 ? 'open' : undefined);
   }
   s.secondary = kf(c.t, [[0, 0], [4, 8, 'out'], [10, -4], [16, 0]]);
   return breathe(c, s, 1.1);
@@ -565,7 +575,7 @@ const gasp: Fn = (c) => {
 const lean_in: Fn = (c) => {
   const s = zero();
   const v = kf(c.t, [[0, 0], [4, -0.15], [13, 1.06], [18, 1]]);
-  const small = c.id === 'futat';
+  const small = isWahmoush(c.id);
   if (c.rig.front) {
     s.squash = 1 - 0.03 * v;
     s.torso = 3 * v;
@@ -593,7 +603,7 @@ const count_fingers: Fn = (c) => {
   const i = clamp(Math.floor((c.t - 8) / every), 0, n - 1);
   const u = c.t - 8 - i * every;
   const tap = c.t > 8 && c.t < 8 + n * every ? kf(u, [[0, 0], [3, 1.6], [6, -0.5, 'in'], [10, 0]]) : 0;
-  if (c.id === 'futat' || c.cup) {
+  if (isWahmoush(c.id) || c.cup) {
     // كف واحدة تنقر في الهواء مع كل رقم.
     const a = P(c, side, 'palmMid');
     setArm(s, side, mixArm(REST0, [a[0], a[1] + (c.rig.front ? 8 : -8) * tap, a[2]], on), 'point');
@@ -627,7 +637,7 @@ const sip_tea: Fn = (c) => {
     s.torso = f ? -2 * v : 3 * v;
   } else {
     const side = active(c);
-    const a = c.id === 'futat' ? P(c, side, 'chest') : armTo(c.rig, side, [CHIN[c.id][c.rig.view][0] + (c.rig.front ? (side === 'R' ? -14 : 14) : 34), CHIN[c.id][c.rig.view][1] + 44], c.rig.front ? (side === 'R' ? 1 : -1) : 1);
+    const a = isWahmoush(c.id) ? P(c, side, 'chest') : armTo(c.rig, side, [CHIN[c.id][c.rig.view][0] + (c.rig.front ? (side === 'R' ? -14 : 14) : 34), CHIN[c.id][c.rig.view][1] + 44], c.rig.front ? (side === 'R' ? 1 : -1) : 1);
     setArm(s, side, mixArm(REST0, a, v), 'fist');
     s.head = -6 * drink;
   }
@@ -640,7 +650,7 @@ const sad_slump: Fn = (c) => {
   const sigh = kf(c.t % 86, [[0, 0], [14, 1], [34, -0.6], [60, 0]]);
   s.torso = (c.rig.front ? 1.5 : 7) * v;
   s.head = (c.rig.front ? 8 : 13) * v - 2 * sigh * v;
-  s.rootY = (c.id === 'futat' ? 3 : 7) * v * knees(c, 0.25);
+  s.rootY = (isWahmoush(c.id) ? 3 : 7) * v * knees(c, 0.25);
   s.squash = 1 - 0.035 * v + 0.014 * sigh * v;
   setBoth(c, s, [6, -4, 0], [-9, -8, 0], 'relaxed', v);
   s.secondary = 3 * v;

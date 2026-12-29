@@ -103,6 +103,18 @@ test("الرأس داخل الإطار وفوق الترجمة في كل حجم 
   }
 });
 
+test("حجم الوهموش يتغير بنعومة وتأطيره من حجمه", () => {
+  const s = one({ camera: { from: "medium", focus: "baqbaq" }, characters: [{ id: "baqbaq", anchor: "a", size: 0.3, vest: true, beats: [{ at: 8, size: 2 }] }] });
+  const tr = tracksOf(s);
+  const at = (f) => E.characterAt(tr[0], f, tr, BG);
+  assert.equal(at(0).size, 0.3);
+  assert.equal(at(0).vest, true);
+  assert.equal(at(40).size, 2);
+  for (let f = 2; f <= 40; f += 2) assert.ok(at(f).size > 0 && at(f).size - at(f - 2).size < 0.6, `إطار ${f}`);
+  const big = one({ camera: { from: "medium", focus: "baqbaq" }, characters: [{ id: "baqbaq", anchor: "a", size: 2 }] });
+  assert.ok(E.cameraAt(big, 0, tracksOf(big), BG).view.h > E.cameraAt(s, 0, tr, BG).view.h, "الإطار أوسع للوهموش الأكبر");
+});
+
 test("الفم من Rhubarb عند الكلام وX عند الصمت", () => {
   const cues = { metadata: { soundFile: "", duration: 2 }, mouthCues: [{ start: 0, end: 1, value: "D" }, { start: 1, end: 2, value: "B" }] };
   const s = one({ leadFrames: 10 });

@@ -69,6 +69,8 @@ export type PuppetProps = {
   flip?: boolean;
   /** إظهار الغرض الملازم (فنجان سلوان). الافتراضي true. */
   prop?: boolean;
+  /** سترة نجاة مقفلة. لازمة على المرسى والعبّارة. الافتراضي false. */
+  vest?: boolean;
   /** أغراض معلّقة بنقاط ثابتة على الدمية. */
   attachments?: Attachment[];
 };
@@ -87,7 +89,10 @@ export type Pivots = {
   bones: {upperArm: number; lowerArm: number; upperLeg: number; lowerLeg: number};
 };
 
-export type CharacterId = 'tala' | 'nuwayr' | 'salwan' | 'futat';
+export type CharacterId = 'tala' | 'nuwayr' | 'salwan' | 'futat' | 'baqbaq' | 'haddar' | 'sunbula';
+
+/** الوهاميش: جسم حجري رأسه جسمه، وأطراف قصيرة. تختار الحركات لها سعات أصغر. */
+export const isWahmoush = (id: CharacterId): boolean => id === 'futat' || id === 'baqbaq';
 
 export type CharacterDef = {
   id: CharacterId;

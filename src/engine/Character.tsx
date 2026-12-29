@@ -6,7 +6,7 @@ import type {Attachment, CharacterId} from '../characters';
 import type {AttachmentRef} from './schema';
 import type {CharacterFrame} from './track';
 
-const SHADOW: Record<CharacterId, number> = {tala: 150, nuwayr: 140, salwan: 250, futat: 170};
+const SHADOW: Record<CharacterId, number> = {tala: 150, nuwayr: 140, salwan: 250, futat: 170, baqbaq: 200, haddar: 190, sunbula: 190};
 
 export const propOf = (id: string) => {
   const p = PROPS[id];
@@ -15,7 +15,8 @@ export const propOf = (id: string) => {
 };
 
 export const Character: FC<{c: CharacterFrame; frame: number; shadow?: boolean}> = ({c, frame, shadow = true}) => {
-  const {Component, worldScale} = CHARACTERS[c.id];
+  const {Component} = CHARACTERS[c.id];
+  const worldScale = CHARACTERS[c.id].worldScale * c.size;
   const refs: AttachmentRef[] = [...c.attachments, ...(c.hold ? [{slot: 'handR' as const, prop: c.hold}] : [])];
   const attachments: Attachment[] = refs.map((r) => {
     const P = propOf(r.prop).Component;
@@ -31,7 +32,7 @@ export const Character: FC<{c: CharacterFrame; frame: number; shadow?: boolean}>
       {shadow ? <ellipse cx={((c.pose.rootX ?? 0) + 14) * (c.flip ? -1 : 1)} cy={0} rx={r} ry={r * 0.12} fill="#3A2230" opacity={0.2 * (1 - Math.min(0.6, air * 2))} /> : null}
       <Component
         view={c.view} flip={c.flip} emotion={c.emotion} mouth={c.mouth} pose={c.pose} blink={c.blink} lookAt={c.lookAt}
-        prop={c.cup} attachments={attachments.length ? attachments : undefined}
+        prop={c.cup} vest={c.vest} attachments={attachments.length ? attachments : undefined}
       />
     </g>
   );

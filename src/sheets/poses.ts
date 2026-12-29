@@ -25,4 +25,7 @@ export const SHEET_POSES: Record<CharacterId, SheetPose[]> = {
     {label: 'مشي', props: {view: 'side', emotion: 'happy', pose: {upperLegR: 30, footR: -20, upperLegL: -34, footL: 20, upperArmR: -26, upperArmL: -10, secondary: 9, torso: 4}}},
     {label: 'قفز خوف', props: {view: 'three_quarter', emotion: 'scared', pose: {rootY: -44, squash: 1.06, upperArmR: 88, upperArmL: -74, lowerArmL: -30, upperLegR: 24, upperLegL: -26, handShapeL: 'open', handShapeR: 'open', secondary: 10}}},
   ],
+  baqbaq: [],
+  haddar: [],
+  sunbula: [],
 };

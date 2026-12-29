@@ -1,11 +1,16 @@
 /** المصدر الوحيد لألوان الشخصيات. ألوان كل شخصية في ملفها داخل colors/. */
 import {futat} from './colors/futat';
+import {baqbaq} from './colors/baqbaq';
+import {haddar} from './colors/haddar';
 import {nuwayr} from './colors/nuwayr';
 import {salwan} from './colors/salwan';
+import {sunbula} from './colors/sunbula';
 import {tala} from './colors/tala';
-import {tone} from './colors/tone';
+import {rich, tone} from './colors/tone';
 
 export type {RichTone, Tone} from './colors/tone';
+
+const vest = {body: rich('#F47B20', '#D4600F', '#33252B', '#FFA257'), strap: '#3A4A5A', buckle: '#F4F1E6', band: '#F6E27A'} as const;
 
 export const palette = {
   common: {
@@ -22,6 +27,11 @@ export const palette = {
   nuwayr,
   salwan,
   futat,
+  baqbaq,
+  haddar,
+  sunbula,
+  /** سترات النجاة: لون واحد للجميع كي تُقرأ علامة سلامة. */
+  vest,
   /** ألوان أوراق العرض فقط، لا تُستعمل في الحلقات. */
   sheet: {
     bg: '#F7EFE0',

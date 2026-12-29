@@ -1,4 +1,5 @@
 /** عرض الحركات للفحص: كل حركة للشخصيات الأربع معاً، بأقصى حجم متاح لكل واحدة. */
+import {isWahmoush} from '../characters/types';
 import type {FC} from 'react';
 import {AbsoluteFill, useCurrentFrame} from 'remotion';
 import type {CalculateMetadataFunction} from 'remotion';
@@ -36,7 +37,7 @@ export const MotionTest: FC<MotionTestProps> = ({motions, view, characters, each
           {characters.map((id, i) => {
             const def = CHARACTERS[id];
             const Puppet = def.Component;
-            const k = Math.min(720 / (def.height + (def.overhead ?? 0)), w / (def.height * (id === 'futat' ? 1.5 : 0.72)));
+            const k = Math.min(720 / (def.height + (def.overhead ?? 0)), w / (def.height * (isWahmoush(id) ? 1.5 : 0.72)));
             // المشي ينتقل فعلاً بين علامات الأرض، فيظهر أي انزلاق.
             const [len, cyc] = PROFILE[id][name === 'run' ? 'run' : 'walk'];
             const speed = travel ? len / cyc : 0;

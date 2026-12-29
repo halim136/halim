@@ -1,7 +1,10 @@
 /** أدوات الحركة: منحنيات، ومفاتيح زمنية، وحل عظمتين (IK)، ووصف الوضعية قبل تحويلها إلى Pose. */
+import {REST as BAQBAQ_REST} from '../characters/baqbaq';
 import {REST as FUTAT_REST} from '../characters/futat';
+import {REST as HADDAR_REST} from '../characters/haddar';
 import {REST as NUWAYR_REST} from '../characters/nuwayr';
 import {REST as SALWAN_REST} from '../characters/salwan/geom';
+import {REST as SUNBULA_REST} from '../characters/sunbula';
 import {REST as TALA_REST} from '../characters/tala';
 import {CHARACTERS} from '../characters';
 import type {CharacterId, HandShape, Pivots, Pose, View} from '../characters';
@@ -17,6 +20,7 @@ export type Rig = {
 
 const REST: Record<CharacterId, Record<View, {torso?: number; head?: number; armR: Pair; armL: Pair; legR?: Pair; legL?: Pair}>> = {
   tala: TALA_REST, nuwayr: NUWAYR_REST, salwan: SALWAN_REST, futat: FUTAT_REST,
+  baqbaq: BAQBAQ_REST, haddar: HADDAR_REST, sunbula: SUNBULA_REST,
 };
 
 export const clamp = (v: number, a: number, b: number): number => Math.max(a, Math.min(b, v));

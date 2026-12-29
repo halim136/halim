@@ -33,6 +33,9 @@ const POSES: Record<CharacterId, PuppetProps> = {
   nuwayr: {view: 'three_quarter', emotion: 'thinking', pose: {}},
   salwan: {view: 'three_quarter', flip: true, emotion: 'happy', pose: {}},
   futat: {view: 'three_quarter', emotion: 'angry', mouth: 'C', pose: {}},
+  baqbaq: {view: 'three_quarter', emotion: 'sad'},
+  haddar: {view: 'three_quarter', emotion: 'happy'},
+  sunbula: {view: 'three_quarter', emotion: 'happy'},
 };
 
 const Shot: FC<ShotProps> = ({time, cam, chars, flag, guide, standing, pan = {x: 0, y: 0}}) => {
