@@ -1,14 +1,15 @@
 /** الترجمة: لوحة داكنة أسفل الشاشة، rtl، سطران على الأكثر، داخل الهامش الآمن 5%. */
 import type {FC} from 'react';
-import {CHARACTERS} from '../characters';
-import type {CharacterId} from '../characters';
 import {cardsAt} from './captions-split';
 import {FONT} from './font';
 import {HEIGHT, WIDTH} from './schema';
-import type {TimelineShot} from './schema';
+import type {SpeakerId, TimelineShot} from './schema';
 
-/** ألوان الأسماء: نسخة فاتحة من لون كل شخصية، مقروءة فوق اللوحة الداكنة. */
-export const NAME_COLOR: Record<CharacterId, string> = {tala: '#FF9A6E', nuwayr: '#FFD257', salwan: '#EBAEDB', futat: '#C9BDF0'};
+/** اسم كل متكلم ولونه: نسخة فاتحة من لون الشخصية، مقروءة فوق اللوحة الداكنة. */
+export const SPEAKERS: Record<SpeakerId, {name: string; color: string}> = {
+  tala: {name: 'تالة', color: '#FF9A6E'}, nuwayr: {name: 'نوير', color: '#FFD257'}, salwan: {name: 'سلوان', color: '#EBAEDB'}, futat: {name: 'فتات', color: '#C9BDF0'},
+  baqbaq: {name: 'بقباق', color: '#A9D3EC'}, haddar: {name: 'القبطان هدار', color: '#9FE0C4'}, sunbula: {name: 'الخالة سنبلة', color: '#F6DDA0'},
+};
 const SIZE = 56;
 const HOLD = 6;
 
@@ -32,7 +33,7 @@ export const Captions: FC<{shot: TimelineShot; frame: number; showNames: boolean
       <div style={{background: 'rgba(36, 24, 30, 0.8)', borderRadius: 24, padding: '8px 40px 12px', fontFamily: FONT, fontWeight: 600, fontSize: SIZE, lineHeight: 1.4, letterSpacing: 0, color: '#FFFBF0', textAlign: 'center', whiteSpace: 'nowrap'}}>
         {cards[k].lines.map((t, n) => (
           <div key={n}>
-            {showNames && k === 0 && n === 0 ? <span style={{fontWeight: 800, color: NAME_COLOR[line.character]}}>{CHARACTERS[line.character].nameAr}: </span> : null}
+            {showNames && k === 0 && n === 0 ? <span style={{fontWeight: 800, color: SPEAKERS[line.character].color}}>{SPEAKERS[line.character].name}: </span> : null}
             {t}
           </div>
         ))}

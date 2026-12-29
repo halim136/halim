@@ -8,6 +8,9 @@ export const WIDTH = 1920;
 export const HEIGHT = 1080;
 
 export const CHARACTER_ID = z.enum(['tala', 'nuwayr', 'salwan', 'futat']);
+/** من يتكلم في السيناريو. الشخصية الجديدة تُضاف هنا أولاً، ثم إلى CHARACTER_ID حين تُرسم دميتها. */
+export const SPEAKER_ID = z.enum([...CHARACTER_ID.options, 'baqbaq', 'haddar', 'sunbula']);
+export type SpeakerId = z.infer<typeof SPEAKER_ID>;
 const id = z.string().regex(/^[A-Za-z0-9_-]+$/, 'معرّف بحروف لاتينية وأرقام و_ و- فقط');
 export const episodeId = id;
 const frames = z.number().int().min(0);
@@ -20,7 +23,7 @@ const motion = z.enum(MOTION_NAMES);
 export const scriptLine = z.strictObject({
   id,
   scene: z.number().int().positive(),
-  character: CHARACTER_ID,
+  character: SPEAKER_ID,
   text: z.string().trim().min(1),
   text_tts: z.string().trim().min(1),
   emotion,
@@ -215,7 +218,7 @@ export type Lipsync = z.infer<typeof lipsyncSchema>;
 /** كل from مطلق من أول الحلقة، بالإطارات. */
 const span = {from: frames, durationInFrames: z.number().int().positive()};
 export const timelineLine = z.strictObject({
-  id, ...span, character: CHARACTER_ID, text: z.string(), emotion,
+  id, ...span, character: SPEAKER_ID, text: z.string(), emotion,
   seconds: z.number().positive(),
   /** نسبة إلى المجلد العام audio/. */
   audio: z.string(), lipsync: z.string(),
