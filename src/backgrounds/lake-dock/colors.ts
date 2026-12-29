@@ -47,5 +47,11 @@ export const dockProps = {
   ink: '#8C7C74',
   ribbon: '#D9352E',
   table: rich('#D7B27C', '#A97F4C', '#33252B', '#EDD0A0'),
+  cart: rich('#B98350', '#875A33', '#33252B', '#D6A673'),
+  cartFar: rich('#8A6040', '#67452C', '#33252B', '#A3774F'),
+  tin: rich('#C3D0D2', '#93A6AB', '#33252B', '#EEF4F2'),
+  tinIn: rich('#DCE5E4', '#B4C3C5', '#33252B', '#F6FAF8'),
+  cake: rich('#D8924A', '#A9652B', '#33252B', '#F0BD78'),
+  glaze: rich('#F3A7B4', '#D27C90', '#33252B', '#FFD3D9'),
   leg: rich('#7E98A0', '#5A737C', '#33252B', '#A5BAC0'),
 } as const;

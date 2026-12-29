@@ -7,6 +7,7 @@ import {CHARACTERS} from '../characters';
 import type {CharacterId, PuppetProps} from '../characters';
 import {BACKGROUNDS, LAKE_DOCK_SHOTS, PROPS, RADIO_STUDIO_SHOTS} from './index';
 import type {BackgroundLayer} from './index';
+import {PlacesPreviews} from './preview-places';
 import {Wash} from './Wash';
 
 type Cam = {x: number; y: number; h: number};
@@ -215,6 +216,7 @@ const Root: FC = () => (
     <Composition id="dock-empty-vs-loaded" component={DockCompare} width={1920} height={1080} fps={24} durationInFrames={240} />
     <Composition id="dock-props" component={DockPropSheet} width={1920} height={1080} fps={24} durationInFrames={240} />
     <Composition id="props" component={PropSheet} width={1920} height={1080} fps={24} durationInFrames={240} />
+    <PlacesPreviews />
   </>
 );
 

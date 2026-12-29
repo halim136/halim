@@ -1,4 +1,4 @@
-/** الرصيف الحجري والسور والبوابة المغلقة وحبل الإرساء. */
+/** الرصيف الحجري والسور والبوابة وحبل الإرساء. */
 import type {FC} from 'react';
 import {random} from 'remotion';
 import {Part} from '../../characters/_rig/paint';
@@ -9,9 +9,12 @@ import {Glow, rr} from '../radio-studio/kit';
 import type {LayerProps} from '../types';
 import {dockColors} from './colors';
 import {EDGE, ferryAt, HORIZON, lineAbove} from './geom';
+import {clamp01} from './math';
 
 export const GATE = {x0: 1560, x1: 1830} as const;
 export const TABLE = {x: 1010, y: 1530} as const;
+/** البوابة منزلقة: تتحرك يميناً خلف العمود والسور، فلا تدور نحو الواقفين ولا فوق الماء. هذه مسافة الفتح الكامل. */
+const GATE_SLIDE = GATE.x1 - GATE.x0 + 28;
 const TOP = EDGE - 250;
 const ROWS = [EDGE + 34, EDGE + 104, EDGE + 206, EDGE + 356, 1800];
 
@@ -36,7 +39,7 @@ const Paving: FC<{time: LayerProps['time']}> = ({time}) => {
   );
 };
 
-const Railing: FC<{time: LayerProps['time']}> = ({time}) => {
+const Railing: FC<{time: LayerProps['time']; gate: number}> = ({time, gate}) => {
   const C = dockColors(time);
   const R = C.gateRail;
   const run = (x0: number, x1: number, key: string) => {
@@ -53,16 +56,18 @@ const Railing: FC<{time: LayerProps['time']}> = ({time}) => {
   const mid = (GATE.x0 + GATE.x1) / 2;
   return (
     <g>
+      {/* البوابة: قضبان رأسية وقفل، تُرسم قبل السور فتنزلق خلفه */}
+      <g transform={gate > 0 ? `translate(${gate * GATE_SLIDE} 0)` : undefined}>
+        {Array.from({length: 7}, (_, i) => {
+          const x = GATE.x0 + 30 + (i * (GATE.x1 - GATE.x0 - 60)) / 6;
+          return <g key={i}><path d={`M ${x} ${TOP + 18} V ${EDGE - 22}`} stroke={R.line} strokeWidth={9} /><path d={`M ${x} ${TOP + 18} V ${EDGE - 22}`} stroke={C.S.brass.base} strokeWidth={5} /></g>;
+        })}
+        {[TOP + 8, EDGE - 32].map((y) => <Part key={y} d={rr(GATE.x0 + 4, y, GATE.x1 - GATE.x0 - 8, 18, 6)} c={C.S.brass} w={3.4} />)}
+        <Part d={rr(mid - 24, TOP + 96, 48, 46, 8)} c={C.S.brass} w={3.6} />
+        <path d={`M ${mid} ${TOP + 112} v 14`} stroke={C.S.brass.line} strokeWidth={7} strokeLinecap="round" />
+      </g>
       {run(-320, GATE.x0 - 22, 'l')}
       {run(GATE.x1 + 22, 3200, 'r')}
-      {/* البوابة: قضبان رأسية وقفل، مغلقة دائماً */}
-      {Array.from({length: 7}, (_, i) => {
-        const x = GATE.x0 + 30 + (i * (GATE.x1 - GATE.x0 - 60)) / 6;
-        return <g key={i}><path d={`M ${x} ${TOP + 18} V ${EDGE - 22}`} stroke={R.line} strokeWidth={9} /><path d={`M ${x} ${TOP + 18} V ${EDGE - 22}`} stroke={C.S.brass.base} strokeWidth={5} /></g>;
-      })}
-      {[TOP + 8, EDGE - 32].map((y) => <Part key={y} d={rr(GATE.x0 + 4, y, GATE.x1 - GATE.x0 - 8, 18, 6)} c={C.S.brass} w={3.4} />)}
-      <Part d={rr(mid - 24, TOP + 96, 48, 46, 8)} c={C.S.brass} w={3.6} />
-      <path d={`M ${mid} ${TOP + 112} v 14`} stroke={C.S.brass.line} strokeWidth={7} strokeLinecap="round" />
       {[GATE.x0 - 12, GATE.x1 + 12].map((x) => (
         <g key={x}>
           <Part d={rr(x - 22, TOP + 6, 44, 252, 7)} c={C.S.stone} w={3.6} g="right" />
@@ -117,7 +122,7 @@ export const DockLayer: FC<LayerProps> = ({frame, time, values = {}}) => {
       {/* وتد الإرساء */}
       <Part d="M 926 1212 C 932 1180 934 1170 930 1152 H 990 C 986 1170 988 1180 994 1212 Z" c={C.S.dark} w={3.6} g="right" /><Part d={rr(914, 1134, 92, 24, 11)} c={C.S.dark} w={3.6} />
       {moored ? <path d="M 932 1172 C 946 1182 974 1182 988 1172" fill="none" stroke={C.S.woodTop.light} strokeWidth={9} strokeLinecap="round" /> : null}
-      <Railing time={time} />
+      <Railing time={time} gate={clamp01(values.gate ?? 0)} />
       <Lamp x={34} time={time} />
       <Lamp x={2846} time={time} />
       <Pile n={Math.round(Math.max(0, Math.min(8, values.dock_cargo ?? 0)))} frame={frame} />

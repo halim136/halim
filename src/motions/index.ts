@@ -699,13 +699,30 @@ const knead: Fn = (c) => {
   return s;
 };
 
+/** يحمل صينية بالكفين أمام البطن بثبات. يعمل مع hold، ويبقى أثناء الكلام. */
+const carry: Fn = (c) => {
+  const s = zero();
+  const on = smooth(c.t / 14);
+  const f = c.rig.front;
+  const hip = c.rig.piv.hips[1];
+  const bob = 3 * sin((c.t / 60) * TAU * c.tempo);
+  const wide = c.id === 'sunbula' || c.id === 'haddar';
+  for (const side of ['L', 'R'] as const) {
+    if (side === 'R' && c.cup) continue;
+    const x = f ? (side === 'R' ? -38 : 38) : wide ? (side === 'R' ? 130 : 214) : 124;
+    setArm(s, side, mixArm(REST0, armTo(c.rig, side, [x, hip - (wide && !f ? 210 : 88) + bob], f ? (side === 'R' ? 1 : -1) : 1), on), 'fist');
+  }
+  s.torso = (f ? 0 : -2) * on;
+  return s;
+};
+
 const FNS: Record<MotionName, Fn> = {
   idle, walk, run, jump, wave, think, laugh, scared, pick_up, sit, look_around, fall,
-  talk, point, explain, proud_speech, shrug, gasp, lean_in, count_fingers, sip_tea, sad_slump, cover_mouth, knead,
+  talk, point, explain, proud_speech, shrug, gasp, lean_in, count_fingers, sip_tea, sad_slump, cover_mouth, knead, carry,
 };
 
 /** حركات تشمل إيماءات كلام، فلا يضيف المحرّك فوقها. */
-export const SPEECH_MOTIONS: readonly MotionName[] = ['talk', 'explain', 'proud_speech'];
+export const SPEECH_MOTIONS: readonly MotionName[] = ['talk', 'explain', 'proud_speech', 'carry'];
 
 /** اتجاه النظر الذي تفرضه الحركة، بإحداثيات الشاشة قبل flip. null = يقرر المحرّك. */
 export const gazeAt = (name: MotionName, frame: number): {x: number; y: number} => {

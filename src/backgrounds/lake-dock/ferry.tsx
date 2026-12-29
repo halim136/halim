@@ -119,8 +119,8 @@ const Front: FC<FerryProps & {C: DockColors; gap: number; water: number}> = ({C,
       </g>
       {lit ? <circle cx={CABIN.x0 + 24} cy={-560} r={9} fill={C.lamp} /> : null}
       {/* الجزء المغمور باهت بلون الماء ومعتم، فلا تظهر خلفه ساقا من في المقصورة. والظاهر مقصوص عند سطح الماء */}
-      <clipPath id="ferry-under"><rect x={-1000} y={gap} width={2000} height={400} /></clipPath>
-      <path d={HULL} fill={mix(mix(C.S.lakeTop, C.S.lakeLow, Math.min(1, (water + 60 - WATER.shore) / 525)), C.under, 0.36)} clipPath="url(#ferry-under)" />
+      <clipPath id={`ferry-under-${Math.round(gap * 100)}`}><rect x={-1000} y={gap} width={2000} height={400} /></clipPath>
+      <path d={HULL} fill={mix(mix(C.S.lakeTop, C.S.lakeLow, Math.min(1, (water + 60 - WATER.shore) / 525)), C.under, 0.36)} clipPath={`url(#ferry-under-${Math.round(gap * 100)})`} />
       {(() => {
         const id = `ferry-dry-${Math.round(gap * 100)}`;
         return (
