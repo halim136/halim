@@ -108,11 +108,19 @@ main(async () => {
       if (gap > 0.1) throw new Error(`video.mp4 يختلف عن timeline بمقدار ${gap.toFixed(2)} ث. أعد التصدير`);
       const final = path.join(outDir, "final.mp4");
       const t = path.join(tmp, "final.mp4");
-      run("ffmpeg", ["-y", "-v", "error", "-i", video, "-i", mix, "-map", "0:v:0", "-map", "1:a:0", "-c:v", "copy", "-c:a", "aac", "-b:a", "256k", "-movflags", "+faststart", t]);
+      // ترميز AAC قد يرفع الذروة فوق ذروة mix.wav، فيُخفَّض سقف المحدِّد ويُعاد الترميز حتى تنضبط.
+      let m3, ceil = 0;
+      for (let k = 0; k < 4; k++) {
+        const limit = ceil < 0 ? ["-af", `aresample=${SR * 4},alimiter=limit=${db(ceil).toFixed(5)}:attack=2:release=50:level=disabled,aresample=${SR}`] : [];
+        run("ffmpeg", ["-y", "-v", "error", "-i", video, "-i", mix, "-map", "0:v:0", "-map", "1:a:0", "-c:v", "copy", ...limit, "-c:a", "aac", "-b:a", "256k", "-movflags", "+faststart", t]);
+        m3 = loudness(t);
+        const over = Number(m3.input_tp) + 1;
+        if (over <= 0) break;
+        ceil = (ceil || Number(m2.input_tp)) - over - 0.2;
+      }
       copyFileSync(t, final);
-      const m3 = loudness(final);
       console.log(`${path.relative(ROOT, final)}: ${m3.input_i} LUFS، ${m3.input_tp} dBTP، ${duration(final).toFixed(2)} ث`);
-      bad ||= Number(m3.input_tp) > -1;
+      bad ||= Number(m3.input_tp) > -1 || Math.abs(Number(m3.input_i) + 14) > 1;
     } else console.log("لا video.mp4 بعد: كُتب الصوت وحده");
     if (bad) throw new Error("مستوى الصوت خارج الهدف (-14 LUFS ±1، ذروة -1 dBTP)");
   } finally {

@@ -1,5 +1,6 @@
 file,source,url,license,commercial_ok,attribution
 "node_modules/@fontsource/baloo-bhaijaan-2/files/*.woff2",@fontsource/baloo-bhaijaan-2 6.0.1,https://github.com/EkType/Baloo2,OFL-1.1,yes,"Copyright 2019 The Baloo 2 Project Authors (https://github.com/EkType/Baloo2)"
-"audio/voices/refs/*.wav; audio/raw/pilot/*.wav; audio/raw/ep01/*.wav",VoxCPM2 (generated speech; voices designed from text),https://huggingface.co/openbmb/VoxCPM2,Apache-2.0 (model),yes,"Speech generated with VoxCPM2 by OpenBMB; AI-generated voice"
+"audio/voices/refs/*.wav; audio/raw/pilot/*.wav; audio/raw/ep01/*.wav; audio/clean/**/*.wav",VoxCPM2 (generated speech; voices designed from text),https://huggingface.co/openbmb/VoxCPM2,Apache-2.0 (model),yes,"Speech generated with VoxCPM2 by OpenBMB; AI-generated voice"
 "src/characters/tala/ (redrawn from user design)",User-supplied character sheet made with Muse,,User-owned (stated by the user 2026-12-29),yes,
 "audio/music/*.wav; audio/sfx/*.wav","Original, synthesised in code by scripts/synth-audio.mjs",,Own work,yes,
+"src/characters/ (except tala); src/backgrounds/","Original SVG artwork, drawn in code for this project",,Own work,yes,

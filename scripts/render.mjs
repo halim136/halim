@@ -86,7 +86,10 @@ main(async () => {
     writeFileSync(list, all.map((_, i) => `file '${i}.mp4'`).join("\n"));
     const cut = all.map((x, i) => {
       const d = (x.s.durationInFrames / timeline.fps).toFixed(6);
-      return `[${i + 1}:a]apad,atrim=0:${d},asetpts=PTS-STARTPTS[a${i}]`;
+      const fmt = "aformat=sample_rates=48000:channel_layouts=stereo";
+      // مشهد بلا حوار (كالعنوان) لا مسار صوت فيه، فيُعوَّض بصمت.
+      const hasAudio = run("ffprobe", ["-v", "error", "-select_streams", "a:0", "-show_entries", "stream=index", "-of", "default=nw=1:nk=1", x.f]).stdout.trim() !== "";
+      return `${hasAudio ? `[${i + 1}:a]apad` : "anullsrc=r=48000:cl=stereo"},atrim=0:${d},asetpts=PTS-STARTPTS,${fmt}[a${i}]`;
     });
     run("ffmpeg", ["-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", list, ...all.flatMap((x) => ["-i", x.f]),
       "-filter_complex", `${cut.join(";")};${all.map((_, i) => `[a${i}]`).join("")}concat=n=${all.length}:v=0:a=1[a]`,
