@@ -16,7 +16,7 @@ const LOAD: Record<ScaleContent, {g: number; node: ReactNode}> = {
   small_ball: {g: 10, node: <ClayBall r={BALL_R.small_ball} />},
   tiny_ball: {g: 1, node: <ClayBall r={BALL_R.tiny_ball} />},
 };
-export type WorkshopScaleProps = {frame: number; content?: ScaleContent; /** قراءة المؤشر 0..100. الافتراضي وزن المحتوى الصحيح. */ grams?: number; /** يكتب «50» تحت العلامة. يلزم تحميل الخط. */ label?: boolean | number};
+export type WorkshopScaleProps = {frame: number; content?: ScaleContent; /** قراءة المؤشر 0..100. الافتراضي وزن المحتوى الصحيح. */ grams?: number; /** يكتب «50» على لوحة فوق أعلى القرص، حيث يشير المؤشر. يلزم تحميل الخط. */ label?: boolean | number};
 
 export const WorkshopScale: FC<WorkshopScaleProps> = ({content = 'none', grams = LOAD[content].g, label = false}) => {
   const cy = -58;
@@ -32,11 +32,16 @@ export const WorkshopScale: FC<WorkshopScaleProps> = ({content = 'none', grams =
         {Array.from({length: 11}, (_, i) => (
           <path key={i} d={`M 0 ${cy - R + 5} v ${i === 5 ? 13 : i % 5 ? 6 : 10}`} stroke={P.dial.line} strokeWidth={i === 5 ? 4 : 2.4} transform={`rotate(${a(i * 10)} 0 ${cy})`} />
         ))}
-        {label ? <text x={0} y={cy + 34} textAnchor="middle" fontFamily={'"Baloo Bhaijaan 2"'} fontWeight={800} fontSize={24} fill={P.dial.line}>50</text> : null}
         <path d={`M -2.6 ${cy + 10} L 0 ${cy - R + 15} L 2.6 ${cy + 10} Z`} fill={P.red} stroke={P.red} strokeWidth={2} strokeLinejoin="round" transform={`rotate(${a(grams)} 0 ${cy})`} />
         <circle cx={0} cy={cy} r={6} fill={P.dial.line} />
       </Part>
-      <path d={`M -7 ${cy - R - 11} h 14 l -7 9 Z`} fill={P.red} stroke={P.dial.line} strokeWidth={2} strokeLinejoin="round" />
+      {label ? (
+        <g>
+          <Part d={rr(-25, -139, 50, 28, 6)} c={P.dial} w={3.4} />
+          <text x={0} y={-116} textAnchor="middle" fontFamily={'"Baloo Bhaijaan 2"'} fontWeight={800} fontSize={28} fill={P.dial.line}>50</text>
+        </g>
+      ) : null}
+      <path d={label ? `M -7 -110 h 14 l -7 10 Z` : `M -7 ${cy - R - 11} h 14 l -7 9 Z`} fill={P.red} stroke={P.dial.line} strokeWidth={2} strokeLinejoin="round" />
       <Part d="M -92 -156 C -90 -140 -60 -138 0 -138 C 60 -138 90 -140 92 -156 C 60 -163 -60 -163 -92 -156 Z" c={P.steel} w={4.2} />
       <g transform={`translate(0 ${PAN_Y + 4})`}>{LOAD[content].node}</g>
     </g>

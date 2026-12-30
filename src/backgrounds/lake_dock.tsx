@@ -32,8 +32,8 @@ const near = [
 const line = WATER.near - (LINE_ABOVE.empty + LINE_ABOVE.full) / 2;
 
 /**
- * flags: aboard، test_table، crowd، crowd_asleep، crowd_look_away، crowd_hold_breath، crowd_wave، haddar_aboard، futat_aboard، onion_aboard، ferry_sash.
- * values: gate 0 مغلقة..1 مفتوحة (تنزلق يميناً خلف السور)، ferry_load 0..1، ferry_x 0..1، cargo 0..8 (الافتراضي يتبع ferry_load)، dock_cargo 0..8، horn_aboard 0 أو 1 (البوق الجديد على سطح العبّارة)، crowd_x بوحدات العالم.
+ * flags: aboard، test_table، crowd، crowd_asleep، crowd_look_away، crowd_hold_breath، crowd_wave، haddar_aboard، futat_aboard، onion_aboard، ferry_sash، horn_cargo (البوق على السطح مع أي حمولة، ولا يُجمع مع horn_aboard).
+ * values: gate 0 مغلقة..1 مفتوحة (تنزلق يميناً خلف السور)، ferry_load 0..1، ferry_x 0..1، cargo 0..8 (الافتراضي يتبع ferry_load)، dock_cargo 0..8، horn_aboard 0 أو 1 (البوق الجديد على سطح العبّارة)، horn_cargo 0 أو 1 (كالعلم، ويتغير داخل اللقطة)، crowd_x بوحدات العالم.
  */
 export const lakeDock: BackgroundDef = {
   id: 'lake_dock',
@@ -65,6 +65,10 @@ export const lakeDock: BackgroundDef = {
     /** عربة الطحين الثانية في الخلفية بين الأهالي والبوابة، بحجم scale 0.64 (من x = 1046 إلى 1535). */
     flour_cart: {x: 1335, y: 1330, plane: 'front'},
     horn_new: {x: 2420, y: 1450, plane: 'front'},
+    /** البوق عند إنزاله قرب البوابة، بحجم scale 0.62. */
+    horn_unloaded: {x: 2080, y: 1318, plane: 'front'},
+    /** كومة الصناديق بين البوابة وكومة الأحمال. */
+    crate_stack: {x: 2030, y: 1310, plane: 'front'},
     /** طاولة التجارب: علم test_table يرسمها، والواقفون خلفها plane back. */
     test_table: {x: TABLE.x, y: TABLE.y, plane: 'front'},
     table_left: {x: TABLE.x - 330, y: 1450, plane: 'back'},

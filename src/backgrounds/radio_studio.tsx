@@ -30,6 +30,8 @@ export const radioStudio: BackgroundDef = {
     papers_desk: {x: 1560, y: 1104, plane: 'front'},
     tea_glass_desk: {x: 1960, y: 1098, plane: 'front'},
     center: {x: 1440, y: 1480, plane: 'front'},
+    /** الكرسي النائم: خلف الطاولة بين نوير وعمود القوس. */
+    chair_blanket: {x: 992, y: 1420, plane: 'back'},
     window: {x: 560, y: 1480, plane: 'front'},
     shelf: {x: 2080, y: 1480, plane: 'front'},
     door: {x: 2700, y: 1480, plane: 'front'},

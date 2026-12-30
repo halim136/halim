@@ -1,14 +1,20 @@
 import {arrowUp} from './props/arrow_up';
 import {bigBowl, clayBox, clayBoxes, clayModel} from './props/big_bowl';
 import {bread, breadStack, breadStacks} from './props/bread';
+import {breadPrints} from './props/bread_prints';
 import {cakeTray, cakeTrayTable} from './props/cake_tray';
 import {captainBook, captainBookOpen} from './props/captain_book';
+import {chairBlanket} from './props/chair_blanket';
 import {brassKey, clayBall, clayBallSmall, clayBallTiny, clayBoat, clayHelmet} from './props/clay';
 import {crate} from './props/crate';
+import {crateStack} from './props/crate_stack';
 import {cushion, cushionOnion} from './props/cushion';
+import {donkeyStuck} from './props/donkey_stuck';
+import {dropsGlasses} from './props/drops_glasses';
 import {flourCart} from './props/flour_cart';
 import {flourSack} from './props/flour_sack';
 import {flowerPot} from './props/flower_pot';
+import {handPrints} from './props/hand_prints';
 import {hornNew} from './props/horn_new';
 import {hornOld} from './props/horn_old';
 import {micPortable} from './props/mic_portable';
@@ -37,6 +43,7 @@ export const PROPS: Record<string, PropDef> = Object.fromEntries([
   sock, sockFlag, papers, teaGlass, flourSack, crate, hornNew, onion, onionVest, captainBook, captainBookOpen, testTable,
   bread, breadStack, ...breadStacks, cushion, cushionOnion, hornOld,
   flourCart, cakeTray, cakeTrayTable,
+  breadPrints, handPrints, chairBlanket, crateStack, dropsGlasses, donkeyStuck,
   onionBlanket, arrowUp, pebbleBoat, pebbleBoatHeld, paperHat, micPortable, tapeOut,
   waterBowl, bigBowl, clayModel, clayBoxes, clayBox, clayBall, clayBallSmall, clayBallTiny, clayHelmet, clayBoat, brassKey, workshopScale, flowerPot,
 ].map((p) => [p.id, p]));

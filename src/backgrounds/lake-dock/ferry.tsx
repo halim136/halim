@@ -37,6 +37,8 @@ export type FerryProps = {
   sash?: boolean;
   /** البوق الجديد على السطح. */
   horn?: boolean;
+  /** البوق ضمن الحمولة: موضع ثابت بين الأحمال والمقصورة مهما كان عددها، ويهبط مع العبّارة. */
+  hornCargo?: boolean;
   /** أي نصف يُرسم: الخلفي (السطح والمقصورة من الداخل والحمولة) أو الأمامي (البدن والسور والجدار). */
   part?: 'back' | 'front' | 'all';
 };
@@ -67,7 +69,7 @@ const Rail: FC<{C: DockColors; y: number; h: number; x0: number; x1: number; ste
   );
 };
 
-const Back: FC<FerryProps & {C: DockColors; n: number}> = ({C, n, frame, time, captain, futat, onion, horn}) => {
+const Back: FC<FerryProps & {C: DockColors; n: number}> = ({C, n, frame, time, captain, futat, onion, horn, hornCargo}) => {
   const Haddar = CHARACTERS.haddar;
   const Futat = CHARACTERS.futat;
   const blink = (frame + 40) % 86 < 4 ? 1 : 0;
@@ -86,6 +88,7 @@ const Back: FC<FerryProps & {C: DockColors; n: number}> = ({C, n, frame, time, c
       ) : null}
       <Cargo n={n} frame={frame} />
       {horn ? <g transform={`translate(${n === 0 ? -30 : 236} -150) scale(${n === 0 ? 0.46 : 0.4})`}><HornNew frame={frame} /></g> : null}
+      {hornCargo ? <g transform="translate(236 -140) scale(0.54)"><HornNew frame={frame} /></g> : null}
       {onion ? <g transform={`translate(${n === 0 ? DECK.mid : 324} -142) scale(${n === 0 ? 0.9 : 0.8})`}><OnionVest frame={frame} /></g> : null}
       {futat ? (
         <g transform={`translate(${n === 0 ? 120 : 250} -140) scale(${Futat.worldScale * 0.85})`}>
@@ -207,6 +210,7 @@ export const Ferry: FC<FerryProps> = (p) => {
 const fromLayer = ({frame, time, flags = {}, values = {}}: LayerProps): FerryProps => ({
   frame, time, load: values.ferry_load ?? 0, cargo: values.cargo, crossing: values.ferry_x ?? 0,
   captain: flags.haddar_aboard, futat: flags.futat_aboard, onion: flags.onion_aboard, sash: flags.ferry_sash, horn: (values.horn_aboard ?? 0) > 0.5,
+  hornCargo: flags.horn_cargo || (values.horn_cargo ?? 0) > 0.5,
 });
 export const FerryBackLayer: FC<LayerProps> = (p) => <Ferry {...fromLayer(p)} part="back" />;
 export const FerryFrontLayer: FC<LayerProps> = (p) => <Ferry {...fromLayer(p)} part="front" />;

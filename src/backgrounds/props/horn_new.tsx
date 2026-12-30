@@ -1,11 +1,11 @@
-/** بوق الإذاعة الجديد: نحاسي كبير على قاعدة، وعليه بطاقة هدية. الأصل منتصف القاعدة. نحو 520×600 وحدة. */
+/** بوق الإذاعة الجديد: نحاسي كبير على قاعدة، وعليه بطاقة هدية. الأصل منتصف القاعدة. نحو 520×600 وحدة. values.tag: 1 بطاقة أكبر مكتوب عليها «إلى تالة»، والافتراضي قلب فقط. */
 import type {FC} from 'react';
 import {Part} from '../../characters/_rig/paint';
 import {dockProps as P} from '../lake-dock/colors';
-import {el, rr, wave} from '../radio-studio/kit';
+import {el, FONT, rr, wave} from '../radio-studio/kit';
 import type {PropDef} from '../types';
 
-export const HornNew: FC<{frame: number; secondary?: number}> = ({frame, secondary = 0}) => (
+export const HornNew: FC<{frame: number; secondary?: number; values?: Record<string, number>}> = ({frame, secondary = 0, values}) => (
   <g>
     <Part d={rr(-150, -34, 260, 34, 9)} c={P.crate} w={4.8} />
     <Part d="M -96 -34 C -90 -64 -66 -76 -48 -80 H 8 C 26 -76 50 -64 56 -34 Z" c={P.copper} w={4.8} />
@@ -23,9 +23,14 @@ export const HornNew: FC<{frame: number; secondary?: number}> = ({frame, seconda
     {/* البطاقة */}
     <g transform={`translate(-6 -262) rotate(${wave(frame, 4) * 2.4 + secondary * 0.5})`}>
       <path d="M 0 -40 C 4 -20 -4 -6 0 16" fill="none" stroke={P.tagRed} strokeWidth={5} strokeLinecap="round" />
-      <Part d="M -20 10 L 0 -4 L 20 10 L 52 10 V 92 H -52 V 10 Z" c={P.tag} w={4.4}>
+      {(values?.tag ?? 0) > 0.5 ? (
+        <Part d="M -24 10 L 0 -6 L 24 10 L 92 10 V 112 H -92 V 10 Z" c={P.tag} w={4.4}>
+          <text x={0} y={70} textAnchor="middle" direction="rtl" fontFamily={FONT} fontWeight={800} fontSize={52} fill={P.tag.line}>إلى تالة</text>
+          <path d="M 0 106 C -16 95 -17 83 -8 82 C -3 82 -1 85 0 88 C 1 85 3 82 8 82 C 17 83 16 95 0 106 Z" fill={P.tagRed} />
+        </Part>
+      ) : <Part d="M -20 10 L 0 -4 L 20 10 L 52 10 V 92 H -52 V 10 Z" c={P.tag} w={4.4}>
         <path d="M 0 80 C -30 60 -32 36 -14 34 C -6 34 -2 40 0 46 C 2 40 6 34 14 34 C 32 36 30 60 0 80 Z" fill={P.tagRed} />
-      </Part>
+      </Part>}
       <circle cx={0} cy={12} r={5} fill={P.tag.line} />
     </g>
   </g>
