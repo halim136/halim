@@ -4,117 +4,117 @@
  "fps": 24,
  "width": 1920,
  "height": 1080,
- "durationInFrames": 28508,
+ "durationInFrames": 26675,
  "scenes": [
   {
    "scene": 1,
    "from": 0,
-   "durationInFrames": 1254
+   "durationInFrames": 1193
   },
   {
    "scene": 2,
-   "from": 1254,
+   "from": 1193,
    "durationInFrames": 360
   },
   {
    "scene": 3,
-   "from": 1614,
-   "durationInFrames": 956
+   "from": 1553,
+   "durationInFrames": 893
   },
   {
    "scene": 4,
-   "from": 2570,
-   "durationInFrames": 825
+   "from": 2446,
+   "durationInFrames": 758
   },
   {
    "scene": 5,
-   "from": 3395,
-   "durationInFrames": 1508
+   "from": 3204,
+   "durationInFrames": 1322
   },
   {
    "scene": 6,
-   "from": 4903,
-   "durationInFrames": 1765
+   "from": 4526,
+   "durationInFrames": 1691
   },
   {
    "scene": 7,
-   "from": 6668,
-   "durationInFrames": 1299
+   "from": 6217,
+   "durationInFrames": 1161
   },
   {
    "scene": 8,
-   "from": 7967,
-   "durationInFrames": 984
+   "from": 7378,
+   "durationInFrames": 957
   },
   {
    "scene": 9,
-   "from": 8951,
-   "durationInFrames": 1235
+   "from": 8335,
+   "durationInFrames": 1078
   },
   {
    "scene": 10,
-   "from": 10186,
-   "durationInFrames": 1556
+   "from": 9413,
+   "durationInFrames": 1412
   },
   {
    "scene": 11,
-   "from": 11742,
-   "durationInFrames": 1383
+   "from": 10825,
+   "durationInFrames": 1312
   },
   {
    "scene": 12,
-   "from": 13125,
-   "durationInFrames": 1408
+   "from": 12137,
+   "durationInFrames": 1318
   },
   {
    "scene": 13,
-   "from": 14533,
-   "durationInFrames": 2043
+   "from": 13455,
+   "durationInFrames": 1929
   },
   {
    "scene": 14,
-   "from": 16576,
-   "durationInFrames": 1030
+   "from": 15384,
+   "durationInFrames": 902
   },
   {
    "scene": 15,
-   "from": 17606,
-   "durationInFrames": 1633
+   "from": 16286,
+   "durationInFrames": 1541
   },
   {
    "scene": 16,
-   "from": 19239,
-   "durationInFrames": 1564
+   "from": 17827,
+   "durationInFrames": 1464
   },
   {
    "scene": 17,
-   "from": 20803,
-   "durationInFrames": 1848
+   "from": 19291,
+   "durationInFrames": 1737
   },
   {
    "scene": 18,
-   "from": 22651,
-   "durationInFrames": 1800
+   "from": 21028,
+   "durationInFrames": 1705
   },
   {
    "scene": 19,
-   "from": 24451,
-   "durationInFrames": 812
+   "from": 22733,
+   "durationInFrames": 752
   },
   {
    "scene": 20,
-   "from": 25263,
-   "durationInFrames": 818
+   "from": 23485,
+   "durationInFrames": 812
   },
   {
    "scene": 21,
-   "from": 26081,
-   "durationInFrames": 1392
+   "from": 24297,
+   "durationInFrames": 1351
   },
   {
    "scene": 22,
-   "from": 27473,
-   "durationInFrames": 1035
+   "from": 25648,
+   "durationInFrames": 1027
   }
  ],
  "shots": [
@@ -791,7 +791,7 @@
        "at": {
         "line": "ep01_s01_l004",
         "edge": "start",
-        "offset": 50
+        "offset": 41
        },
        "motion": "think",
        "hold": null
@@ -804,11 +804,11 @@
     {
      "id": "ep01_s01_l004",
      "from": 451,
-     "durationInFrames": 131,
+     "durationInFrames": 109,
      "character": "nuwayr",
      "text": "لحظة... نزلت إصبعين. حمّلوا عليها شيئاً كبيراً.",
      "emotion": "thinking",
-     "seconds": 5.44,
+     "seconds": 4.507042,
      "audio": "clean/ep01/ep01_s01_l004.wav",
      "lipsync": "lipsync/ep01/ep01_s01_l004.json"
     }
@@ -819,7 +819,7 @@
      "at": {
       "line": "ep01_s01_l004",
       "edge": "start",
-      "offset": 10
+      "offset": 8
      },
      "gain": 0
     },
@@ -828,7 +828,7 @@
      "at": {
       "line": "ep01_s01_l004",
       "edge": "start",
-      "offset": 54
+      "offset": 45
      },
      "gain": -8
     }
@@ -843,7 +843,7 @@
    "captionBreaks": {},
    "note": "صوت سكب خارج الإطار: سلوان تفرغ الوعاء في الأصيص.",
    "from": 451,
-   "durationInFrames": 135
+   "durationInFrames": 113
   },
   {
    "id": "ep01_s01_sh06",
@@ -972,7 +972,7 @@
    "lines": [
     {
      "id": "ep01_s01_l005",
-     "from": 596,
+     "from": 574,
      "durationInFrames": 154,
      "character": "tala",
      "text": "خبر عاجل! كل ثقيل يغرق! والعبّارة ثقيلة جداً!",
@@ -998,7 +998,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "يضيء مصباح البث خلف تالة ونوير وحده ينظر إليه.",
-   "from": 586,
+   "from": 564,
    "durationInFrames": 168
   },
   {
@@ -1079,7 +1079,7 @@
    "lines": [
     {
      "id": "ep01_s01_l006",
-     "from": 754,
+     "from": 732,
      "durationInFrames": 54,
      "character": "salwan",
      "text": "هل تأكدتِ يا تالة؟",
@@ -1105,7 +1105,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "الوعاء فارغ، وتتفتح أول زهرة من مائه.",
-   "from": 754,
+   "from": 732,
    "durationInFrames": 58
   },
   {
@@ -1209,7 +1209,7 @@
    "lines": [
     {
      "id": "ep01_s01_l007",
-     "from": 812,
+     "from": 790,
      "durationInFrames": 133,
      "character": "tala",
      "text": "رأيتُ المفتاح بعيني! هل يوجد دليل أكبر من مفتاح؟",
@@ -1238,7 +1238,7 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 812,
+   "from": 790,
    "durationInFrames": 137
   },
   {
@@ -1279,7 +1279,7 @@
        "at": {
         "line": "ep01_s01_l008",
         "edge": "start",
-        "offset": 30
+        "offset": 21
        },
        "motion": "explain",
        "lookAt": {
@@ -1294,7 +1294,7 @@
        "at": {
         "line": "ep01_s01_l008",
         "edge": "end",
-        "offset": -20
+        "offset": -14
        },
        "motion": "shrug",
        "emotion": "scared"
@@ -1314,7 +1314,7 @@
        "at": {
         "line": "ep01_s01_l008",
         "edge": "start",
-        "offset": 44
+        "offset": 31
        },
        "emotion": "thinking"
       }
@@ -1334,12 +1334,12 @@
    "lines": [
     {
      "id": "ep01_s01_l008",
-     "from": 949,
-     "durationInFrames": 108,
+     "from": 927,
+     "durationInFrames": 77,
      "character": "nuwayr",
      "text": "لحظة... العبّارة ثقيلة كل يوم، و...",
      "emotion": "thinking",
-     "seconds": 4.5,
+     "seconds": 3.169021,
      "audio": "clean/ep01/ep01_s01_l008.wav",
      "lipsync": "lipsync/ep01/ep01_s01_l008.json"
     }
@@ -1353,8 +1353,8 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 949,
-   "durationInFrames": 110
+   "from": 927,
+   "durationInFrames": 79
   },
   {
    "id": "ep01_s01_sh10",
@@ -1413,7 +1413,7 @@
        "at": {
         "line": "ep01_s01_l010",
         "edge": "start",
-        "offset": 18
+        "offset": 13
        },
        "emotion": "thinking"
       }
@@ -1434,7 +1434,7 @@
    "lines": [
     {
      "id": "ep01_s01_l009",
-     "from": 1059,
+     "from": 1006,
      "durationInFrames": 41,
      "character": "tala",
      "text": "وماذا يا نوير؟",
@@ -1445,12 +1445,12 @@
     },
     {
      "id": "ep01_s01_l010",
-     "from": 1105,
-     "durationInFrames": 27,
+     "from": 1052,
+     "durationInFrames": 19,
      "character": "nuwayr",
      "text": "لا شيء.",
      "emotion": "sad",
-     "seconds": 1.11,
+     "seconds": 0.781688,
      "audio": "clean/ep01/ep01_s01_l010.wav",
      "lipsync": "lipsync/ep01/ep01_s01_l010.json"
     }
@@ -1461,7 +1461,7 @@
      "at": {
       "line": "ep01_s01_l010",
       "edge": "start",
-      "offset": 8
+      "offset": 6
      },
      "gain": -16
     }
@@ -1474,8 +1474,8 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 1059,
-   "durationInFrames": 83
+   "from": 1006,
+   "durationInFrames": 75
   },
   {
    "id": "ep01_s01_sh11",
@@ -1626,7 +1626,7 @@
    "lines": [
     {
      "id": "ep01_s01_l011",
-     "from": 1142,
+     "from": 1081,
      "durationInFrames": 84,
      "character": "salwan",
      "text": "سؤال صغير. لماذا مصباح البث مضاء؟",
@@ -1663,7 +1663,7 @@
     ]
    },
    "note": "سلوان تسأل، ثم نرى اللافتة المضاءة ويتجمد الجميع.",
-   "from": 1142,
+   "from": 1081,
    "durationInFrames": 112
   },
   {
@@ -1711,7 +1711,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "الشارة. مكان صدى «متأكد؟» عند تجويف الجبل، ولا ملف صوت له بعد.",
-   "from": 1254,
+   "from": 1193,
    "durationInFrames": 56
   },
   {
@@ -1773,7 +1773,7 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 1310,
+   "from": 1249,
    "durationInFrames": 52
   },
   {
@@ -1839,7 +1839,7 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 1362,
+   "from": 1301,
    "durationInFrames": 50
   },
   {
@@ -1896,7 +1896,7 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 1412,
+   "from": 1351,
    "durationInFrames": 64
   },
   {
@@ -1959,7 +1959,7 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 1476,
+   "from": 1415,
    "durationInFrames": 46
   },
   {
@@ -2054,7 +2054,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "مكان بطاقة عنوان السلسلة والحلقة فوق هذه اللقطة. لا يرسمها المحرك بعد.",
-   "from": 1522,
+   "from": 1461,
    "durationInFrames": 92
   },
   {
@@ -2134,7 +2134,7 @@
    "lines": [
     {
      "id": "ep01_s03_l001",
-     "from": 1620,
+     "from": 1559,
      "durationInFrames": 137,
      "character": "sunbula",
      "text": "يا أهل رَجْع! سمعتم الإذاعة؟ كل ثقيل يغرق!",
@@ -2168,7 +2168,7 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 1614,
+   "from": 1553,
    "durationInFrames": 147
   },
   {
@@ -2285,18 +2285,18 @@
    "lines": [
     {
      "id": "ep01_s03_l002",
-     "from": 1761,
-     "durationInFrames": 73,
+     "from": 1700,
+     "durationInFrames": 71,
      "character": "nuwayr",
      "text": "رغيفان من فضلك يا خالة سُنبلة.",
      "emotion": "neutral",
-     "seconds": 3.04,
+     "seconds": 2.923083,
      "audio": "clean/ep01/ep01_s03_l002.wav",
      "lipsync": "lipsync/ep01/ep01_s03_l002.json"
     },
     {
      "id": "ep01_s03_l003",
-     "from": 1839,
+     "from": 1776,
      "durationInFrames": 84,
      "character": "sunbula",
      "text": "خذ ثلاثة! العبّارة ستغرق بالطحين!",
@@ -2352,8 +2352,8 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 1761,
-   "durationInFrames": 166
+   "from": 1700,
+   "durationInFrames": 164
   },
   {
    "id": "ep01_s03_sh03",
@@ -2401,7 +2401,7 @@
        "at": {
         "line": "ep01_s03_l004",
         "edge": "start",
-        "offset": 42
+        "offset": 30
        },
        "lookAt": {
         "x": 0.7,
@@ -2423,12 +2423,12 @@
    "lines": [
     {
      "id": "ep01_s03_l004",
-     "from": 1927,
-     "durationInFrames": 76,
+     "from": 1864,
+     "durationInFrames": 54,
      "character": "nuwayr",
      "text": "من قال إنها ستغرق؟",
      "emotion": "thinking",
-     "seconds": 3.14,
+     "seconds": 2.211271,
      "audio": "clean/ep01/ep01_s03_l004.wav",
      "lipsync": "lipsync/ep01/ep01_s03_l004.json"
     }
@@ -2443,8 +2443,8 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "عيناه فقط تظهران فوق الأرغفة.",
-   "from": 1927,
-   "durationInFrames": 78
+   "from": 1864,
+   "durationInFrames": 56
   },
   {
    "id": "ep01_s03_sh04",
@@ -2537,7 +2537,7 @@
    "lines": [
     {
      "id": "ep01_s03_l005",
-     "from": 2005,
+     "from": 1920,
      "durationInFrames": 162,
      "character": "sunbula",
      "text": "الجميع! تأكدتُ من ثلاثة أشخاص! وكلهم سمعوا الخبر مني!",
@@ -2584,7 +2584,7 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 2005,
+   "from": 1920,
    "durationInFrames": 168
   },
   {
@@ -2621,7 +2621,7 @@
        "at": {
         "line": "ep01_s03_l006",
         "edge": "start",
-        "offset": 16
+        "offset": 11
        },
        "motion": "explain"
       },
@@ -2629,7 +2629,7 @@
        "at": {
         "line": "ep01_s03_l006",
         "edge": "start",
-        "offset": 50
+        "offset": 35
        },
        "motion": "idle"
       }
@@ -2648,7 +2648,7 @@
        "at": {
         "line": "ep01_s03_l006",
         "edge": "end",
-        "offset": -14
+        "offset": -10
        },
        "emotion": "scared"
       }
@@ -2670,7 +2670,7 @@
         "at": {
          "line": "ep01_s03_l006",
          "edge": "start",
-         "offset": 24
+         "offset": 17
         },
         "to": 7,
         "frames": 14
@@ -2682,12 +2682,12 @@
    "lines": [
     {
      "id": "ep01_s03_l006",
-     "from": 2173,
-     "durationInFrames": 95,
+     "from": 2088,
+     "durationInFrames": 67,
      "character": "nuwayr",
      "text": "لحظة... لكن هذا ليس...",
      "emotion": "thinking",
-     "seconds": 3.95,
+     "seconds": 2.781688,
      "audio": "clean/ep01/ep01_s03_l006.wav",
      "lipsync": "lipsync/ep01/ep01_s03_l006.json"
     }
@@ -2698,7 +2698,7 @@
      "at": {
       "line": "ep01_s03_l006",
       "edge": "start",
-      "offset": 34
+      "offset": 24
      },
      "gain": 0
     }
@@ -2711,8 +2711,8 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 2173,
-   "durationInFrames": 97
+   "from": 2088,
+   "durationInFrames": 69
   },
   {
    "id": "ep01_s03_sh06",
@@ -2777,7 +2777,7 @@
    "lines": [
     {
      "id": "ep01_s03_l007",
-     "from": 2270,
+     "from": 2157,
      "durationInFrames": 66,
      "character": "sunbula",
      "text": "ماذا يا صغيري؟ ارفع صوتك!",
@@ -2803,7 +2803,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "الحشد كله يلتفت إلى نوير وتتوقف الموسيقى.",
-   "from": 2270,
+   "from": 2157,
    "durationInFrames": 70
   },
   {
@@ -2860,7 +2860,7 @@
         "at": {
          "line": "ep01_s03_l008",
          "edge": "start",
-         "offset": 22
+         "offset": 17
         },
         "to": 8,
         "frames": 14
@@ -2872,12 +2872,12 @@
    "lines": [
     {
      "id": "ep01_s03_l008",
-     "from": 2340,
-     "durationInFrames": 51,
+     "from": 2227,
+     "durationInFrames": 40,
      "character": "nuwayr",
      "text": "قلت... الخبز ساخن.",
      "emotion": "sad",
-     "seconds": 2.09,
+     "seconds": 1.661375,
      "audio": "clean/ep01/ep01_s03_l008.wav",
      "lipsync": "lipsync/ep01/ep01_s03_l008.json"
     }
@@ -2888,7 +2888,7 @@
      "at": {
       "line": "ep01_s03_l008",
       "edge": "start",
-      "offset": 32
+      "offset": 25
      },
      "gain": 0
     }
@@ -2902,8 +2902,8 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "الرغيف الثامن يخفي وجهه مع آخر كلمة.",
-   "from": 2340,
-   "durationInFrames": 59
+   "from": 2227,
+   "durationInFrames": 48
   },
   {
    "id": "ep01_s03_sh08",
@@ -2996,7 +2996,7 @@
    "lines": [
     {
      "id": "ep01_s03_l009",
-     "from": 2399,
+     "from": 2275,
      "durationInFrames": 103,
      "character": "sunbula",
      "text": "ساخن مثل الخبر! انشروه قبل أن يبرد!",
@@ -3026,7 +3026,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "الهمس ينتقل من شخص إلى آخر فوق كلام سُنبلة.",
-   "from": 2399,
+   "from": 2275,
    "durationInFrames": 111
   },
   {
@@ -3099,7 +3099,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "ثلاث فقاعات تطير إلى الجبل، والعصافير تطل من البوق القديم.",
-   "from": 2510,
+   "from": 2386,
    "durationInFrames": 60
   },
   {
@@ -3184,7 +3184,7 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 2570,
+   "from": 2446,
    "durationInFrames": 46
   },
   {
@@ -3272,7 +3272,7 @@
    "lines": [
     {
      "id": "ep01_s04_l001",
-     "from": 2616,
+     "from": 2492,
      "durationInFrames": 116,
      "character": "futat",
      "text": "من هناك؟ اخرج، وإلا أخفتك حتى موعد الغداء!",
@@ -3302,7 +3302,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "الصوت مرعب والجسم يرتجف. الحصيات الثلاث تذوب في غبار.",
-   "from": 2616,
+   "from": 2492,
    "durationInFrames": 140
   },
   {
@@ -3358,7 +3358,7 @@
        "at": {
         "line": "ep01_s04_l002",
         "edge": "start",
-        "offset": 56
+        "offset": 47
        },
        "motion": "explain",
        "emotion": "scared",
@@ -3374,12 +3374,12 @@
    "lines": [
     {
      "id": "ep01_s04_l002",
-     "from": 2764,
-     "durationInFrames": 101,
+     "from": 2640,
+     "durationInFrames": 85,
      "character": "baqbaq",
      "text": "أنا بَقْباق. ولدتُ الآن، وأنا قلق جداً.",
      "emotion": "sad",
-     "seconds": 4.19,
+     "seconds": 3.529917,
      "audio": "clean/ep01/ep01_s04_l002.wav",
      "lipsync": "lipsync/ep01/ep01_s04_l002.json"
     }
@@ -3400,8 +3400,8 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "بَقْباق يولد أصغر من فُتات.",
-   "from": 2756,
-   "durationInFrames": 113
+   "from": 2632,
+   "durationInFrames": 97
   },
   {
    "id": "ep01_s04_sh04",
@@ -3426,7 +3426,7 @@
      "at": {
       "line": "ep01_s04_l004",
       "edge": "start",
-      "offset": 30
+      "offset": 29
      },
      "camera": {
       "from": "close",
@@ -3466,7 +3466,7 @@
        "at": {
         "line": "ep01_s04_l004",
         "edge": "start",
-        "offset": 30
+        "offset": 29
        },
        "motion": "point",
        "emotion": "scared",
@@ -3484,7 +3484,7 @@
    "lines": [
     {
      "id": "ep01_s04_l003",
-     "from": 2869,
+     "from": 2729,
      "durationInFrames": 20,
      "character": "futat",
      "text": "من أي شيء؟",
@@ -3495,12 +3495,12 @@
     },
     {
      "id": "ep01_s04_l004",
-     "from": 2894,
-     "durationInFrames": 69,
+     "from": 2754,
+     "durationInFrames": 66,
      "character": "baqbaq",
      "text": "من كل شيء. هذه الصخرة ستغرق.",
      "emotion": "scared",
-     "seconds": 2.87,
+     "seconds": 2.735938,
      "audio": "clean/ep01/ep01_s04_l004.wav",
      "lipsync": "lipsync/ep01/ep01_s04_l004.json"
     }
@@ -3511,7 +3511,7 @@
      "at": {
       "line": "ep01_s04_l004",
       "edge": "start",
-      "offset": 46
+      "offset": 44
      },
      "gain": -10
     }
@@ -3525,8 +3525,8 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "يواسي الصخرة بنقرات خفيفة.",
-   "from": 2869,
-   "durationInFrames": 98
+   "from": 2729,
+   "durationInFrames": 95
   },
   {
    "id": "ep01_s04_sh05",
@@ -3551,7 +3551,7 @@
      "at": {
       "line": "ep01_s04_l006",
       "edge": "start",
-      "offset": -2
+      "offset": -1
      },
      "camera": {
       "from": "close",
@@ -3608,7 +3608,7 @@
    "lines": [
     {
      "id": "ep01_s04_l005",
-     "from": 2967,
+     "from": 2824,
      "durationInFrames": 43,
      "character": "futat",
      "text": "لكننا فوق جبل!",
@@ -3619,12 +3619,12 @@
     },
     {
      "id": "ep01_s04_l006",
-     "from": 3015,
-     "durationInFrames": 40,
+     "from": 2872,
+     "durationInFrames": 28,
      "character": "baqbaq",
      "text": "مسألة وقت.",
      "emotion": "neutral",
-     "seconds": 1.64,
+     "seconds": 1.154938,
      "audio": "clean/ep01/ep01_s04_l006.wav",
      "lipsync": "lipsync/ep01/ep01_s04_l006.json"
     }
@@ -3639,8 +3639,8 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "نرى ارتفاع الجبل فوق البحيرة، ثم اللازمة ووقفة بعدها.",
-   "from": 2967,
-   "durationInFrames": 106
+   "from": 2824,
+   "durationInFrames": 94
   },
   {
    "id": "ep01_s04_sh06",
@@ -3743,7 +3743,7 @@
    "lines": [
     {
      "id": "ep01_s04_l007",
-     "from": 3073,
+     "from": 2918,
      "durationInFrames": 150,
      "character": "futat",
      "text": "أخيراً! وهموش أصغر مني! نادني: سيدي المُرعِب!",
@@ -3768,7 +3768,7 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 3073,
+   "from": 2918,
    "durationInFrames": 154
   },
   {
@@ -3801,7 +3801,7 @@
      "at": {
       "line": "ep01_s04_l008",
       "edge": "start",
-      "offset": 58
+      "offset": 43
      },
      "camera": {
       "from": "close",
@@ -3836,7 +3836,7 @@
        "at": {
         "line": "ep01_s04_l008",
         "edge": "start",
-        "offset": 58
+        "offset": 43
        },
        "motion": "scared"
       }
@@ -3871,12 +3871,12 @@
    "lines": [
     {
      "id": "ep01_s04_l008",
-     "from": 3249,
-     "durationInFrames": 138,
+     "from": 3094,
+     "durationInFrames": 102,
      "character": "baqbaq",
      "text": "صدّقني شخص جديد. آسف يا سيدي، كبرتُ قليلاً.",
      "emotion": "sad",
-     "seconds": 5.71,
+     "seconds": 4.245354,
      "audio": "clean/ep01/ep01_s04_l008.wav",
      "lipsync": "lipsync/ep01/ep01_s04_l008.json"
     }
@@ -3897,8 +3897,8 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "يكبر قبل الكلام فيعلو فُتات، ثم نرى وجه فُتات وهو يسمع الاعتذار.",
-   "from": 3227,
-   "durationInFrames": 168
+   "from": 3072,
+   "durationInFrames": 132
   },
   {
    "id": "ep01_s05_sh01",
@@ -3933,7 +3933,7 @@
      "at": {
       "line": "ep01_s05_l001",
       "edge": "start",
-      "offset": 104
+      "offset": 73
      },
      "camera": {
       "from": "close",
@@ -3955,7 +3955,7 @@
      "at": {
       "line": "ep01_s05_l001",
       "edge": "start",
-      "offset": 205
+      "offset": 144
      },
      "camera": {
       "from": "medium",
@@ -3992,7 +3992,7 @@
        "at": {
         "line": "ep01_s05_l001",
         "edge": "start",
-        "offset": 60
+        "offset": 42
        },
        "motion": "proud_speech"
       },
@@ -4000,7 +4000,7 @@
        "at": {
         "line": "ep01_s05_l001",
         "edge": "start",
-        "offset": 100
+        "offset": 70
        },
        "motion": "idle",
        "params": {
@@ -4011,7 +4011,7 @@
        "at": {
         "line": "ep01_s05_l001",
         "edge": "start",
-        "offset": 203
+        "offset": 143
        },
        "motion": "proud_speech"
       }
@@ -4022,12 +4022,12 @@
    "lines": [
     {
      "id": "ep01_s05_l001",
-     "from": 3399,
-     "durationInFrames": 253,
+     "from": 3208,
+     "durationInFrames": 178,
      "character": "haddar",
      "text": "صباح الخير يا سيدتي العبّارة! حمولة اليوم طحين، وبصل، وبوق عظيم!",
      "emotion": "happy",
-     "seconds": 10.51,
+     "seconds": 7.401417,
      "audio": "clean/ep01/ep01_s05_l001.wav",
      "lipsync": "lipsync/ep01/ep01_s05_l001.json"
     }
@@ -4053,8 +4053,8 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "العبّارة محمّلة ومنخفضة، والخط الأحمر فوق الماء.",
-   "from": 3395,
-   "durationInFrames": 261
+   "from": 3204,
+   "durationInFrames": 186
   },
   {
    "id": "ep01_s05_sh02",
@@ -4082,7 +4082,7 @@
      "at": {
       "line": "ep01_s05_l002",
       "edge": "start",
-      "offset": 60
+      "offset": 53
      },
      "camera": {
       "from": "close",
@@ -4112,7 +4112,7 @@
        "at": {
         "line": "ep01_s05_l002",
         "edge": "start",
-        "offset": 30
+        "offset": 26
        },
        "motion": "lean_in"
       }
@@ -4136,7 +4136,7 @@
        "at": {
         "line": "ep01_s05_l002",
         "edge": "start",
-        "offset": 60
+        "offset": 53
        },
        "motion": "sad_slump"
       }
@@ -4147,12 +4147,12 @@
    "lines": [
     {
      "id": "ep01_s05_l002",
-     "from": 3656,
-     "durationInFrames": 124,
+     "from": 3390,
+     "durationInFrames": 110,
      "character": "baqbaq",
      "text": "توقفوا! كل ثقيل يغرق. أنا حزين عليها من الآن.",
      "emotion": "sad",
-     "seconds": 5.16,
+     "seconds": 4.54625,
      "audio": "clean/ep01/ep01_s05_l002.wav",
      "lipsync": "lipsync/ep01/ep01_s05_l002.json"
     }
@@ -4172,8 +4172,8 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 3656,
-   "durationInFrames": 128
+   "from": 3390,
+   "durationInFrames": 114
   },
   {
    "id": "ep01_s05_sh03",
@@ -4245,7 +4245,7 @@
        "at": {
         "line": "ep01_s05_l003",
         "edge": "start",
-        "offset": 22
+        "offset": 18
        },
        "motion": "explain"
       }
@@ -4268,18 +4268,18 @@
    "lines": [
     {
      "id": "ep01_s05_l003",
-     "from": 3784,
-     "durationInFrames": 101,
+     "from": 3504,
+     "durationInFrames": 83,
      "character": "haddar",
      "text": "تغرق؟ إنها تعبر البحيرة كل صباح!",
      "emotion": "surprised",
-     "seconds": 4.2,
+     "seconds": 3.428563,
      "audio": "clean/ep01/ep01_s05_l003.wav",
      "lipsync": "lipsync/ep01/ep01_s05_l003.json"
     },
     {
      "id": "ep01_s05_l004",
-     "from": 3890,
+     "from": 3592,
      "durationInFrames": 79,
      "character": "sunbula",
      "text": "صحيح! رأيتُها تطفو أمس!",
@@ -4298,8 +4298,8 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 3784,
-   "durationInFrames": 189
+   "from": 3504,
+   "durationInFrames": 171
   },
   {
    "id": "ep01_s05_sh04",
@@ -4323,7 +4323,7 @@
      "at": {
       "line": "ep01_s05_l005",
       "edge": "start",
-      "offset": 74
+      "offset": 64
      },
      "camera": {
       "from": "close",
@@ -4368,7 +4368,7 @@
        "at": {
         "line": "ep01_s05_l005",
         "edge": "start",
-        "offset": 80
+        "offset": 69
        },
        "motion": "sad_slump",
        "lookAt": "camera"
@@ -4380,12 +4380,12 @@
    "lines": [
     {
      "id": "ep01_s05_l005",
-     "from": 3973,
-     "durationInFrames": 127,
+     "from": 3675,
+     "durationInFrames": 110,
      "character": "baqbaq",
      "text": "لأنها عنيدة. والعنيد يتعب. غرقها مسألة وقت.",
      "emotion": "neutral",
-     "seconds": 5.28,
+     "seconds": 4.571438,
      "audio": "clean/ep01/ep01_s05_l005.wav",
      "lipsync": "lipsync/ep01/ep01_s05_l005.json"
     }
@@ -4399,8 +4399,8 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 3973,
-   "durationInFrames": 133
+   "from": 3675,
+   "durationInFrames": 116
   },
   {
    "id": "ep01_s05_sh05",
@@ -4456,7 +4456,7 @@
    "lines": [
     {
      "id": "ep01_s05_l006",
-     "from": 4106,
+     "from": 3791,
      "durationInFrames": 99,
      "character": "sunbula",
      "text": "معه حق! حماري عنيد، ويتعب كل يوم!",
@@ -4485,7 +4485,7 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 4106,
+   "from": 3791,
    "durationInFrames": 103
   },
   {
@@ -4527,7 +4527,7 @@
        "at": {
         "line": "ep01_s05_l007",
         "edge": "start",
-        "offset": 14
+        "offset": 11
        },
        "motion": "cover_mouth"
       },
@@ -4535,7 +4535,7 @@
        "at": {
         "line": "ep01_s05_l007",
         "edge": "end",
-        "offset": -10
+        "offset": -8
        },
        "emotion": "scared",
        "lookAt": "cabin"
@@ -4559,12 +4559,12 @@
    "lines": [
     {
      "id": "ep01_s05_l007",
-     "from": 4209,
-     "durationInFrames": 104,
+     "from": 3894,
+     "durationInFrames": 81,
      "character": "haddar",
      "text": "لكن سيدتي العبّارة ليست حماراً!",
      "emotion": "surprised",
-     "seconds": 4.32,
+     "seconds": 3.348833,
      "audio": "clean/ep01/ep01_s05_l007.wav",
      "lipsync": "lipsync/ep01/ep01_s05_l007.json"
     }
@@ -4579,8 +4579,8 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "يمد كفه نحو جانب العبّارة كي لا تسمع.",
-   "from": 4209,
-   "durationInFrames": 108
+   "from": 3894,
+   "durationInFrames": 85
   },
   {
    "id": "ep01_s05_sh07",
@@ -4607,7 +4607,7 @@
      "at": {
       "line": "ep01_s05_l008",
       "edge": "start",
-      "offset": 26
+      "offset": 25
      },
      "camera": {
       "from": "close",
@@ -4654,12 +4654,12 @@
    "lines": [
     {
      "id": "ep01_s05_l008",
-     "from": 4317,
-     "durationInFrames": 104,
+     "from": 3979,
+     "durationInFrames": 100,
      "character": "baqbaq",
      "text": "انظروا! نزلت حين حمّلتموها. هذا أول التعب.",
      "emotion": "scared",
-     "seconds": 4.33,
+     "seconds": 4.159458,
      "audio": "clean/ep01/ep01_s05_l008.wav",
      "lipsync": "lipsync/ep01/ep01_s05_l008.json"
     }
@@ -4670,7 +4670,7 @@
      "at": {
       "line": "ep01_s05_l008",
       "edge": "start",
-      "offset": 26
+      "offset": 25
      },
      "gain": -4
     }
@@ -4684,8 +4684,8 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "نرى خط الماء والخط الأحمر فوقه: الملاحظة صحيحة والتفسير خاطئ.",
-   "from": 4317,
-   "durationInFrames": 110
+   "from": 3979,
+   "durationInFrames": 106
   },
   {
    "id": "ep01_s05_sh08",
@@ -4808,7 +4808,7 @@
    "lines": [
     {
      "id": "ep01_s05_l009",
-     "from": 4427,
+     "from": 4085,
      "durationInFrames": 112,
      "character": "sunbula",
      "text": "أنزلوا الطحين! والبصل! وذلك الشيء اللامع!",
@@ -4870,7 +4870,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "كل حمل ينتقل إلى الرصيف ترتفع العبّارة معه بنعومة. لا نرى أحداً يعبر البوابة.",
-   "from": 4427,
+   "from": 4085,
    "durationInFrames": 116
   },
   {
@@ -4953,12 +4953,12 @@
    "lines": [
     {
      "id": "ep01_s05_l010",
-     "from": 4543,
-     "durationInFrames": 96,
+     "from": 4201,
+     "durationInFrames": 89,
      "character": "haddar",
      "text": "على مهل، ومن دون ركض! والسترات مقفلة!",
      "emotion": "neutral",
-     "seconds": 3.96,
+     "seconds": 3.680292,
      "audio": "clean/ep01/ep01_s05_l010.wav",
      "lipsync": "lipsync/ep01/ep01_s05_l010.json"
     }
@@ -4997,8 +4997,8 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 4543,
-   "durationInFrames": 100
+   "from": 4201,
+   "durationInFrames": 93
   },
   {
    "id": "ep01_s05_sh10",
@@ -5098,7 +5098,7 @@
    "lines": [
     {
      "id": "ep01_s05_l011",
-     "from": 4643,
+     "from": 4294,
      "durationInFrames": 91,
      "character": "sunbula",
      "text": "ارتفعت! لقد ارتاحت المسكينة!",
@@ -5133,7 +5133,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "العبّارة تصعد آخر درجة وسطح البحيرة ثابت، ثم تأثر سُنبلة.",
-   "from": 4643,
+   "from": 4294,
    "durationInFrames": 95
   },
   {
@@ -5187,7 +5187,7 @@
        "at": {
         "line": "ep01_s05_l012",
         "edge": "start",
-        "offset": 30
+        "offset": 23
        },
        "motion": "explain",
        "params": {
@@ -5198,7 +5198,7 @@
        "at": {
         "line": "ep01_s05_l012",
         "edge": "start",
-        "offset": 74
+        "offset": 57
        },
        "motion": "lean_in",
        "lookAt": "camera"
@@ -5217,12 +5217,12 @@
    "lines": [
     {
      "id": "ep01_s05_l012",
-     "from": 4738,
-     "durationInFrames": 123,
+     "from": 4389,
+     "durationInFrames": 95,
      "character": "baqbaq",
      "text": "لا تضعوا عليها شيئاً. ولا نظرة ثقيلة.",
      "emotion": "scared",
-     "seconds": 5.11,
+     "seconds": 3.921729,
      "audio": "clean/ep01/ep01_s05_l012.wav",
      "lipsync": "lipsync/ep01/ep01_s05_l012.json"
     }
@@ -5236,8 +5236,8 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 4738,
-   "durationInFrames": 127
+   "from": 4389,
+   "durationInFrames": 99
   },
   {
    "id": "ep01_s05_sh12",
@@ -5337,7 +5337,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "نكتة: الجميع أداروا وجوههم معاً، والقبطان وحده يواسي العبّارة. قلب الاتجاه مقصود.",
-   "from": 4865,
+   "from": 4488,
    "durationInFrames": 38
   },
   {
@@ -5420,7 +5420,7 @@
    "lines": [
     {
      "id": "ep01_s06_l001",
-     "from": 4907,
+     "from": 4530,
      "durationInFrames": 66,
      "character": "tala",
      "text": "البلدة كلها سمعتني!",
@@ -5446,7 +5446,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "تالة تنحني لجمهور متخيل.",
-   "from": 4903,
+   "from": 4526,
    "durationInFrames": 74
   },
   {
@@ -5546,18 +5546,18 @@
    "lines": [
     {
      "id": "ep01_s06_l002",
-     "from": 4977,
-     "durationInFrames": 98,
+     "from": 4600,
+     "durationInFrames": 94,
      "character": "nuwayr",
      "text": "على الرصيف أربعون صندوقاً. والعبّارة فارغة.",
      "emotion": "surprised",
-     "seconds": 4.07,
+     "seconds": 3.913458,
      "audio": "clean/ep01/ep01_s06_l002.wav",
      "lipsync": "lipsync/ep01/ep01_s06_l002.json"
     },
     {
      "id": "ep01_s06_l003",
-     "from": 5080,
+     "from": 4699,
      "durationInFrames": 93,
      "character": "tala",
      "text": "أنزلوا الحمولة كلها؟ وما ذلك الشيء اللامع؟",
@@ -5592,8 +5592,8 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 4977,
-   "durationInFrames": 200
+   "from": 4600,
+   "durationInFrames": 196
   },
   {
    "id": "ep01_s06_sh03",
@@ -5653,7 +5653,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "ما يريانه من النافذة: العبّارة فارغة ومرتفعة، والحمولة والبوق على الرصيف.",
-   "from": 5177,
+   "from": 4796,
    "durationInFrames": 34
   },
   {
@@ -5718,7 +5718,7 @@
        "at": {
         "line": "ep01_s06_l004",
         "edge": "end",
-        "offset": -14
+        "offset": -10
        },
        "lookAt": "tala"
       }
@@ -5741,7 +5741,7 @@
        "at": {
         "line": "ep01_s06_l004",
         "edge": "start",
-        "offset": 44
+        "offset": 32
        },
        "lookAt": "nuwayr"
       },
@@ -5749,7 +5749,7 @@
        "at": {
         "line": "ep01_s06_l004",
         "edge": "end",
-        "offset": -6
+        "offset": -4
        },
        "emotion": "happy",
        "lookAt": "camera"
@@ -5783,18 +5783,18 @@
    "lines": [
     {
      "id": "ep01_s06_l004",
-     "from": 5211,
-     "durationInFrames": 116,
+     "from": 4830,
+     "durationInFrames": 83,
      "character": "nuwayr",
      "text": "بوق نحاسي. عليه بطاقة: إلى تالة.",
      "emotion": "neutral",
-     "seconds": 4.8,
+     "seconds": 3.438396,
      "audio": "clean/ep01/ep01_s06_l004.wav",
      "lipsync": "lipsync/ep01/ep01_s06_l004.json"
     },
     {
      "id": "ep01_s06_l005",
-     "from": 5332,
+     "from": 4918,
      "durationInFrames": 112,
      "character": "tala",
      "text": "بوقي! بوق برنامجي الأول! والبرنامج الليلة!",
@@ -5826,12 +5826,12 @@
     "ep01_s06_l004": [
      [
       4,
-      84
+      60
      ]
     ]
    },
-   "from": 5211,
-   "durationInFrames": 239
+   "from": 4830,
+   "durationInFrames": 206
   },
   {
    "id": "ep01_s06_sh05",
@@ -5874,7 +5874,7 @@
    "lines": [
     {
      "id": "ep01_s06_l006",
-     "from": 5450,
+     "from": 5036,
      "durationInFrames": 54,
      "character": "salwan",
      "text": "والبوق القديم؟",
@@ -5899,7 +5899,7 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 5450,
+   "from": 5036,
    "durationInFrames": 58
   },
   {
@@ -5919,7 +5919,7 @@
       "at": {
        "line": "ep01_s06_l007",
        "edge": "start",
-       "offset": 14
+       "offset": 12
       },
       "to": 5,
       "frames": 56
@@ -5950,12 +5950,12 @@
    "lines": [
     {
      "id": "ep01_s06_l007",
-     "from": 5508,
-     "durationInFrames": 100,
+     "from": 5094,
+     "durationInFrames": 82,
      "character": "nuwayr",
      "text": "نصفه للصوت، ونصفه لخمسة عصافير.",
      "emotion": "neutral",
-     "seconds": 4.14,
+     "seconds": 3.415833,
      "audio": "clean/ep01/ep01_s06_l007.wav",
      "lipsync": "lipsync/ep01/ep01_s06_l007.json"
     }
@@ -5971,7 +5971,7 @@
      "at": {
       "line": "ep01_s06_l007",
       "edge": "start",
-      "offset": 20
+      "offset": 17
      },
      "gain": -4
     }
@@ -5985,8 +5985,8 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "صوت نوير فوق الصورة عمداً، والعصافير الخمسة تطل بالدور. المتكلم خارج الصورة مقصود.",
-   "from": 5508,
-   "durationInFrames": 104
+   "from": 5094,
+   "durationInFrames": 86
   },
   {
    "id": "ep01_s06_sh07",
@@ -6060,7 +6060,7 @@
    "lines": [
     {
      "id": "ep01_s06_l008",
-     "from": 5612,
+     "from": 5180,
      "durationInFrames": 96,
      "character": "tala",
      "text": "جدتي في أعلى بيت، ولا يصلها الصوت القديم.",
@@ -6079,7 +6079,7 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 5612,
+   "from": 5180,
    "durationInFrames": 100
   },
   {
@@ -6123,7 +6123,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "نافذة الجدة مطفأة في أعلى البلدة. تمهيد للمشهد 20.",
-   "from": 5712,
+   "from": 5280,
    "durationInFrames": 30
   },
   {
@@ -6212,7 +6212,7 @@
    "lines": [
     {
      "id": "ep01_s06_l009",
-     "from": 5742,
+     "from": 5310,
      "durationInFrames": 134,
      "character": "tala",
      "text": "وعدتُها أن تسمعني الليلة. وستضيء مصباحها حين تسمعني.",
@@ -6231,7 +6231,7 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 5742,
+   "from": 5310,
    "durationInFrames": 142
   },
   {
@@ -6309,7 +6309,7 @@
    "lines": [
     {
      "id": "ep01_s06_l010",
-     "from": 5884,
+     "from": 5452,
      "durationInFrames": 98,
      "character": "salwan",
      "text": "والطريق حول البحيرة ضيق على العربات.",
@@ -6329,7 +6329,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "القطع إلى النافذة: حمار عالق في الطريق الضيق.",
-   "from": 5884,
+   "from": 5452,
    "durationInFrames": 100
   },
   {
@@ -6388,7 +6388,7 @@
        "at": {
         "line": "ep01_s06_l011",
         "edge": "end",
-        "offset": -22
+        "offset": -19
        },
        "motion": "gasp",
        "emotion": "scared",
@@ -6413,7 +6413,7 @@
        "at": {
         "line": "ep01_s06_l011",
         "edge": "start",
-        "offset": 56
+        "offset": 49
        },
        "lookAt": "nuwayr"
       },
@@ -6421,7 +6421,7 @@
        "at": {
         "line": "ep01_s06_l011",
         "edge": "start",
-        "offset": 114
+        "offset": 100
        },
        "emotion": "scared",
        "lookAt": {
@@ -6436,12 +6436,12 @@
    "lines": [
     {
      "id": "ep01_s06_l011",
-     "from": 5984,
-     "durationInFrames": 154,
+     "from": 5552,
+     "durationInFrames": 135,
      "character": "nuwayr",
      "text": "لحظة... على الرصيف وهموش. طوله ثلاثة صناديق. الآن أربعة.",
      "emotion": "scared",
-     "seconds": 6.38,
+     "seconds": 5.616188,
      "audio": "clean/ep01/ep01_s06_l011.wav",
      "lipsync": "lipsync/ep01/ep01_s06_l011.json"
     }
@@ -6464,16 +6464,16 @@
     "ep01_s06_l011": [
      [
       4,
-      66
+      58
      ],
      [
       7,
-      127
+      108
      ]
     ]
    },
-   "from": 5984,
-   "durationInFrames": 158
+   "from": 5552,
+   "durationInFrames": 139
   },
   {
    "id": "ep01_s06_sh12",
@@ -6548,7 +6548,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "يكبر بجانب كومة الصناديق فتُقاس زيادته بها.",
-   "from": 6142,
+   "from": 5691,
    "durationInFrames": 30
   },
   {
@@ -6696,7 +6696,7 @@
    "lines": [
     {
      "id": "ep01_s06_l012",
-     "from": 6172,
+     "from": 5721,
      "durationInFrames": 193,
      "character": "salwan",
      "text": "يولد الوهموش حين يردد ثلاثة كلاماً خاطئاً بلا دليل. فمن قاله أولاً؟",
@@ -6716,7 +6716,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "الرؤوس تلتفت إلى الميكروفون، ثم إلى تالة.",
-   "from": 6172,
+   "from": 5721,
    "durationInFrames": 207
   },
   {
@@ -6776,7 +6776,7 @@
    "lines": [
     {
      "id": "ep01_s06_l013",
-     "from": 6379,
+     "from": 5928,
      "durationInFrames": 67,
      "character": "futat",
      "text": "المفتاح! اقبضوا على المفتاح!",
@@ -6801,7 +6801,7 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 6379,
+   "from": 5928,
    "durationInFrames": 71
   },
   {
@@ -6892,7 +6892,7 @@
    "lines": [
     {
      "id": "ep01_s06_l014",
-     "from": 6450,
+     "from": 5999,
      "durationInFrames": 107,
      "character": "tala",
      "text": "لا. أنا قلتُه. وسأصلح هذا بسرعة!",
@@ -6921,7 +6921,7 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 6450,
+   "from": 5999,
    "durationInFrames": 117
   },
   {
@@ -6978,7 +6978,7 @@
    "lines": [
     {
      "id": "ep01_s06_l015",
-     "from": 6567,
+     "from": 6116,
      "durationInFrames": 93,
      "character": "salwan",
      "text": "بسرعة، أم بعد أن تتأكدي؟",
@@ -7004,7 +7004,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "تسأل الباب بعد خروج تالة. قلب الاتجاه نحو الباب مقصود.",
-   "from": 6567,
+   "from": 6116,
    "durationInFrames": 101
   },
   {
@@ -7061,7 +7061,7 @@
        "at": {
         "line": "ep01_s07_l001",
         "edge": "start",
-        "offset": 40
+        "offset": 28
        },
        "lookAt": {
         "x": 0.2,
@@ -7072,7 +7072,7 @@
        "at": {
         "line": "ep01_s07_l001",
         "edge": "start",
-        "offset": 72
+        "offset": 51
        },
        "lookAt": "haddar"
       }
@@ -7091,7 +7091,7 @@
        "at": {
         "line": "ep01_s07_l001",
         "edge": "start",
-        "offset": 50
+        "offset": 35
        },
        "lookAt": "tala"
       }
@@ -7110,7 +7110,7 @@
        "at": {
         "line": "ep01_s07_l001",
         "edge": "start",
-        "offset": 22
+        "offset": 15
        },
        "motion": "point",
        "lookAt": "tala",
@@ -7122,7 +7122,7 @@
        "at": {
         "line": "ep01_s07_l001",
         "edge": "start",
-        "offset": 108
+        "offset": 76
        },
        "motion": "idle",
        "lookAt": "camera"
@@ -7148,12 +7148,12 @@
    "lines": [
     {
      "id": "ep01_s07_l001",
-     "from": 6672,
-     "durationInFrames": 156,
+     "from": 6221,
+     "durationInFrames": 110,
      "character": "haddar",
      "text": "أهلاً! السترات المقفلة أولاً، ثم الكلام.",
      "emotion": "happy",
-     "seconds": 6.47,
+     "seconds": 4.556333,
      "audio": "clean/ep01/ep01_s07_l001.wav",
      "lipsync": "lipsync/ep01/ep01_s07_l001.json"
     }
@@ -7164,7 +7164,7 @@
      "at": {
       "line": "ep01_s07_l001",
       "edge": "start",
-      "offset": 26
+      "offset": 18
      },
      "gain": 0
     },
@@ -7173,7 +7173,7 @@
      "at": {
       "line": "ep01_s07_l001",
       "edge": "start",
-      "offset": 38
+      "offset": 27
      },
      "gain": 0
     },
@@ -7192,8 +7192,8 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "السترات مقفلة والبوابة مغلقة والقبطان أمامها.",
-   "from": 6668,
-   "durationInFrames": 164
+   "from": 6217,
+   "durationInFrames": 118
   },
   {
    "id": "ep01_s07_sh02",
@@ -7300,7 +7300,7 @@
    "lines": [
     {
      "id": "ep01_s07_l002",
-     "from": 6832,
+     "from": 6335,
      "durationInFrames": 150,
      "character": "tala",
      "text": "عندي خطة! إذا كان الثقيل يغرق، فلنرسل الخفيف فقط!",
@@ -7325,7 +7325,7 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 6832,
+   "from": 6335,
    "durationInFrames": 154
   },
   {
@@ -7373,7 +7373,7 @@
        "at": {
         "line": "ep01_s07_l003",
         "edge": "start",
-        "offset": 44
+        "offset": 36
        },
        "motion": "explain",
        "lookAt": {
@@ -7405,12 +7405,12 @@
    "lines": [
     {
      "id": "ep01_s07_l003",
-     "from": 6986,
-     "durationInFrames": 110,
+     "from": 6489,
+     "durationInFrames": 89,
      "character": "baqbaq",
      "text": "خطة حذرة. أعجبتني. ما أخف شيء عندكم؟",
      "emotion": "thinking",
-     "seconds": 4.56,
+     "seconds": 3.707313,
      "audio": "clean/ep01/ep01_s07_l003.wav",
      "lipsync": "lipsync/ep01/ep01_s07_l003.json"
     }
@@ -7424,8 +7424,8 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 6986,
-   "durationInFrames": 116
+   "from": 6489,
+   "durationInFrames": 95
   },
   {
    "id": "ep01_s07_sh04",
@@ -7501,12 +7501,12 @@
    "lines": [
     {
      "id": "ep01_s07_l004",
-     "from": 7102,
-     "durationInFrames": 64,
+     "from": 6584,
+     "durationInFrames": 65,
      "character": "nuwayr",
      "text": "بصلة واحدة. ثمانون غراماً.",
      "emotion": "neutral",
-     "seconds": 2.65,
+     "seconds": 2.691979,
      "audio": "clean/ep01/ep01_s07_l004.wav",
      "lipsync": "lipsync/ep01/ep01_s07_l004.json"
     }
@@ -7526,8 +7526,8 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 7102,
-   "durationInFrames": 68
+   "from": 6584,
+   "durationInFrames": 69
   },
   {
    "id": "ep01_s07_sh05",
@@ -7573,7 +7573,7 @@
        "at": {
         "line": "ep01_s07_l005",
         "edge": "start",
-        "offset": 30
+        "offset": 25
        },
        "lookAt": {
         "x": -0.8,
@@ -7584,7 +7584,7 @@
        "at": {
         "line": "ep01_s07_l005",
         "edge": "end",
-        "offset": -6
+        "offset": -5
        },
        "motion": "shrug",
        "lookAt": "camera"
@@ -7610,12 +7610,12 @@
    "lines": [
     {
      "id": "ep01_s07_l005",
-     "from": 7170,
-     "durationInFrames": 80,
+     "from": 6653,
+     "durationInFrames": 66,
      "character": "haddar",
      "text": "العبّارة كلها... من أجل بصلة؟",
      "emotion": "surprised",
-     "seconds": 3.32,
+     "seconds": 2.734771,
      "audio": "clean/ep01/ep01_s07_l005.wav",
      "lipsync": "lipsync/ep01/ep01_s07_l005.json"
     }
@@ -7630,8 +7630,8 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "ينظر إلى العبّارة، ثم إلى البصلة، ثم إلينا.",
-   "from": 7170,
-   "durationInFrames": 90
+   "from": 6653,
+   "durationInFrames": 76
   },
   {
    "id": "ep01_s07_sh06",
@@ -7735,7 +7735,7 @@
    "lines": [
     {
      "id": "ep01_s07_l006",
-     "from": 7260,
+     "from": 6729,
      "durationInFrames": 110,
      "character": "tala",
      "text": "بصلة بعد بصلة! وسيصل كل شيء!",
@@ -7754,7 +7754,7 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 7260,
+   "from": 6729,
    "durationInFrames": 112
   },
   {
@@ -7789,7 +7789,7 @@
      "at": {
       "line": "ep01_s07_l007",
       "edge": "end",
-      "offset": -22
+      "offset": -20
      },
      "camera": {
       "from": "two_shot",
@@ -7832,7 +7832,7 @@
        "at": {
         "line": "ep01_s07_l007",
         "edge": "end",
-        "offset": -20
+        "offset": -18
        },
        "emotion": "surprised"
       }
@@ -7868,12 +7868,12 @@
    "lines": [
     {
      "id": "ep01_s07_l007",
-     "from": 7372,
-     "durationInFrames": 150,
+     "from": 6841,
+     "durationInFrames": 137,
      "character": "nuwayr",
      "text": "بصلة في كل رحلة؟ البصل وحده يحتاج إلى ألف رحلة. ورحلتين.",
      "emotion": "neutral",
-     "seconds": 6.22,
+     "seconds": 5.680375,
      "audio": "clean/ep01/ep01_s07_l007.wav",
      "lipsync": "lipsync/ep01/ep01_s07_l007.json"
     }
@@ -7884,7 +7884,7 @@
      "at": {
       "line": "ep01_s07_l007",
       "edge": "start",
-      "offset": 10
+      "offset": 9
      },
      "gain": -4
     },
@@ -7893,7 +7893,7 @@
      "at": {
       "line": "ep01_s07_l007",
       "edge": "start",
-      "offset": 26
+      "offset": 24
      },
      "gain": -4
     },
@@ -7902,7 +7902,7 @@
      "at": {
       "line": "ep01_s07_l007",
       "edge": "start",
-      "offset": 42
+      "offset": 38
      },
      "gain": -4
     },
@@ -7911,7 +7911,7 @@
      "at": {
       "line": "ep01_s07_l007",
       "edge": "end",
-      "offset": -8
+      "offset": -7
      },
      "gain": 0
     }
@@ -7927,17 +7927,17 @@
     "ep01_s07_l007": [
      [
       4,
-      50
+      45
      ],
      [
       10,
-      129
+      118
      ]
     ]
    },
    "note": "القطع إلى تالة قبيل «ورحلتين» ليظهر أثرها على وجهها.",
-   "from": 7372,
-   "durationInFrames": 158
+   "from": 6841,
+   "durationInFrames": 145
   },
   {
    "id": "ep01_s07_sh08",
@@ -8040,7 +8040,7 @@
    "lines": [
     {
      "id": "ep01_s07_l008",
-     "from": 7530,
+     "from": 6986,
      "durationInFrames": 126,
      "character": "futat",
      "text": "أنا القبطان فُتات! وهذه البصلة مساعدتي! حيّوها!",
@@ -8070,7 +8070,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "فُتات على صندوق في الرصيف. البصلة بسترتها وحدها على سطح فارغ، والعبّارة لا تنزل بسببها.",
-   "from": 7530,
+   "from": 6986,
    "durationInFrames": 130
   },
   {
@@ -8154,7 +8154,7 @@
        "at": {
         "line": "ep01_s07_l009",
         "edge": "end",
-        "offset": -12
+        "offset": -9
        },
        "lookAt": "camera"
       }
@@ -8179,12 +8179,12 @@
    "lines": [
     {
      "id": "ep01_s07_l009",
-     "from": 7660,
-     "durationInFrames": 129,
+     "from": 7116,
+     "durationInFrames": 96,
      "character": "haddar",
      "text": "أنا قستُ كم تحمل سيدتي! هل يسألني أحد؟",
      "emotion": "sad",
-     "seconds": 5.35,
+     "seconds": 3.965896,
      "audio": "clean/ep01/ep01_s07_l009.wav",
      "lipsync": "lipsync/ep01/ep01_s07_l009.json"
     }
@@ -8199,8 +8199,8 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "القبطان يرفع كتابه، والجميع يلوّح للبصلة وراءه.",
-   "from": 7660,
-   "durationInFrames": 133
+   "from": 7116,
+   "durationInFrames": 100
   },
   {
    "id": "ep01_s07_sh10",
@@ -8226,7 +8226,7 @@
       "at": {
        "line": "ep01_s07_l010",
        "edge": "start",
-       "offset": 4
+       "offset": 3
       },
       "to": 0.3,
       "frames": 90
@@ -8247,7 +8247,7 @@
      "at": {
       "line": "ep01_s07_l010",
       "edge": "start",
-      "offset": 38
+      "offset": 33
      },
      "camera": {
       "from": "wide",
@@ -8330,12 +8330,12 @@
    "lines": [
     {
      "id": "ep01_s07_l010",
-     "from": 7793,
-     "durationInFrames": 90,
+     "from": 7216,
+     "durationInFrames": 78,
      "character": "baqbaq",
      "text": "وداعاً أيتها البصلة. كنتِ شجاعة.",
      "emotion": "sad",
-     "seconds": 3.72,
+     "seconds": 3.226375,
      "audio": "clean/ep01/ep01_s07_l010.wav",
      "lipsync": "lipsync/ep01/ep01_s07_l010.json"
     }
@@ -8346,7 +8346,7 @@
      "at": {
       "line": "ep01_s07_l010",
       "edge": "start",
-      "offset": 6
+      "offset": 5
      },
      "gain": -6
     }
@@ -8360,8 +8360,8 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "القبطان في المقصورة قبل الحركة، والطفلان وسلوان خلف البوابة المغلقة.",
-   "from": 7793,
-   "durationInFrames": 94
+   "from": 7216,
+   "durationInFrames": 82
   },
   {
    "id": "ep01_s07_sh11",
@@ -8444,7 +8444,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "عبور ملحمي بطيء من أجل بصلة واحدة.",
-   "from": 7887,
+   "from": 7298,
    "durationInFrames": 80
   },
   {
@@ -8496,7 +8496,7 @@
    "lines": [
     {
      "id": "ep01_s08_l001",
-     "from": 7971,
+     "from": 7382,
      "durationInFrames": 69,
      "character": "sunbula",
      "text": "وصلت العبّارة! أين الطحين؟",
@@ -8522,7 +8522,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "الكاميرا تتراجع فيظهر الطابور والرفوف الفارغة.",
-   "from": 7967,
+   "from": 7378,
    "durationInFrames": 77
   },
   {
@@ -8582,7 +8582,7 @@
    "lines": [
     {
      "id": "ep01_s08_l002",
-     "from": 8044,
+     "from": 7455,
      "durationInFrames": 64,
      "character": "futat",
      "text": "أفسحوا الطريق للسيدة بصلة!",
@@ -8608,7 +8608,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "موكب من شخص واحد والبصلة على وسادة.",
-   "from": 8044,
+   "from": 7455,
    "durationInFrames": 68
   },
   {
@@ -8701,7 +8701,7 @@
    "lines": [
     {
      "id": "ep01_s08_l003",
-     "from": 8112,
+     "from": 7523,
      "durationInFrames": 85,
      "character": "sunbula",
      "text": "بصلة؟ عندي مئة زبون، وبصلة واحدة؟",
@@ -8731,7 +8731,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "مئة زبون، ثم بصلة واحدة.",
-   "from": 8112,
+   "from": 7523,
    "durationInFrames": 89
   },
   {
@@ -8804,7 +8804,7 @@
    "lines": [
     {
      "id": "ep01_s08_l004",
-     "from": 8201,
+     "from": 7612,
      "durationInFrames": 80,
      "character": "futat",
      "text": "لا تنظروا إليها هكذا! إنها خجولة!",
@@ -8823,7 +8823,7 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 8201,
+   "from": 7612,
    "durationInFrames": 84
   },
   {
@@ -8904,7 +8904,7 @@
    "lines": [
     {
      "id": "ep01_s08_l005",
-     "from": 8285,
+     "from": 7696,
      "durationInFrames": 88,
      "character": "tala",
      "text": "ما رأيك في... حساء البصل؟",
@@ -8923,7 +8923,7 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 8285,
+   "from": 7696,
    "durationInFrames": 92
   },
   {
@@ -9015,7 +9015,7 @@
    "lines": [
     {
      "id": "ep01_s08_l006",
-     "from": 8377,
+     "from": 7788,
      "durationInFrames": 104,
      "character": "sunbula",
      "text": "لمئة شخص؟ سيشمّونها فقط! وبالدور!",
@@ -9054,7 +9054,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "الطابور يشم بالدور فوق كلام سُنبلة.",
-   "from": 8377,
+   "from": 7788,
    "durationInFrames": 108
   },
   {
@@ -9078,7 +9078,7 @@
       "at": {
        "line": "ep01_s08_l007",
        "edge": "start",
-       "offset": 56
+       "offset": 45
       },
       "to": 1,
       "frames": 14
@@ -9099,7 +9099,7 @@
      "at": {
       "line": "ep01_s08_l007",
       "edge": "start",
-      "offset": 28
+      "offset": 22
      },
      "camera": {
       "from": "close",
@@ -9142,12 +9142,12 @@
    "lines": [
     {
      "id": "ep01_s08_l007",
-     "from": 8485,
-     "durationInFrames": 134,
+     "from": 7896,
+     "durationInFrames": 107,
      "character": "nuwayr",
      "text": "اللافتة كانت: خبز اليوم. وصارت: خبز قريباً.",
      "emotion": "thinking",
-     "seconds": 5.56,
+     "seconds": 4.42675,
      "audio": "clean/ep01/ep01_s08_l007.wav",
      "lipsync": "lipsync/ep01/ep01_s08_l007.json"
     }
@@ -9158,7 +9158,7 @@
      "at": {
       "line": "ep01_s08_l007",
       "edge": "start",
-      "offset": 56
+      "offset": 45
      },
      "gain": 0
     }
@@ -9171,8 +9171,8 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 8485,
-   "durationInFrames": 140
+   "from": 7896,
+   "durationInFrames": 113
   },
   {
    "id": "ep01_s08_sh08",
@@ -9241,7 +9241,7 @@
    "lines": [
     {
      "id": "ep01_s08_l008",
-     "from": 8625,
+     "from": 8009,
      "durationInFrames": 59,
      "character": "sunbula",
      "text": "والآن: كان عندنا خبز!",
@@ -9271,7 +9271,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "تلتفت سُنبلة إلى اللافتة لتقلبها، فقلب الاتجاه مقصود.",
-   "from": 8625,
+   "from": 8009,
    "durationInFrames": 65
   },
   {
@@ -9356,7 +9356,7 @@
    "lines": [
     {
      "id": "ep01_s08_l009",
-     "from": 8690,
+     "from": 8074,
      "durationInFrames": 130,
      "character": "tala",
      "text": "خطتي لم تنجح. سأقول لهم: بَقْباق مخطئ!",
@@ -9381,7 +9381,7 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 8690,
+   "from": 8074,
    "durationInFrames": 134
   },
   {
@@ -9454,7 +9454,7 @@
    "lines": [
     {
      "id": "ep01_s08_l010",
-     "from": 8824,
+     "from": 8208,
      "durationInFrames": 117,
      "character": "futat",
      "text": "وأنا سأخيفه! هل عندكم كرسي أقف عليه؟",
@@ -9491,7 +9491,7 @@
     ]
    },
    "note": "يبدأ مرعباً وينتهي بطلب مهذب.",
-   "from": 8824,
+   "from": 8208,
    "durationInFrames": 127
   },
   {
@@ -9651,7 +9651,7 @@
    "lines": [
     {
      "id": "ep01_s09_l001",
-     "from": 8951,
+     "from": 8335,
      "durationInFrames": 127,
      "character": "tala",
      "text": "يا أهل رَجْع! العبّارة لن تغرق! صدّقوني!",
@@ -9677,7 +9677,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "عربة طحين ثانية تصل خلف نوير. سلوان بين الطفلين والماء.",
-   "from": 8951,
+   "from": 8335,
    "durationInFrames": 131
   },
   {
@@ -9818,7 +9818,7 @@
    "lines": [
     {
      "id": "ep01_s09_l002",
-     "from": 9082,
+     "from": 8466,
      "durationInFrames": 90,
      "character": "sunbula",
      "text": "لكنكِ قلتِ إن كل ثقيل يغرق!",
@@ -9829,7 +9829,7 @@
     },
     {
      "id": "ep01_s09_l003",
-     "from": 9177,
+     "from": 8561,
      "durationInFrames": 102,
      "character": "tala",
      "text": "نعم! والآن أقول العكس! وبصوت أعلى!",
@@ -9849,7 +9849,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "تسمع سخافة كلامها في آخر كلمة.",
-   "from": 9082,
+   "from": 8466,
    "durationInFrames": 203
   },
   {
@@ -9936,12 +9936,12 @@
    "lines": [
     {
      "id": "ep01_s09_l004",
-     "from": 9285,
-     "durationInFrames": 64,
+     "from": 8669,
+     "durationInFrames": 58,
      "character": "baqbaq",
      "text": "هذا ليس دليلاً. هذا ضجيج.",
      "emotion": "neutral",
-     "seconds": 2.66,
+     "seconds": 2.392083,
      "audio": "clean/ep01/ep01_s09_l004.wav",
      "lipsync": "lipsync/ep01/ep01_s09_l004.json"
     }
@@ -9966,8 +9966,8 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "هو على حق هذه المرة، ثم يكبر من الصراخ.",
-   "from": 9285,
-   "durationInFrames": 84
+   "from": 8669,
+   "durationInFrames": 78
   },
   {
    "id": "ep01_s09_sh04",
@@ -10021,7 +10021,7 @@
        "at": {
         "line": "ep01_s09_l005",
         "edge": "start",
-        "offset": 46
+        "offset": 44
        },
        "motion": "shrug",
        "attachments": []
@@ -10075,12 +10075,12 @@
    "lines": [
     {
      "id": "ep01_s09_l005",
-     "from": 9369,
-     "durationInFrames": 67,
+     "from": 8747,
+     "durationInFrames": 65,
      "character": "nuwayr",
      "text": "كبر نصف متر. الصراخ لا يصغّره.",
      "emotion": "surprised",
-     "seconds": 2.79,
+     "seconds": 2.682688,
      "audio": "clean/ep01/ep01_s09_l005.wav",
      "lipsync": "lipsync/ep01/ep01_s09_l005.json"
     }
@@ -10100,8 +10100,8 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 9369,
-   "durationInFrames": 71
+   "from": 8747,
+   "durationInFrames": 69
   },
   {
    "id": "ep01_s09_sh05",
@@ -10135,7 +10135,7 @@
      "at": {
       "line": "ep01_s09_l006",
       "edge": "start",
-      "offset": 101
+      "offset": 71
      },
      "camera": {
       "from": "close",
@@ -10157,7 +10157,7 @@
      "at": {
       "line": "ep01_s09_l006",
       "edge": "start",
-      "offset": 170
+      "offset": 120
      },
      "camera": {
       "from": "medium",
@@ -10173,7 +10173,7 @@
      "at": {
       "line": "ep01_s09_l006",
       "edge": "start",
-      "offset": 214
+      "offset": 151
      },
      "camera": {
       "from": "close",
@@ -10209,7 +10209,7 @@
        "at": {
         "line": "ep01_s09_l006",
         "edge": "start",
-        "offset": 30
+        "offset": 21
        },
        "lookAt": "haddar"
       }
@@ -10234,7 +10234,7 @@
        "at": {
         "line": "ep01_s09_l006",
         "edge": "end",
-        "offset": -14
+        "offset": -10
        },
        "lookAt": "camera"
       }
@@ -10259,12 +10259,12 @@
    "lines": [
     {
      "id": "ep01_s09_l006",
-     "from": 9440,
-     "durationInFrames": 265,
+     "from": 8816,
+     "durationInFrames": 187,
      "character": "haddar",
      "text": "عندي كتاب العبّارات! ثلاثمئة صفحة! سأقرأ لكم بصوتي الجميل!",
      "emotion": "happy",
-     "seconds": 11.04,
+     "seconds": 7.774646,
      "audio": "clean/ep01/ep01_s09_l006.wav",
      "lipsync": "lipsync/ep01/ep01_s09_l006.json"
     }
@@ -10284,8 +10284,8 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 9440,
-   "durationInFrames": 269
+   "from": 8816,
+   "durationInFrames": 191
   },
   {
    "id": "ep01_s09_sh06",
@@ -10314,7 +10314,7 @@
      "at": {
       "line": "ep01_s09_l007",
       "edge": "start",
-      "offset": 60
+      "offset": 45
      },
      "camera": {
       "from": "medium",
@@ -10336,7 +10336,7 @@
      "at": {
       "line": "ep01_s09_l007",
       "edge": "end",
-      "offset": -40
+      "offset": -30
      },
      "camera": {
       "from": "close",
@@ -10379,7 +10379,7 @@
        "at": {
         "line": "ep01_s09_l007",
         "edge": "end",
-        "offset": -8
+        "offset": -6
        },
        "asleep": true
       }
@@ -10425,12 +10425,12 @@
    "lines": [
     {
      "id": "ep01_s09_l007",
-     "from": 9709,
-     "durationInFrames": 179,
+     "from": 9007,
+     "durationInFrames": 136,
      "character": "haddar",
      "text": "صفحة الشكر. أشكر أمي. وخالي. وابن خالي. وجار ابن خالي...",
      "emotion": "neutral",
-     "seconds": 7.44,
+     "seconds": 5.627833,
      "audio": "clean/ep01/ep01_s09_l007.wav",
      "lipsync": "lipsync/ep01/ep01_s09_l007.json"
     }
@@ -10446,7 +10446,7 @@
      "at": {
       "line": "ep01_s09_l007",
       "edge": "start",
-      "offset": 64
+      "offset": 48
      },
      "gain": -4
     },
@@ -10469,8 +10469,8 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "البلدة نامت واقفة، والقبطان آخرهم. سلوان مستيقظة قرب البوابة المغلقة.",
-   "from": 9709,
-   "durationInFrames": 193
+   "from": 9007,
+   "durationInFrames": 150
   },
   {
    "id": "ep01_s09_sh07",
@@ -10583,7 +10583,7 @@
    "lines": [
     {
      "id": "ep01_s09_l008",
-     "from": 9902,
+     "from": 9157,
      "durationInFrames": 89,
      "character": "futat",
      "text": "استيقظوا! لا تناموا وأنا أخيفكم!",
@@ -10613,7 +10613,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "فوق «كرسيه» أمام بلدة نائمة.",
-   "from": 9902,
+   "from": 9157,
    "durationInFrames": 93
   },
   {
@@ -10717,7 +10717,7 @@
    "lines": [
     {
      "id": "ep01_s09_l009",
-     "from": 10001,
+     "from": 9256,
      "durationInFrames": 47,
      "character": "tala",
      "text": "لماذا لم يصدّقوني؟",
@@ -10743,7 +10743,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "فُتات أخذ كتاب القبطان مقعداً.",
-   "from": 9995,
+   "from": 9250,
    "durationInFrames": 59
   },
   {
@@ -10789,7 +10789,7 @@
        "at": {
         "line": "ep01_s09_l010",
         "edge": "start",
-        "offset": 58
+        "offset": 43
        },
        "emotion": "surprised"
       }
@@ -10847,12 +10847,12 @@
    "lines": [
     {
      "id": "ep01_s09_l010",
-     "from": 10054,
-     "durationInFrames": 108,
+     "from": 9309,
+     "durationInFrames": 80,
      "character": "nuwayr",
      "text": "لحظة... لأننا لا نعرف لماذا تطفو.",
      "emotion": "thinking",
-     "seconds": 4.48,
+     "seconds": 3.321563,
      "audio": "clean/ep01/ep01_s09_l010.wav",
      "lipsync": "lipsync/ep01/ep01_s09_l010.json"
     }
@@ -10867,8 +10867,8 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "وقفة بعد الجملة: هذا هو السؤال الصحيح.",
-   "from": 10054,
-   "durationInFrames": 132
+   "from": 9309,
+   "durationInFrames": 104
   },
   {
    "id": "ep01_s10_sh01",
@@ -10920,7 +10920,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "العبّارة صغيرة وفارغة في الأسفل والحمولة على الرصيف.",
-   "from": 10186,
+   "from": 9413,
    "durationInFrames": 30
   },
   {
@@ -10993,7 +10993,7 @@
    "lines": [
     {
      "id": "ep01_s10_l001",
-     "from": 10216,
+     "from": 9443,
      "durationInFrames": 140,
      "character": "tala",
      "text": "وصلت عربة طحين ثانية. وكل هذا بسببي.",
@@ -11012,7 +11012,7 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 10216,
+   "from": 9443,
    "durationInFrames": 146
   },
   {
@@ -11071,7 +11071,7 @@
        "at": {
         "line": "ep01_s10_l002",
         "edge": "end",
-        "offset": -20
+        "offset": -15
        },
        "emotion": "surprised",
        "lookAt": "nuwayr"
@@ -11095,7 +11095,7 @@
        "at": {
         "line": "ep01_s10_l002",
         "edge": "start",
-        "offset": 42
+        "offset": 31
        },
        "lookAt": "ferry"
       },
@@ -11103,7 +11103,7 @@
        "at": {
         "line": "ep01_s10_l002",
         "edge": "start",
-        "offset": 88
+        "offset": 64
        },
        "lookAt": {
         "x": -0.3,
@@ -11117,18 +11117,18 @@
    "lines": [
     {
      "id": "ep01_s10_l002",
-     "from": 10362,
-     "durationInFrames": 118,
+     "from": 9589,
+     "durationInFrames": 86,
      "character": "nuwayr",
      "text": "وبسببي أيضاً. رأيتُ شيئاً ولم أقله.",
      "emotion": "sad",
-     "seconds": 4.88,
+     "seconds": 3.559438,
      "audio": "clean/ep01/ep01_s10_l002.wav",
      "lipsync": "lipsync/ep01/ep01_s10_l002.json"
     },
     {
      "id": "ep01_s10_l003",
-     "from": 10485,
+     "from": 9680,
      "durationInFrames": 29,
      "character": "tala",
      "text": "ماذا رأيت؟",
@@ -11147,8 +11147,8 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 10362,
-   "durationInFrames": 156
+   "from": 9589,
+   "durationInFrames": 124
   },
   {
    "id": "ep01_s10_sh04",
@@ -11182,7 +11182,7 @@
      "at": {
       "line": "ep01_s10_l004",
       "edge": "start",
-      "offset": 97
+      "offset": 70
      },
      "camera": {
       "from": "close",
@@ -11204,7 +11204,7 @@
      "at": {
       "line": "ep01_s10_l004",
       "edge": "start",
-      "offset": 134
+      "offset": 96
      },
      "camera": {
       "from": "close",
@@ -11234,7 +11234,7 @@
        "at": {
         "line": "ep01_s10_l004",
         "edge": "start",
-        "offset": 100
+        "offset": 72
        },
        "lookAt": "ferry"
       }
@@ -11254,7 +11254,7 @@
        "at": {
         "line": "ep01_s10_l004",
         "edge": "start",
-        "offset": 74
+        "offset": 53
        },
        "lookAt": "tala"
       }
@@ -11265,12 +11265,12 @@
    "lines": [
     {
      "id": "ep01_s10_l004",
-     "from": 10518,
-     "durationInFrames": 149,
+     "from": 9713,
+     "durationInFrames": 107,
      "character": "nuwayr",
      "text": "العبّارة أثقل من ألف مفتاح. ومع ذلك تطفو.",
      "emotion": "thinking",
-     "seconds": 6.18,
+     "seconds": 4.439646,
      "audio": "clean/ep01/ep01_s10_l004.wav",
      "lipsync": "lipsync/ep01/ep01_s10_l004.json"
     }
@@ -11281,7 +11281,7 @@
      "at": {
       "line": "ep01_s10_l004",
       "edge": "end",
-      "offset": -6
+      "offset": -4
      },
      "gain": -8
     }
@@ -11294,8 +11294,8 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 10518,
-   "durationInFrames": 155
+   "from": 9713,
+   "durationInFrames": 113
   },
   {
    "id": "ep01_s10_sh05",
@@ -11323,7 +11323,7 @@
      "at": {
       "line": "ep01_s10_l006",
       "edge": "start",
-      "offset": -3
+      "offset": -2
      },
      "camera": {
       "from": "close",
@@ -11339,7 +11339,7 @@
      "at": {
       "line": "ep01_s10_l006",
       "edge": "start",
-      "offset": 66
+      "offset": 48
      },
      "camera": {
       "from": "wide",
@@ -11369,7 +11369,7 @@
        "at": {
         "line": "ep01_s10_l006",
         "edge": "start",
-        "offset": 34
+        "offset": 25
        },
        "emotion": "sad"
       },
@@ -11377,7 +11377,7 @@
        "at": {
         "line": "ep01_s10_l006",
         "edge": "start",
-        "offset": 88
+        "offset": 65
        },
        "lookAt": {
         "x": 0.3,
@@ -11403,7 +11403,7 @@
        "at": {
         "line": "ep01_s10_l006",
         "edge": "start",
-        "offset": 30
+        "offset": 22
        },
        "lookAt": "tala"
       }
@@ -11414,7 +11414,7 @@
    "lines": [
     {
      "id": "ep01_s10_l005",
-     "from": 10673,
+     "from": 9826,
      "durationInFrames": 41,
      "character": "tala",
      "text": "ولماذا لم تقل؟",
@@ -11425,12 +11425,12 @@
     },
     {
      "id": "ep01_s10_l006",
-     "from": 10719,
-     "durationInFrames": 117,
+     "from": 9872,
+     "durationInFrames": 86,
      "character": "nuwayr",
      "text": "كنتِ سريعة. وأنا كنتُ أرتّب الجملة.",
      "emotion": "sad",
-     "seconds": 4.84,
+     "seconds": 3.553604,
      "audio": "clean/ep01/ep01_s10_l006.wav",
      "lipsync": "lipsync/ep01/ep01_s10_l006.json"
     }
@@ -11444,8 +11444,8 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 10673,
-   "durationInFrames": 167
+   "from": 9826,
+   "durationInFrames": 136
   },
   {
    "id": "ep01_s10_sh06",
@@ -11473,7 +11473,7 @@
      "at": {
       "line": "ep01_s10_l008",
       "edge": "start",
-      "offset": -10
+      "offset": -8
      },
      "camera": {
       "from": "close",
@@ -11526,7 +11526,7 @@
        "at": {
         "line": "ep01_s10_l008",
         "edge": "start",
-        "offset": 12
+        "offset": 10
        },
        "lookAt": "tala"
       }
@@ -11537,7 +11537,7 @@
    "lines": [
     {
      "id": "ep01_s10_l007",
-     "from": 10840,
+     "from": 9962,
      "durationInFrames": 58,
      "character": "tala",
      "text": "وكم احتاجت الجملة؟",
@@ -11548,12 +11548,12 @@
     },
     {
      "id": "ep01_s10_l008",
-     "from": 10910,
-     "durationInFrames": 68,
+     "from": 10032,
+     "durationInFrames": 56,
      "character": "nuwayr",
      "text": "خمس ساعات. وعشر دقائق.",
      "emotion": "neutral",
-     "seconds": 2.82,
+     "seconds": 2.324813,
      "audio": "clean/ep01/ep01_s10_l008.wav",
      "lipsync": "lipsync/ep01/ep01_s10_l008.json"
     }
@@ -11564,7 +11564,7 @@
      "at": {
       "line": "ep01_s10_l008",
       "edge": "start",
-      "offset": -8
+      "offset": -7
      },
      "gain": 0
     },
@@ -11587,8 +11587,8 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "ينظر إلى أسفل نحو ساعة جيبه قبل الجواب. الساعة غير مرسومة.",
-   "from": 10840,
-   "durationInFrames": 144
+   "from": 9962,
+   "durationInFrames": 132
   },
   {
    "id": "ep01_s10_sh07",
@@ -11665,7 +11665,7 @@
    "lines": [
     {
      "id": "ep01_s10_l009",
-     "from": 10984,
+     "from": 10094,
      "durationInFrames": 93,
      "character": "tala",
      "text": "في المرة القادمة، قلها من غير ترتيب!",
@@ -11690,7 +11690,7 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 10984,
+   "from": 10094,
    "durationInFrames": 97
   },
   {
@@ -11788,7 +11788,7 @@
    "lines": [
     {
      "id": "ep01_s10_l010",
-     "from": 11091,
+     "from": 10201,
      "durationInFrames": 83,
      "character": "futat",
      "text": "أنا أعرف! العبّارة تطفو خوفاً مني!",
@@ -11813,7 +11813,7 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 11081,
+   "from": 10191,
    "durationInFrames": 97
   },
   {
@@ -11930,7 +11930,7 @@
    "lines": [
     {
      "id": "ep01_s10_l011",
-     "from": 11178,
+     "from": 10288,
      "durationInFrames": 104,
      "character": "tala",
      "text": "من قال؟ وما الدليل؟ وكيف نتأكد؟",
@@ -11949,7 +11949,7 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 11178,
+   "from": 10288,
    "durationInFrames": 108
   },
   {
@@ -12032,7 +12032,7 @@
    "lines": [
     {
      "id": "ep01_s10_l012",
-     "from": 11286,
+     "from": 10396,
      "durationInFrames": 83,
      "character": "futat",
      "text": "أنا قلت! وأنا الدليل! وأنا متأكد!",
@@ -12068,7 +12068,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "نقرة لكل جواب بثقة مطلقة.",
-   "from": 11286,
+   "from": 10396,
    "durationInFrames": 87
   },
   {
@@ -12097,7 +12097,7 @@
      "at": {
       "line": "ep01_s10_l013",
       "edge": "start",
-      "offset": 36
+      "offset": 35
      },
      "camera": {
       "from": "two_shot",
@@ -12170,12 +12170,12 @@
    "lines": [
     {
      "id": "ep01_s10_l013",
-     "from": 11373,
-     "durationInFrames": 66,
+     "from": 10483,
+     "durationInFrames": 63,
      "character": "nuwayr",
      "text": "لحظة... هكذا فعلنا في الصباح.",
      "emotion": "surprised",
-     "seconds": 2.71,
+     "seconds": 2.605771,
      "audio": "clean/ep01/ep01_s10_l013.wav",
      "lipsync": "lipsync/ep01/ep01_s10_l013.json"
     }
@@ -12190,8 +12190,8 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "ينظران إلى فُتات، ثم أحدهما إلى الآخر: يريان نفسيهما فيه.",
-   "from": 11373,
-   "durationInFrames": 78
+   "from": 10483,
+   "durationInFrames": 75
   },
   {
    "id": "ep01_s10_sh12",
@@ -12285,7 +12285,7 @@
    "lines": [
     {
      "id": "ep01_s10_l014",
-     "from": 11451,
+     "from": 10558,
      "durationInFrames": 146,
      "character": "tala",
      "text": "إذن نجرّب! مفتاح يغرق، وعبّارة تطفو. ما الفرق؟",
@@ -12311,7 +12311,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "تالة تقف وتعود طاقتها.",
-   "from": 11451,
+   "from": 10558,
    "durationInFrames": 150
   },
   {
@@ -12361,7 +12361,7 @@
        "at": {
         "line": "ep01_s10_l015",
         "edge": "start",
-        "offset": 26
+        "offset": 21
        },
        "motion": "point",
        "params": {
@@ -12374,7 +12374,7 @@
        "at": {
         "line": "ep01_s10_l015",
         "edge": "start",
-        "offset": 62
+        "offset": 51
        },
        "motion": "carry",
        "hold": "workshop_scale"
@@ -12395,12 +12395,12 @@
    "lines": [
     {
      "id": "ep01_s10_l015",
-     "from": 11601,
-     "durationInFrames": 133,
+     "from": 10708,
+     "durationInFrames": 109,
      "character": "nuwayr",
      "text": "إلى الورشة! فالوهموش لا يصغر إلا بالدليل.",
      "emotion": "happy",
-     "seconds": 5.54,
+     "seconds": 4.526146,
      "audio": "clean/ep01/ep01_s10_l015.wav",
      "lipsync": "lipsync/ep01/ep01_s10_l015.json"
     }
@@ -12411,7 +12411,7 @@
      "at": {
       "line": "ep01_s10_l015",
       "edge": "start",
-      "offset": 26
+      "offset": 21
      },
      "gain": 0
     },
@@ -12420,7 +12420,7 @@
      "at": {
       "line": "ep01_s10_l015",
       "edge": "start",
-      "offset": 62
+      "offset": 51
      },
      "gain": 0
     }
@@ -12434,8 +12434,8 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "يخرج من جيبه صلصالاً، ثم ميزاناً أكبر من الجيب نفسه.",
-   "from": 11601,
-   "durationInFrames": 141
+   "from": 10708,
+   "durationInFrames": 117
   },
   {
    "id": "ep01_s11_sh01",
@@ -12550,7 +12550,7 @@
    "lines": [
     {
      "id": "ep01_s11_l001",
-     "from": 11746,
+     "from": 10829,
      "durationInFrames": 155,
      "character": "salwan",
      "text": "ملأتُ الوعاء، وسأبقى بجانبه حتى أفرغه. ماذا تتوقعان؟",
@@ -12575,7 +12575,7 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 11742,
+   "from": 10825,
    "durationInFrames": 163
   },
   {
@@ -12599,7 +12599,7 @@
      "at": {
       "line": "ep01_s11_l003",
       "edge": "start",
-      "offset": -3
+      "offset": -2
      },
      "camera": {
       "from": "medium",
@@ -12615,7 +12615,7 @@
      "at": {
       "line": "ep01_s11_l003",
       "edge": "start",
-      "offset": 18
+      "offset": 11
      },
      "camera": {
       "from": "close",
@@ -12643,7 +12643,7 @@
        "at": {
         "line": "ep01_s11_l003",
         "edge": "start",
-        "offset": -3
+        "offset": -2
        },
        "motion": "lean_in",
        "lookAt": "workshop_scale"
@@ -12706,7 +12706,7 @@
         "at": {
          "line": "ep01_s11_l003",
          "edge": "start",
-         "offset": 6
+         "offset": 4
         },
         "to": 50,
         "frames": 18
@@ -12725,7 +12725,7 @@
    "lines": [
     {
      "id": "ep01_s11_l002",
-     "from": 11905,
+     "from": 10988,
      "durationInFrames": 60,
      "character": "tala",
      "text": "أتوقع أن الخفيف يطفو!",
@@ -12736,12 +12736,12 @@
     },
     {
      "id": "ep01_s11_l003",
-     "from": 11970,
-     "durationInFrames": 77,
+     "from": 11053,
+     "durationInFrames": 47,
      "character": "nuwayr",
      "text": "خمسون غراماً بالضبط.",
      "emotion": "neutral",
-     "seconds": 3.18,
+     "seconds": 1.951917,
      "audio": "clean/ep01/ep01_s11_l003.wav",
      "lipsync": "lipsync/ep01/ep01_s11_l003.json"
     }
@@ -12757,7 +12757,7 @@
      "at": {
       "line": "ep01_s11_l003",
       "edge": "start",
-      "offset": 18
+      "offset": 11
      },
      "gain": 0
     }
@@ -12771,8 +12771,8 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "مؤشر الميزان يقف عند الخمسين.",
-   "from": 11905,
-   "durationInFrames": 146
+   "from": 10988,
+   "durationInFrames": 116
   },
   {
    "id": "ep01_s11_sh03",
@@ -12907,7 +12907,7 @@
    "lines": [
     {
      "id": "ep01_s11_l004",
-     "from": 12077,
+     "from": 11130,
      "durationInFrames": 81,
      "character": "tala",
      "text": "غرقت! نصنع كرة أصغر!",
@@ -12938,7 +12938,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "كرة الخمسين غراماً تغرق وتستقر في القاع، ويرتفع الماء قليلاً.",
-   "from": 12051,
+   "from": 11104,
    "durationInFrames": 111
   },
   {
@@ -12962,7 +12962,7 @@
      "at": {
       "line": "ep01_s11_l005",
       "edge": "start",
-      "offset": 26
+      "offset": 23
      },
      "camera": {
       "from": "close",
@@ -13035,7 +13035,7 @@
         "at": {
          "line": "ep01_s11_l005",
          "edge": "start",
-         "offset": 28
+         "offset": 25
         },
         "to": 10,
         "frames": 14
@@ -13054,12 +13054,12 @@
    "lines": [
     {
      "id": "ep01_s11_l005",
-     "from": 12162,
-     "durationInFrames": 74,
+     "from": 11215,
+     "durationInFrames": 66,
      "character": "nuwayr",
      "text": "من قطعة أخرى. عشرة غرامات.",
      "emotion": "neutral",
-     "seconds": 3.06,
+     "seconds": 2.718125,
      "audio": "clean/ep01/ep01_s11_l005.wav",
      "lipsync": "lipsync/ep01/ep01_s11_l005.json"
     }
@@ -13070,7 +13070,7 @@
      "at": {
       "line": "ep01_s11_l005",
       "edge": "start",
-      "offset": 32
+      "offset": 28
      },
      "gain": -4
     }
@@ -13084,8 +13084,8 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "الكرة الكبيرة باقية كاملة على الطاولة بجانب الميزان.",
-   "from": 12162,
-   "durationInFrames": 78
+   "from": 11215,
+   "durationInFrames": 70
   },
   {
    "id": "ep01_s11_sh05",
@@ -13183,7 +13183,7 @@
    "lines": [
     {
      "id": "ep01_s11_l006",
-     "from": 12260,
+     "from": 11305,
      "durationInFrames": 80,
      "character": "tala",
      "text": "غرقت! أصغر! أصغر!",
@@ -13214,7 +13214,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "الكرة الثانية أصغر وتغرق أيضاً، ووجه تالة أقرب إلى الوعاء.",
-   "from": 12240,
+   "from": 11285,
    "durationInFrames": 102
   },
   {
@@ -13351,12 +13351,12 @@
    "lines": [
     {
      "id": "ep01_s11_l007",
-     "from": 12342,
-     "durationInFrames": 83,
+     "from": 11387,
+     "durationInFrames": 66,
      "character": "nuwayr",
      "text": "غرام واحد. أكاد لا أراها.",
      "emotion": "thinking",
-     "seconds": 3.44,
+     "seconds": 2.714792,
      "audio": "clean/ep01/ep01_s11_l007.wav",
      "lipsync": "lipsync/ep01/ep01_s11_l007.json"
     }
@@ -13390,8 +13390,8 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "كرة بحجم حبة حمّص: الصمت يُبرز لمسة القاع الخافتة.",
-   "from": 12342,
-   "durationInFrames": 119
+   "from": 11387,
+   "durationInFrames": 102
   },
   {
    "id": "ep01_s11_sh07",
@@ -13459,7 +13459,7 @@
    "lines": [
     {
      "id": "ep01_s11_l008",
-     "from": 12461,
+     "from": 11489,
      "durationInFrames": 73,
      "character": "tala",
      "text": "هذه أخف، ومع ذلك غرقت!",
@@ -13478,7 +13478,7 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 12461,
+   "from": 11489,
    "durationInFrames": 77
   },
   {
@@ -13566,7 +13566,7 @@
    "lines": [
     {
      "id": "ep01_s11_l009",
-     "from": 12538,
+     "from": 11566,
      "durationInFrames": 138,
      "character": "salwan",
      "text": "والعبّارة أثقل منها كلها. فماذا نفهم؟",
@@ -13585,7 +13585,7 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 12538,
+   "from": 11566,
    "durationInFrames": 142
   },
   {
@@ -13626,7 +13626,7 @@
        "at": {
         "line": "ep01_s11_l010",
         "edge": "start",
-        "offset": 36
+        "offset": 34
        },
        "motion": "idle",
        "emotion": "surprised",
@@ -13660,12 +13660,12 @@
    "lines": [
     {
      "id": "ep01_s11_l010",
-     "from": 12680,
-     "durationInFrames": 81,
+     "from": 11708,
+     "durationInFrames": 76,
      "character": "nuwayr",
      "text": "لحظة... الوزن وحده لا يكفي لنعرف.",
      "emotion": "surprised",
-     "seconds": 3.34,
+     "seconds": 3.142042,
      "audio": "clean/ep01/ep01_s11_l010.wav",
      "lipsync": "lipsync/ep01/ep01_s11_l010.json"
     }
@@ -13689,8 +13689,8 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 12680,
-   "durationInFrames": 89
+   "from": 11708,
+   "durationInFrames": 84
   },
   {
    "id": "ep01_s11_sh10",
@@ -13781,7 +13781,7 @@
    "lines": [
     {
      "id": "ep01_s11_l011",
-     "from": 12769,
+     "from": 11792,
      "durationInFrames": 123,
      "character": "tala",
      "text": "خطتي كانت خطأ. مسكينة تلك البصلة!",
@@ -13800,7 +13800,7 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 12769,
+   "from": 11792,
    "durationInFrames": 125
   },
   {
@@ -13858,7 +13858,7 @@
    "lines": [
     {
      "id": "ep01_s11_l012",
-     "from": 12894,
+     "from": 11917,
      "durationInFrames": 68,
      "character": "futat",
      "text": "لا تذكروا اسمها! اشتقتُ إليها!",
@@ -13887,7 +13887,7 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 12894,
+   "from": 11917,
    "durationInFrames": 72
   },
   {
@@ -13956,7 +13956,7 @@
        "at": {
         "line": "ep01_s11_l013",
         "edge": "end",
-        "offset": -8
+        "offset": -7
        },
        "motion": "idle",
        "emotion": "surprised",
@@ -13983,12 +13983,12 @@
    "lines": [
     {
      "id": "ep01_s11_l013",
-     "from": 12966,
-     "durationInFrames": 73,
+     "from": 11989,
+     "durationInFrames": 62,
      "character": "nuwayr",
      "text": "فُتات! الصلصال ليس للأكل!",
      "emotion": "scared",
-     "seconds": 3.02,
+     "seconds": 2.570208,
      "audio": "clean/ep01/ep01_s11_l013.wav",
      "lipsync": "lipsync/ep01/ep01_s11_l013.json"
     }
@@ -14014,8 +14014,8 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "فُتات يشم الكرة ولا يعضها.",
-   "from": 12966,
-   "durationInFrames": 75
+   "from": 11989,
+   "durationInFrames": 64
   },
   {
    "id": "ep01_s11_sh13",
@@ -14095,7 +14095,7 @@
    "lines": [
     {
      "id": "ep01_s11_l014",
-     "from": 13041,
+     "from": 12053,
      "durationInFrames": 76,
      "character": "futat",
      "text": "لن آكله! سأصنع خوذة عظيمة!",
@@ -14134,7 +14134,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "يضغط كرة الخمسين غراماً نفسها ليصنع الخوذة.",
-   "from": 13041,
+   "from": 12053,
    "durationInFrames": 84
   },
   {
@@ -14252,7 +14252,7 @@
    "lines": [
     {
      "id": "ep01_s12_l001",
-     "from": 13125,
+     "from": 12137,
      "durationInFrames": 118,
      "character": "futat",
      "text": "انظروا! خوذة القبطان المُرعِب، من كرتكم الكبيرة!",
@@ -14287,7 +14287,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "الخوذة من كرة الخمسين غراماً نفسها، فلا كرة كبيرة على الطاولة.",
-   "from": 13125,
+   "from": 12137,
    "durationInFrames": 122
   },
   {
@@ -14377,7 +14377,7 @@
    "lines": [
     {
      "id": "ep01_s12_l002",
-     "from": 13247,
+     "from": 12259,
      "durationInFrames": 75,
      "character": "tala",
      "text": "هذه قطعة التجربة! أعدها!",
@@ -14396,7 +14396,7 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 13247,
+   "from": 12259,
    "durationInFrames": 78
   },
   {
@@ -14551,7 +14551,7 @@
    "lines": [
     {
      "id": "ep01_s12_l003",
-     "from": 13325,
+     "from": 12337,
      "durationInFrames": 62,
      "character": "futat",
      "text": "لن تسقط أبداً عن رأسي العظيم!",
@@ -14590,7 +14590,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "انحناءة الفخر تُسقط الخوذة. تنقلب وتحط على الماء وفتحتها إلى أعلى.",
-   "from": 13325,
+   "from": 12337,
    "durationInFrames": 96
   },
   {
@@ -14674,7 +14674,7 @@
    "lines": [
     {
      "id": "ep01_s12_l004",
-     "from": 13447,
+     "from": 12459,
      "durationInFrames": 40,
      "character": "tala",
      "text": "إنها... تطفو.",
@@ -14685,12 +14685,12 @@
     },
     {
      "id": "ep01_s12_l005",
-     "from": 13497,
-     "durationInFrames": 33,
+     "from": 12509,
+     "durationInFrames": 27,
      "character": "nuwayr",
      "text": "لحظة... تطفو.",
      "emotion": "surprised",
-     "seconds": 1.35,
+     "seconds": 1.098458,
      "audio": "clean/ep01/ep01_s12_l005.wav",
      "lipsync": "lipsync/ep01/ep01_s12_l005.json"
     }
@@ -14711,8 +14711,8 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "صمت المفاجأة: وجهان خلف الوعاء الشفاف والخوذة طافية بينهما.",
-   "from": 13421,
-   "durationInFrames": 119
+   "from": 12433,
+   "durationInFrames": 113
   },
   {
    "id": "ep01_s12_sh05",
@@ -14818,7 +14818,7 @@
    "lines": [
     {
      "id": "ep01_s12_l006",
-     "from": 13540,
+     "from": 12546,
      "durationInFrames": 129,
      "character": "tala",
      "text": "ربما صارت أخف! هل أخذتَ منها شيئاً؟",
@@ -14837,7 +14837,7 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 13540,
+   "from": 12546,
    "durationInFrames": 132
   },
   {
@@ -14945,7 +14945,7 @@
    "lines": [
     {
      "id": "ep01_s12_l007",
-     "from": 13672,
+     "from": 12678,
      "durationInFrames": 62,
      "character": "futat",
      "text": "أخذتُ منها التصفيق فقط!",
@@ -14975,7 +14975,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "لا أحد يصفق.",
-   "from": 13672,
+   "from": 12678,
    "durationInFrames": 84
   },
   {
@@ -15031,7 +15031,7 @@
    "lines": [
     {
      "id": "ep01_s12_l008",
-     "from": 13756,
+     "from": 12762,
      "durationInFrames": 52,
      "character": "salwan",
      "text": "وكيف نتأكد؟",
@@ -15056,7 +15056,7 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 13756,
+   "from": 12762,
    "durationInFrames": 56
   },
   {
@@ -15080,7 +15080,7 @@
      "at": {
       "line": "ep01_s12_l009",
       "edge": "start",
-      "offset": 34
+      "offset": 23
      },
      "camera": {
       "from": "extreme_close",
@@ -15096,7 +15096,7 @@
      "at": {
       "line": "ep01_s12_l009",
       "edge": "end",
-      "offset": -30
+      "offset": -20
      },
      "camera": {
       "from": "close",
@@ -15121,7 +15121,7 @@
        "at": {
         "line": "ep01_s12_l009",
         "edge": "start",
-        "offset": 34
+        "offset": 23
        },
        "motion": "idle",
        "hold": null
@@ -15139,7 +15139,7 @@
        "at": {
         "line": "ep01_s12_l009",
         "edge": "end",
-        "offset": -26
+        "offset": -18
        },
        "emotion": "surprised"
       }
@@ -15181,7 +15181,7 @@
         "at": {
          "line": "ep01_s12_l009",
          "edge": "start",
-         "offset": 38
+         "offset": 26
         },
         "to": 3,
         "frames": 0
@@ -15197,7 +15197,7 @@
         "at": {
          "line": "ep01_s12_l009",
          "edge": "start",
-         "offset": 38
+         "offset": 26
         },
         "to": 50,
         "frames": 16
@@ -15215,12 +15215,12 @@
    "lines": [
     {
      "id": "ep01_s12_l009",
-     "from": 13812,
-     "durationInFrames": 156,
+     "from": 12818,
+     "durationInFrames": 106,
      "character": "nuwayr",
      "text": "نجففها، ثم نزنها. خمسون غراماً. الوزن نفسه!",
      "emotion": "surprised",
-     "seconds": 6.49,
+     "seconds": 4.413188,
      "audio": "clean/ep01/ep01_s12_l009.wav",
      "lipsync": "lipsync/ep01/ep01_s12_l009.json"
     }
@@ -15231,7 +15231,7 @@
      "at": {
       "line": "ep01_s12_l009",
       "edge": "start",
-      "offset": 40
+      "offset": 27
      },
      "gain": 0
     },
@@ -15240,7 +15240,7 @@
      "at": {
       "line": "ep01_s12_l009",
       "edge": "end",
-      "offset": -28
+      "offset": -19
      },
      "gain": -6
     }
@@ -15254,8 +15254,8 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "المؤشر يستقر على علامة الخمسين نفسها التي قرأتها الكرة في المشهد 11.",
-   "from": 13812,
-   "durationInFrames": 160
+   "from": 12818,
+   "durationInFrames": 110
   },
   {
    "id": "ep01_s12_sh09",
@@ -15443,7 +15443,7 @@
    "lines": [
     {
      "id": "ep01_s12_l010",
-     "from": 13972,
+     "from": 12928,
      "durationInFrames": 169,
      "character": "tala",
      "text": "نكوّرها من جديد... غرقت! ونجوّفها مثل قارب... طفت!",
@@ -15505,7 +15505,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "القطعة نفسها: كرة تغرق، ثم قارب يطفو. يُضبط التوقيت على وقفتي الجملة بعد توليد الصوت.",
-   "from": 13972,
+   "from": 12928,
    "durationInFrames": 177
   },
   {
@@ -15558,7 +15558,7 @@
        "at": {
         "line": "ep01_s12_l011",
         "edge": "start",
-        "offset": 46
+        "offset": 35
        },
        "lookAt": "water_bowl"
       },
@@ -15566,7 +15566,7 @@
        "at": {
         "line": "ep01_s12_l011",
         "edge": "start",
-        "offset": 96
+        "offset": 74
        },
        "lookAt": "nuwayr"
       }
@@ -15584,12 +15584,12 @@
    "lines": [
     {
      "id": "ep01_s12_l011",
-     "from": 14149,
-     "durationInFrames": 145,
+     "from": 13105,
+     "durationInFrames": 111,
      "character": "nuwayr",
      "text": "القطعة نفسها، والوزن نفسه. تغيّر الشكل فقط.",
      "emotion": "thinking",
-     "seconds": 6.02,
+     "seconds": 4.620104,
      "audio": "clean/ep01/ep01_s12_l011.wav",
      "lipsync": "lipsync/ep01/ep01_s12_l011.json"
     }
@@ -15600,7 +15600,7 @@
      "at": {
       "line": "ep01_s12_l011",
       "edge": "start",
-      "offset": 14
+      "offset": 11
      },
      "gain": 0
     },
@@ -15609,7 +15609,7 @@
      "at": {
       "line": "ep01_s12_l011",
       "edge": "start",
-      "offset": 50
+      "offset": 38
      },
      "gain": 0
     }
@@ -15630,8 +15630,8 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "على الشاشة: «القطعة نفسها والوزن نفسه، تغيّر الشكل فقط».",
-   "from": 14149,
-   "durationInFrames": 153
+   "from": 13105,
+   "durationInFrames": 119
   },
   {
    "id": "ep01_s12_sh11",
@@ -15725,7 +15725,7 @@
    "lines": [
     {
      "id": "ep01_s12_l012",
-     "from": 14302,
+     "from": 13224,
      "durationInFrames": 123,
      "character": "tala",
      "text": "خبر عاجل! خبر... لا. لا أعرف بعد لماذا.",
@@ -15751,7 +15751,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "ترفع يدها كعادتها ثم تنزلها ببطء. مسجّل الصوت في كفها غرض ناقص.",
-   "from": 14302,
+   "from": 13224,
    "durationInFrames": 131
   },
   {
@@ -15842,7 +15842,7 @@
    "lines": [
     {
      "id": "ep01_s12_l013",
-     "from": 14433,
+     "from": 13355,
      "durationInFrames": 94,
      "character": "salwan",
      "text": "جملة شجاعة. فماذا فعل القارب بالماء؟",
@@ -15861,7 +15861,7 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 14433,
+   "from": 13355,
    "durationInFrames": 100
   },
   {
@@ -15924,7 +15924,7 @@
         "at": {
          "line": "ep01_s13_l001",
          "edge": "start",
-         "offset": 48
+         "offset": 46
         },
         "to": 2,
         "frames": 0
@@ -15933,7 +15933,7 @@
         "at": {
          "line": "ep01_s13_l001",
          "edge": "end",
-         "offset": -46
+         "offset": -44
         },
         "to": 3,
         "frames": 0
@@ -15949,7 +15949,7 @@
         "at": {
          "line": "ep01_s13_l001",
          "edge": "start",
-         "offset": 48
+         "offset": 46
         },
         "to": 1,
         "frames": 12
@@ -15958,7 +15958,7 @@
         "at": {
          "line": "ep01_s13_l001",
          "edge": "end",
-         "offset": -46
+         "offset": -44
         },
         "to": 0,
         "frames": 0
@@ -15967,7 +15967,7 @@
         "at": {
          "line": "ep01_s13_l001",
          "edge": "end",
-         "offset": -45
+         "offset": -43
         },
         "to": 1,
         "frames": 14
@@ -15992,7 +15992,7 @@
         "at": {
          "line": "ep01_s13_l001",
          "edge": "start",
-         "offset": 66
+         "offset": 63
         },
         "to": 2,
         "frames": 10
@@ -16001,7 +16001,7 @@
         "at": {
          "line": "ep01_s13_l001",
          "edge": "end",
-         "offset": -20
+         "offset": -19
         },
         "to": 3,
         "frames": 10
@@ -16013,12 +16013,12 @@
    "lines": [
     {
      "id": "ep01_s13_l001",
-     "from": 14533,
-     "durationInFrames": 131,
+     "from": 13455,
+     "durationInFrames": 126,
      "character": "nuwayr",
      "text": "علامة للماء وحده. وعلامة مع الكرة. وعلامة مع القارب.",
      "emotion": "neutral",
-     "seconds": 5.42,
+     "seconds": 5.211542,
      "audio": "clean/ep01/ep01_s13_l001.wav",
      "lipsync": "lipsync/ep01/ep01_s13_l001.json"
     }
@@ -16038,7 +16038,7 @@
      "at": {
       "line": "ep01_s13_l001",
       "edge": "start",
-      "offset": 54
+      "offset": 52
      },
      "gain": -4
     },
@@ -16047,7 +16047,7 @@
      "at": {
       "line": "ep01_s13_l001",
       "edge": "start",
-      "offset": 64
+      "offset": 62
      },
      "gain": 0
     },
@@ -16056,7 +16056,7 @@
      "at": {
       "line": "ep01_s13_l001",
       "edge": "end",
-      "offset": -34
+      "offset": -33
      },
      "gain": 0
     },
@@ -16065,7 +16065,7 @@
      "at": {
       "line": "ep01_s13_l001",
       "edge": "end",
-      "offset": -20
+      "offset": -19
      },
      "gain": 0
     }
@@ -16086,8 +16086,8 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "ثلاث علامات: الماء وحده، ثم الكرة أعلى، ثم القارب أعلى منهما. على الشاشة: «كبّرنا فرق الماء لتراه بوضوح».",
-   "from": 14533,
-   "durationInFrames": 139
+   "from": 13455,
+   "durationInFrames": 134
   },
   {
    "id": "ep01_s13_sh02",
@@ -16183,7 +16183,7 @@
    "lines": [
     {
      "id": "ep01_s13_l002",
-     "from": 14672,
+     "from": 13589,
      "durationInFrames": 93,
      "character": "tala",
      "text": "ارتفع الماء مع القارب أكثر! من أين جاء؟",
@@ -16202,7 +16202,7 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 14672,
+   "from": 13589,
    "durationInFrames": 97
   },
   {
@@ -16222,7 +16222,7 @@
      "at": {
       "line": "ep01_s13_l003",
       "edge": "start",
-      "offset": 64
+      "offset": 45
      },
      "camera": {
       "from": "extreme_close",
@@ -16249,7 +16249,7 @@
        "at": {
         "line": "ep01_s13_l003",
         "edge": "start",
-        "offset": 60
+        "offset": 42
        },
        "motion": "explain"
       }
@@ -16266,7 +16266,7 @@
        "at": {
         "line": "ep01_s13_l003",
         "edge": "start",
-        "offset": 30
+        "offset": 21
        },
        "emotion": "surprised"
       }
@@ -16289,7 +16289,7 @@
         "at": {
          "line": "ep01_s13_l003",
          "edge": "start",
-         "offset": 66
+         "offset": 46
         },
         "to": 0,
         "frames": 16
@@ -16298,7 +16298,7 @@
         "at": {
          "line": "ep01_s13_l003",
          "edge": "start",
-         "offset": 92
+         "offset": 64
         },
         "to": 1,
         "frames": 24
@@ -16310,12 +16310,12 @@
    "lines": [
     {
      "id": "ep01_s13_l003",
-     "from": 14769,
-     "durationInFrames": 216,
+     "from": 13686,
+     "durationInFrames": 151,
      "character": "nuwayr",
      "text": "لحظة... لم يأتِ ماء جديد. القارب أبعد الماء عن مكانه، فارتفع.",
      "emotion": "thinking",
-     "seconds": 8.96,
+     "seconds": 6.277688,
      "audio": "clean/ep01/ep01_s13_l003.wav",
      "lipsync": "lipsync/ep01/ep01_s13_l003.json"
     }
@@ -16326,7 +16326,7 @@
      "at": {
       "line": "ep01_s13_l003",
       "edge": "start",
-      "offset": 72
+      "offset": 50
      },
      "gain": 0
     },
@@ -16335,7 +16335,7 @@
      "at": {
       "line": "ep01_s13_l003",
       "edge": "start",
-      "offset": 108
+      "offset": 76
      },
      "gain": 0
     }
@@ -16349,8 +16349,8 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "يُرفع القارب فيهبط السطح، ويعود فيرتفع: لم يأتِ ماء جديد.",
-   "from": 14769,
-   "durationInFrames": 221
+   "from": 13686,
+   "durationInFrames": 156
   },
   {
    "id": "ep01_s13_sh04",
@@ -16436,7 +16436,7 @@
    "lines": [
     {
      "id": "ep01_s13_l004",
-     "from": 14990,
+     "from": 13842,
      "durationInFrames": 66,
      "character": "futat",
      "text": "أفسحوا لي! سأجلس في الوسط!",
@@ -16471,7 +16471,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "فُتات محشور بينهما فوق كتاب. في اللقطة التالية الطفلان عند طرفي المقعد: الإزاحة مرئية.",
-   "from": 14990,
+   "from": 13842,
    "durationInFrames": 72
   },
   {
@@ -16601,7 +16601,7 @@
    "lines": [
     {
      "id": "ep01_s13_l005",
-     "from": 15062,
+     "from": 13914,
      "durationInFrames": 144,
      "character": "tala",
      "text": "فُتات أزاحنا عن المقعد! والقارب أزاح الماء!",
@@ -16639,7 +16639,7 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 15062,
+   "from": 13914,
    "durationInFrames": 150
   },
   {
@@ -16686,7 +16686,7 @@
    "lines": [
     {
      "id": "ep01_s13_l006",
-     "from": 15212,
+     "from": 14064,
      "durationInFrames": 54,
      "character": "salwan",
      "text": "وماذا يفعل الماء بالقارب؟",
@@ -16705,7 +16705,7 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 15212,
+   "from": 14064,
    "durationInFrames": 57
   },
   {
@@ -16729,7 +16729,7 @@
      "at": {
       "line": "ep01_s13_l007",
       "edge": "start",
-      "offset": 30
+      "offset": 29
      },
      "camera": {
       "from": "extreme_close",
@@ -16792,12 +16792,12 @@
    "lines": [
     {
      "id": "ep01_s13_l007",
-     "from": 15269,
-     "durationInFrames": 57,
+     "from": 14121,
+     "durationInFrames": 55,
      "character": "nuwayr",
      "text": "فُتات يجلس على كتاب القبطان.",
      "emotion": "surprised",
-     "seconds": 2.35,
+     "seconds": 2.259625,
      "audio": "clean/ep01/ep01_s13_l007.wav",
      "lipsync": "lipsync/ep01/ep01_s13_l007.json"
     }
@@ -16811,8 +16811,8 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 15269,
-   "durationInFrames": 60
+   "from": 14121,
+   "durationInFrames": 58
   },
   {
    "id": "ep01_s13_sh08",
@@ -16899,7 +16899,7 @@
    "lines": [
     {
      "id": "ep01_s13_l008",
-     "from": 15329,
+     "from": 14179,
      "durationInFrames": 57,
      "character": "futat",
      "text": "هذا عرشي المريح!",
@@ -16938,7 +16938,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "يُسحب الكتاب من تحته فيسقط على المقعد.",
-   "from": 15329,
+   "from": 14179,
    "durationInFrames": 71
   },
   {
@@ -17085,7 +17085,7 @@
    "lines": [
     {
      "id": "ep01_s13_l009",
-     "from": 15400,
+     "from": 14250,
      "durationInFrames": 120,
      "character": "tala",
      "text": "هنا، بعد صفحة الشكر! الماء يدفع الأجسام إلى أعلى!",
@@ -17111,7 +17111,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "سهم إلى أعلى تحت القارب في المقطع الأخير.",
-   "from": 15400,
+   "from": 14250,
    "durationInFrames": 125
   },
   {
@@ -17135,7 +17135,7 @@
      "at": {
       "line": "ep01_s13_l010",
       "edge": "start",
-      "offset": 46
+      "offset": 38
      },
      "camera": {
       "from": "extreme_close",
@@ -17206,7 +17206,7 @@
         "at": {
          "line": "ep01_s13_l010",
          "edge": "start",
-         "offset": 50
+         "offset": 41
         },
         "to": 1,
         "frames": 24
@@ -17222,7 +17222,7 @@
      "from": {
       "line": "ep01_s13_l010",
       "edge": "start",
-      "offset": 66
+      "offset": 55
      },
      "values": {
       "show": [
@@ -17235,7 +17235,7 @@
         "at": {
          "line": "ep01_s13_l010",
          "edge": "start",
-         "offset": 70
+         "offset": 58
         },
         "to": 1,
         "frames": 14
@@ -17247,12 +17247,12 @@
    "lines": [
     {
      "id": "ep01_s13_l010",
-     "from": 15525,
-     "durationInFrames": 135,
+     "from": 14375,
+     "durationInFrames": 112,
      "character": "nuwayr",
      "text": "ومقدار الدفع يساوي وزن الماء الذي أزاحته.",
      "emotion": "thinking",
-     "seconds": 5.59,
+     "seconds": 4.639,
      "audio": "clean/ep01/ep01_s13_l010.wav",
      "lipsync": "lipsync/ep01/ep01_s13_l010.json"
     }
@@ -17263,7 +17263,7 @@
      "at": {
       "line": "ep01_s13_l010",
       "edge": "start",
-      "offset": 66
+      "offset": 55
      },
      "gain": 0
     }
@@ -17276,8 +17276,8 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 15525,
-   "durationInFrames": 141
+   "from": 14375,
+   "durationInFrames": 118
   },
   {
    "id": "ep01_s13_sh11",
@@ -17300,7 +17300,7 @@
      "at": {
       "line": "ep01_s13_l012",
       "edge": "start",
-      "offset": -8
+      "offset": -6
      },
      "camera": {
       "from": "medium",
@@ -17384,7 +17384,7 @@
        "at": {
         "line": "ep01_s13_l012",
         "edge": "end",
-        "offset": -4
+        "offset": -3
        },
        "motion": "sad_slump"
       }
@@ -17401,7 +17401,7 @@
    "lines": [
     {
      "id": "ep01_s13_l011",
-     "from": 15666,
+     "from": 14493,
      "durationInFrames": 118,
      "character": "futat",
      "text": "وأنا؟ ألم تطفُ خوفاً مني، ولو قليلاً؟",
@@ -17412,12 +17412,12 @@
     },
     {
      "id": "ep01_s13_l012",
-     "from": 15796,
-     "durationInFrames": 47,
+     "from": 14623,
+     "durationInFrames": 33,
      "character": "nuwayr",
      "text": "النتيجة: صفر.",
      "emotion": "neutral",
-     "seconds": 1.92,
+     "seconds": 1.361417,
      "audio": "clean/ep01/ep01_s13_l012.wav",
      "lipsync": "lipsync/ep01/ep01_s13_l012.json"
     }
@@ -17428,7 +17428,7 @@
      "at": {
       "line": "ep01_s13_l012",
       "edge": "start",
-      "offset": -6
+      "offset": -4
      },
      "gain": 0
     },
@@ -17437,7 +17437,7 @@
      "at": {
       "line": "ep01_s13_l012",
       "edge": "end",
-      "offset": -2
+      "offset": -1
      },
      "gain": -4
     }
@@ -17451,8 +17451,8 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "نكتة الفضل: النتيجة صفر، وفُتات على الأرض بلا عرش.",
-   "from": 15666,
-   "durationInFrames": 187
+   "from": 14493,
+   "durationInFrames": 173
   },
   {
    "id": "ep01_s13_sh12",
@@ -17471,7 +17471,7 @@
       "at": {
        "line": "ep01_s13_l013",
        "edge": "start",
-       "offset": 94
+       "offset": 91
       },
       "to": 2,
       "frames": 16
@@ -17492,7 +17492,7 @@
      "at": {
       "line": "ep01_s13_l013",
       "edge": "start",
-      "offset": 94
+      "offset": 91
      },
      "camera": {
       "from": "close",
@@ -17539,7 +17539,7 @@
        "at": {
         "line": "ep01_s13_l013",
         "edge": "start",
-        "offset": 100
+        "offset": 97
        },
        "emotion": "happy"
       }
@@ -17550,12 +17550,12 @@
    "lines": [
     {
      "id": "ep01_s13_l013",
-     "from": 15853,
-     "durationInFrames": 173,
+     "from": 14666,
+     "durationInFrames": 168,
      "character": "nuwayr",
      "text": "الكرة أزاحت ماءً أخف منها. والقارب أزاح خمسين غراماً من الماء، مثل وزنه.",
      "emotion": "happy",
-     "seconds": 7.18,
+     "seconds": 6.980771,
      "audio": "clean/ep01/ep01_s13_l013.wav",
      "lipsync": "lipsync/ep01/ep01_s13_l013.json"
     }
@@ -17571,7 +17571,7 @@
      "at": {
       "line": "ep01_s13_l013",
       "edge": "start",
-      "offset": 94
+      "offset": 91
      },
      "gain": 0
     }
@@ -17585,8 +17585,8 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "ميزان الطباشير يميل نحو الكرة في الجملة الأولى، ثم تتساوى كفتاه مع القارب في الثانية.",
-   "from": 15853,
-   "durationInFrames": 179
+   "from": 14666,
+   "durationInFrames": 174
   },
   {
    "id": "ep01_s13_sh13",
@@ -17738,7 +17738,7 @@
    "lines": [
     {
      "id": "ep01_s13_l014",
-     "from": 16032,
+     "from": 14840,
      "durationInFrames": 269,
      "character": "tala",
      "text": "القطعة نفسها والوزن نفسه! الكرة أزاحت ماءً أخف منها فغرقت، والقارب أزاح ماءً يزن مثله فطفا.",
@@ -17791,7 +17791,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "جملة الاكتشاف: كل نصف منها يُرى في الوعاء وقت نطقه.",
-   "from": 16032,
+   "from": 14840,
    "durationInFrames": 279
   },
   {
@@ -17918,7 +17918,7 @@
    "lines": [
     {
      "id": "ep01_s13_l015",
-     "from": 16311,
+     "from": 15119,
      "durationInFrames": 27,
      "character": "salwan",
      "text": "والعبّارة؟",
@@ -17929,7 +17929,7 @@
     },
     {
      "id": "ep01_s13_l016",
-     "from": 16346,
+     "from": 15154,
      "durationInFrames": 185,
      "character": "tala",
      "text": "قارب مجوّف كبير! ليست عنيدة! الماء يدفعها إلى أعلى!",
@@ -17948,7 +17948,7 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 16311,
+   "from": 15119,
    "durationInFrames": 225
   },
   {
@@ -18046,7 +18046,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "سلامة ونكتة: تفرغ سلوان الوعاء فوراً في الأصيص، فتتفتح زهرة.",
-   "from": 16536,
+   "from": 15344,
    "durationInFrames": 40
   },
   {
@@ -18083,7 +18083,7 @@
        "at": {
         "line": "ep01_s14_l001",
         "edge": "start",
-        "offset": 44
+        "offset": 30
        },
        "emotion": "thinking",
        "lookAt": "haddar"
@@ -18105,7 +18105,7 @@
        "at": {
         "line": "ep01_s14_l001",
         "edge": "start",
-        "offset": 34
+        "offset": 24
        },
        "motion": "look_around"
       }
@@ -18123,12 +18123,12 @@
    "lines": [
     {
      "id": "ep01_s14_l001",
-     "from": 16584,
-     "durationInFrames": 123,
+     "from": 15392,
+     "durationInFrames": 86,
      "character": "haddar",
      "text": "أين كتابي؟ لا أنام من دونه.",
      "emotion": "sad",
-     "seconds": 5.12,
+     "seconds": 3.548875,
      "audio": "clean/ep01/ep01_s14_l001.wav",
      "lipsync": "lipsync/ep01/ep01_s14_l001.json"
     }
@@ -18148,8 +18148,8 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 16576,
-   "durationInFrames": 135
+   "from": 15384,
+   "durationInFrames": 98
   },
   {
    "id": "ep01_s14_sh02",
@@ -18268,7 +18268,7 @@
    "lines": [
     {
      "id": "ep01_s14_l002",
-     "from": 16711,
+     "from": 15482,
      "durationInFrames": 133,
      "character": "tala",
      "text": "يا قبطان! صنعنا نموذجاً وصناديق من الصلصال!",
@@ -18297,7 +18297,7 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 16711,
+   "from": 15482,
    "durationInFrames": 137
   },
   {
@@ -18354,12 +18354,12 @@
    "lines": [
     {
      "id": "ep01_s14_l003",
-     "from": 16848,
-     "durationInFrames": 85,
+     "from": 15619,
+     "durationInFrames": 77,
      "character": "haddar",
      "text": "كأنها سيدتي العبّارة وهي طفلة!",
      "emotion": "happy",
-     "seconds": 3.54,
+     "seconds": 3.186313,
      "audio": "clean/ep01/ep01_s14_l003.wav",
      "lipsync": "lipsync/ep01/ep01_s14_l003.json"
     }
@@ -18373,8 +18373,8 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 16848,
-   "durationInFrames": 91
+   "from": 15619,
+   "durationInFrames": 83
   },
   {
    "id": "ep01_s14_sh04",
@@ -18441,7 +18441,7 @@
         "at": {
          "line": "ep01_s14_l004",
          "edge": "start",
-         "offset": 40
+         "offset": 38
         },
         "to": 2,
         "frames": 18
@@ -18471,7 +18471,7 @@
         "at": {
          "line": "ep01_s14_l004",
          "edge": "start",
-         "offset": 40
+         "offset": 38
         },
         "to": 10,
         "frames": 0
@@ -18483,12 +18483,12 @@
    "lines": [
     {
      "id": "ep01_s14_l004",
-     "from": 16939,
-     "durationInFrames": 80,
+     "from": 15702,
+     "durationInFrames": 77,
      "character": "nuwayr",
      "text": "صندوق هنا، وصندوق هناك. بالتساوي.",
      "emotion": "neutral",
-     "seconds": 3.32,
+     "seconds": 3.192313,
      "audio": "clean/ep01/ep01_s14_l004.wav",
      "lipsync": "lipsync/ep01/ep01_s14_l004.json"
     }
@@ -18499,7 +18499,7 @@
      "at": {
       "line": "ep01_s14_l004",
       "edge": "start",
-      "offset": 18
+      "offset": 17
      },
      "gain": -6
     },
@@ -18508,7 +18508,7 @@
      "at": {
       "line": "ep01_s14_l004",
       "edge": "start",
-      "offset": 50
+      "offset": 48
      },
      "gain": -6
     }
@@ -18521,8 +18521,8 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 16939,
-   "durationInFrames": 86
+   "from": 15702,
+   "durationInFrames": 83
   },
   {
    "id": "ep01_s14_sh05",
@@ -18636,7 +18636,7 @@
    "lines": [
     {
      "id": "ep01_s14_l005",
-     "from": 17025,
+     "from": 15785,
      "durationInFrames": 77,
      "character": "tala",
      "text": "نزل القارب! نزل، وبقي طافياً!",
@@ -18661,7 +18661,7 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 17025,
+   "from": 15785,
    "durationInFrames": 81
   },
   {
@@ -18687,7 +18687,7 @@
      "at": {
       "line": "ep01_s14_l006",
       "edge": "end",
-      "offset": -34
+      "offset": -33
      },
      "camera": {
       "from": "close",
@@ -18739,7 +18739,7 @@
         "at": {
          "line": "ep01_s14_l006",
          "edge": "start",
-         "offset": 28
+         "offset": 27
         },
         "to": 6,
         "frames": 18
@@ -18757,12 +18757,12 @@
    "lines": [
     {
      "id": "ep01_s14_l006",
-     "from": 17106,
-     "durationInFrames": 83,
+     "from": 15866,
+     "durationInFrames": 80,
      "character": "nuwayr",
      "text": "كل صندوقين يُنزلان النموذج سنتيمتراً واحداً.",
      "emotion": "happy",
-     "seconds": 3.44,
+     "seconds": 3.307688,
      "audio": "clean/ep01/ep01_s14_l006.wav",
      "lipsync": "lipsync/ep01/ep01_s14_l006.json"
     }
@@ -18778,7 +18778,7 @@
      "at": {
       "line": "ep01_s14_l006",
       "edge": "start",
-      "offset": 38
+      "offset": 37
      },
      "gain": -6
     }
@@ -18792,8 +18792,8 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "علامات السنتيمتر على جانب النموذج تُرى وهي تنزل تحت السطح.",
-   "from": 17106,
-   "durationInFrames": 87
+   "from": 15866,
+   "durationInFrames": 84
   },
   {
    "id": "ep01_s14_sh07",
@@ -18894,7 +18894,7 @@
    "lines": [
     {
      "id": "ep01_s14_l007",
-     "from": 17193,
+     "from": 15950,
      "durationInFrames": 37,
      "character": "salwan",
      "text": "ولماذا ينزل؟",
@@ -18905,7 +18905,7 @@
     },
     {
      "id": "ep01_s14_l008",
-     "from": 17240,
+     "from": 15997,
      "durationInFrames": 73,
      "character": "tala",
      "text": "زاد وزنه، فصار يزيح ماءً أكثر!",
@@ -18939,7 +18939,7 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 17193,
+   "from": 15950,
    "durationInFrames": 124
   },
   {
@@ -18989,12 +18989,12 @@
    "lines": [
     {
      "id": "ep01_s14_l009",
-     "from": 17317,
-     "durationInFrames": 123,
+     "from": 16074,
+     "durationInFrames": 89,
      "character": "nuwayr",
      "text": "وهكذا نزلت العبّارة! لم تكن متعبة.",
      "emotion": "happy",
-     "seconds": 5.1,
+     "seconds": 3.706396,
      "audio": "clean/ep01/ep01_s14_l009.wav",
      "lipsync": "lipsync/ep01/ep01_s14_l009.json"
     }
@@ -19015,8 +19015,8 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "ذكرى الصباح وصوت نوير فوقها. تنزل العبّارة والخط الأحمر فوق الماء والسطح ثابت.",
-   "from": 17317,
-   "durationInFrames": 128
+   "from": 16074,
+   "durationInFrames": 94
   },
   {
    "id": "ep01_s14_sh09",
@@ -19041,7 +19041,7 @@
      "at": {
       "line": "ep01_s14_l010",
       "edge": "start",
-      "offset": 38
+      "offset": 27
      },
      "camera": {
       "from": "extreme_close",
@@ -19057,7 +19057,7 @@
      "at": {
       "line": "ep01_s14_l010",
       "edge": "end",
-      "offset": -22
+      "offset": -16
      },
      "camera": {
       "from": "close",
@@ -19096,7 +19096,7 @@
        "at": {
         "line": "ep01_s14_l010",
         "edge": "start",
-        "offset": 26
+        "offset": 19
        },
        "emotion": "happy"
       }
@@ -19127,7 +19127,7 @@
         "at": {
          "line": "ep01_s14_l010",
          "edge": "start",
-         "offset": 44
+         "offset": 32
         },
         "to": 1,
         "frames": 34
@@ -19151,12 +19151,12 @@
    "lines": [
     {
      "id": "ep01_s14_l010",
-     "from": 17445,
-     "durationInFrames": 153,
+     "from": 16168,
+     "durationInFrames": 110,
      "character": "haddar",
      "text": "ستة صناديق. هنا أرسم خطاً أحمر، وهنا أتوقف.",
      "emotion": "neutral",
-     "seconds": 6.35,
+     "seconds": 4.574938,
      "audio": "clean/ep01/ep01_s14_l010.wav",
      "lipsync": "lipsync/ep01/ep01_s14_l010.json"
     }
@@ -19167,7 +19167,7 @@
      "at": {
       "line": "ep01_s14_l010",
       "edge": "start",
-      "offset": 44
+      "offset": 32
      },
      "gain": 0
     }
@@ -19180,8 +19180,8 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 17445,
-   "durationInFrames": 161
+   "from": 16168,
+   "durationInFrames": 118
   },
   {
    "id": "ep01_s15_sh01",
@@ -19270,7 +19270,7 @@
    "lines": [
     {
      "id": "ep01_s15_l001",
-     "from": 17606,
+     "from": 16286,
      "durationInFrames": 137,
      "character": "tala",
      "text": "نتوقف؟ لكن الشكل صحيح! فليحمل ما نشاء!",
@@ -19289,7 +19289,7 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 17606,
+   "from": 16286,
    "durationInFrames": 140
   },
   {
@@ -19324,7 +19324,7 @@
        "at": {
         "line": "ep01_s15_l002",
         "edge": "start",
-        "offset": 70
+        "offset": 56
        },
        "emotion": "happy"
       }
@@ -19344,7 +19344,7 @@
        "at": {
         "line": "ep01_s15_l002",
         "edge": "end",
-        "offset": -40
+        "offset": -32
        },
        "motion": "explain",
        "lookAt": "camera",
@@ -19366,12 +19366,12 @@
    "lines": [
     {
      "id": "ep01_s15_l002",
-     "from": 17746,
-     "durationInFrames": 143,
+     "from": 16426,
+     "durationInFrames": 114,
      "character": "haddar",
      "text": "جرّبي في هذا الوعاء فقط. أما على البحيرة، فلا!",
      "emotion": "neutral",
-     "seconds": 5.94,
+     "seconds": 4.710542,
      "audio": "clean/ep01/ep01_s15_l002.wav",
      "lipsync": "lipsync/ep01/ep01_s15_l002.json"
     }
@@ -19385,8 +19385,8 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 17746,
-   "durationInFrames": 147
+   "from": 16426,
+   "durationInFrames": 118
   },
   {
    "id": "ep01_s15_sh03",
@@ -19596,7 +19596,7 @@
    "lines": [
     {
      "id": "ep01_s15_l003",
-     "from": 17893,
+     "from": 16544,
      "durationInFrames": 121,
      "character": "tala",
      "text": "سبعة! ثمانية! تسعة! إنه بطل!",
@@ -19607,18 +19607,18 @@
     },
     {
      "id": "ep01_s15_l004",
-     "from": 18017,
-     "durationInFrames": 32,
+     "from": 16668,
+     "durationInFrames": 22,
      "character": "nuwayr",
      "text": "لحظة...",
      "emotion": "scared",
-     "seconds": 1.3,
+     "seconds": 0.9155,
      "audio": "clean/ep01/ep01_s15_l004.wav",
      "lipsync": "lipsync/ep01/ep01_s15_l004.json"
     },
     {
      "id": "ep01_s15_l005",
-     "from": 18052,
+     "from": 16693,
      "durationInFrames": 58,
      "character": "tala",
      "text": "عشرة! أحد عشر!",
@@ -19684,8 +19684,8 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "تالة تنظر إلينا لا إلى الماء. همسة نوير تضيع وسط العد، والخط الأحمر ينزل تحت الماء في النموذج وحده.",
-   "from": 17893,
-   "durationInFrames": 220
+   "from": 16544,
+   "durationInFrames": 210
   },
   {
    "id": "ep01_s15_sh04",
@@ -19706,7 +19706,7 @@
      "at": {
       "line": "ep01_s15_l006",
       "edge": "start",
-      "offset": 24
+      "offset": 21
      },
      "camera": {
       "from": "extreme_close",
@@ -19766,12 +19766,12 @@
    "lines": [
     {
      "id": "ep01_s15_l006",
-     "from": 18113,
-     "durationInFrames": 79,
+     "from": 16754,
+     "durationInFrames": 71,
      "character": "nuwayr",
      "text": "لحظة! الماء يقترب من الحافة!",
      "emotion": "scared",
-     "seconds": 3.27,
+     "seconds": 2.927479,
      "audio": "clean/ep01/ep01_s15_l006.wav",
      "lipsync": "lipsync/ep01/ep01_s15_l006.json"
     }
@@ -19785,8 +19785,8 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 18113,
-   "durationInFrames": 81
+   "from": 16754,
+   "durationInFrames": 73
   },
   {
    "id": "ep01_s15_sh05",
@@ -19899,7 +19899,7 @@
    "lines": [
     {
      "id": "ep01_s15_l007",
-     "from": 18194,
+     "from": 16827,
      "durationInFrames": 49,
      "character": "tala",
      "text": "اثنا عشر!",
@@ -19956,7 +19956,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "الصندوق الثاني عشر: يدخل الماء من الحافة ويغرق النموذج ببطء، وينخفض سطح الوعاء.",
-   "from": 18194,
+   "from": 16827,
    "durationInFrames": 101
   },
   {
@@ -20044,7 +20044,7 @@
    "lines": [
     {
      "id": "ep01_s15_l008",
-     "from": 18295,
+     "from": 16928,
      "durationInFrames": 115,
      "character": "futat",
      "text": "عودي إلى السطح! هذا أمر القبطان!",
@@ -20070,7 +20070,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "قبطان يصدر أمراً إلى القاع.",
-   "from": 18295,
+   "from": 16928,
    "durationInFrames": 121
   },
   {
@@ -20194,7 +20194,7 @@
    "lines": [
     {
      "id": "ep01_s15_l009",
-     "from": 18416,
+     "from": 17049,
      "durationInFrames": 178,
      "character": "tala",
      "text": "صار القارب مع حمله أثقل من كل الماء الذي يستطيع أن يزيحه، فغرق.",
@@ -20229,7 +20229,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "رذاذ على نظارتها يقطر. القطرات رسم ناقص، والصوت موجود.",
-   "from": 18416,
+   "from": 17049,
    "durationInFrames": 184
   },
   {
@@ -20316,7 +20316,7 @@
        "at": {
         "line": "ep01_s15_l010",
         "edge": "start",
-        "offset": 52
+        "offset": 50
        },
        "emotion": "thinking"
       }
@@ -20344,18 +20344,18 @@
    "lines": [
     {
      "id": "ep01_s15_l010",
-     "from": 18600,
-     "durationInFrames": 112,
+     "from": 17233,
+     "durationInFrames": 107,
      "character": "nuwayr",
      "text": "رأيتُ ذلك عند السابع. وتكلمتُ عند الحادي عشر.",
      "emotion": "sad",
-     "seconds": 4.64,
+     "seconds": 4.427479,
      "audio": "clean/ep01/ep01_s15_l010.wav",
      "lipsync": "lipsync/ep01/ep01_s15_l010.json"
     },
     {
      "id": "ep01_s15_l011",
-     "from": 18718,
+     "from": 17346,
      "durationInFrames": 99,
      "character": "tala",
      "text": "تحسّن كبير! كنتَ تحتاج إلى خمس ساعات!",
@@ -20384,8 +20384,8 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 18600,
-   "durationInFrames": 221
+   "from": 17233,
+   "durationInFrames": 216
   },
   {
    "id": "ep01_s15_sh09",
@@ -20406,7 +20406,7 @@
      "at": {
       "line": "ep01_s15_l012",
       "edge": "start",
-      "offset": 102
+      "offset": 80
      },
      "camera": {
       "from": "close",
@@ -20431,7 +20431,7 @@
        "at": {
         "line": "ep01_s15_l012",
         "edge": "start",
-        "offset": 46
+        "offset": 36
        },
        "emotion": "happy"
       }
@@ -20460,12 +20460,12 @@
    "lines": [
     {
      "id": "ep01_s15_l012",
-     "from": 18821,
-     "durationInFrames": 187,
+     "from": 17449,
+     "durationInFrames": 147,
      "character": "haddar",
      "text": "لهذا يحدد المختصون حد الحمولة. قستُ عبّارتنا ورسمتُ خطها.",
      "emotion": "neutral",
-     "seconds": 7.78,
+     "seconds": 6.111542,
      "audio": "clean/ep01/ep01_s15_l012.wav",
      "lipsync": "lipsync/ep01/ep01_s15_l012.json"
     }
@@ -20479,8 +20479,8 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 18821,
-   "durationInFrames": 191
+   "from": 17449,
+   "durationInFrames": 151
   },
   {
    "id": "ep01_s15_sh10",
@@ -20557,7 +20557,7 @@
    "lines": [
     {
      "id": "ep01_s15_l013",
-     "from": 19012,
+     "from": 17600,
      "durationInFrames": 85,
      "character": "tala",
      "text": "الشكل مهم، والوزن مهم أيضاً.",
@@ -20595,7 +20595,7 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 19012,
+   "from": 17600,
    "durationInFrames": 91
   },
   {
@@ -20734,7 +20734,7 @@
    "lines": [
     {
      "id": "ep01_s15_l014",
-     "from": 19103,
+     "from": 17691,
      "durationInFrames": 118,
      "character": "salwan",
      "text": "أفرغتُ الوعاء. والآن، من يخبر البلدة؟",
@@ -20769,7 +20769,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "يُرى الوعاء فارغاً، وزهرة ثالثة. ثم وجه تالة يحمل الجواب.",
-   "from": 19103,
+   "from": 17691,
    "durationInFrames": 136
   },
   {
@@ -20835,7 +20835,7 @@
        "at": {
         "line": "ep01_s16_l001",
         "edge": "start",
-        "offset": 56
+        "offset": 50
        },
        "lookAt": "deck"
       }
@@ -20853,12 +20853,12 @@
    "lines": [
     {
      "id": "ep01_s16_l001",
-     "from": 19249,
-     "durationInFrames": 126,
+     "from": 17837,
+     "durationInFrames": 112,
      "character": "baqbaq",
      "text": "أيها القلقون! جئنا نودّع العبّارة قبل أن تتعب.",
      "emotion": "sad",
-     "seconds": 5.22,
+     "seconds": 4.660708,
      "audio": "clean/ep01/ep01_s16_l001.wav",
      "lipsync": "lipsync/ep01/ep01_s16_l001.json"
     }
@@ -20884,8 +20884,8 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "بَقْباق في أكبر حجم له. العبّارة بوشاح تكريم.",
-   "from": 19239,
-   "durationInFrames": 141
+   "from": 17827,
+   "durationInFrames": 127
   },
   {
    "id": "ep01_s16_sh02",
@@ -20976,7 +20976,7 @@
    "lines": [
     {
      "id": "ep01_s16_l002",
-     "from": 19380,
+     "from": 17954,
      "durationInFrames": 101,
      "character": "sunbula",
      "text": "خبزتُ لها كعكة من آخر الطحين! بحجم زر!",
@@ -21006,7 +21006,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "صينية ضخمة وكعكة بحجم زر.",
-   "from": 19380,
+   "from": 17954,
    "durationInFrames": 111
   },
   {
@@ -21054,7 +21054,7 @@
        "at": {
         "line": "ep01_s16_l003",
         "edge": "end",
-        "offset": -22
+        "offset": -21
        },
        "motion": "sad_slump"
       }
@@ -21088,12 +21088,12 @@
    "lines": [
     {
      "id": "ep01_s16_l003",
-     "from": 19491,
-     "durationInFrames": 50,
+     "from": 18065,
+     "durationInFrames": 48,
      "character": "baqbaq",
      "text": "شكراً على سنوات العناد.",
      "emotion": "sad",
-     "seconds": 2.05,
+     "seconds": 1.971146,
      "audio": "clean/ep01/ep01_s16_l003.wav",
      "lipsync": "lipsync/ep01/ep01_s16_l003.json"
     }
@@ -21107,8 +21107,8 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 19491,
-   "durationInFrames": 54
+   "from": 18065,
+   "durationInFrames": 52
   },
   {
    "id": "ep01_s16_sh04",
@@ -21172,12 +21172,12 @@
    "lines": [
     {
      "id": "ep01_s16_l004",
-     "from": 19545,
-     "durationInFrames": 80,
+     "from": 18117,
+     "durationInFrames": 57,
      "character": "haddar",
      "text": "لكن سيدتي تحب العمل!",
      "emotion": "angry",
-     "seconds": 3.32,
+     "seconds": 2.338021,
      "audio": "clean/ep01/ep01_s16_l004.wav",
      "lipsync": "lipsync/ep01/ep01_s16_l004.json"
     }
@@ -21191,8 +21191,8 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 19545,
-   "durationInFrames": 83
+   "from": 18117,
+   "durationInFrames": 60
   },
   {
    "id": "ep01_s16_sh05",
@@ -21376,7 +21376,7 @@
    "lines": [
     {
      "id": "ep01_s16_l005",
-     "from": 19628,
+     "from": 18177,
      "durationInFrames": 121,
      "character": "futat",
      "text": "أوقفوا الحفل! وصل القبطان المُرعِب! ومعه... مساعدوه!",
@@ -21406,7 +21406,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "دخول عظيم مشياً لا ركضاً. البوابة مغلقة.",
-   "from": 19628,
+   "from": 18177,
    "durationInFrames": 126
   },
   {
@@ -21506,7 +21506,7 @@
    "lines": [
     {
      "id": "ep01_s16_l006",
-     "from": 19754,
+     "from": 18303,
      "durationInFrames": 98,
      "character": "tala",
      "text": "هنا إذاعة رَجْع. نسأل، ثم نقول.",
@@ -21526,7 +21526,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "ميكروفون الإذاعة في يدها.",
-   "from": 19754,
+   "from": 18303,
    "durationInFrames": 102
   },
   {
@@ -21648,7 +21648,7 @@
    "lines": [
     {
      "id": "ep01_s16_l007",
-     "from": 19928,
+     "from": 18477,
      "durationInFrames": 84,
      "character": "tala",
      "text": "وأنا لم أسأل. أعلنتُ قبل أن أتأكد.",
@@ -21668,7 +21668,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "3 ثوانٍ صمت قبل الجملة، لا تُختصر: تنزل يدها ثم ترفع عينيها.",
-   "from": 19856,
+   "from": 18405,
    "durationInFrames": 162
   },
   {
@@ -21823,7 +21823,7 @@
    "lines": [
     {
      "id": "ep01_s16_l008",
-     "from": 20018,
+     "from": 18567,
      "durationInFrames": 62,
      "character": "tala",
      "text": "أخطأتُ، وأعتذر لكم.",
@@ -21843,7 +21843,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "3 ثوانٍ صمت بعد الجملة على وجوه البلدة ثم نوير، لا تُختصر.",
-   "from": 20018,
+   "from": 18567,
    "durationInFrames": 134
   },
   {
@@ -21904,7 +21904,7 @@
    "lines": [
     {
      "id": "ep01_s16_l009",
-     "from": 20152,
+     "from": 18701,
      "durationInFrames": 105,
      "character": "sunbula",
      "text": "ونحن صدّقنا ولم نسأل! وأنا أخبرتُ السوق كله!",
@@ -21923,7 +21923,7 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 20152,
+   "from": 18701,
    "durationInFrames": 111
   },
   {
@@ -21987,7 +21987,7 @@
        "at": {
         "line": "ep01_s16_l010",
         "edge": "start",
-        "offset": 58
+        "offset": 50
        },
        "emotion": "sad",
        "lookAt": {
@@ -22002,12 +22002,12 @@
    "lines": [
     {
      "id": "ep01_s16_l010",
-     "from": 20263,
-     "durationInFrames": 116,
+     "from": 18812,
+     "durationInFrames": 101,
      "character": "baqbaq",
      "text": "كلام جميل. لكن العبّارة ثقيلة. مسألة وقت.",
      "emotion": "neutral",
-     "seconds": 4.8,
+     "seconds": 4.166667,
      "audio": "clean/ep01/ep01_s16_l010.wav",
      "lipsync": "lipsync/ep01/ep01_s16_l010.json"
     }
@@ -22022,8 +22022,8 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "لم يصغر: الاعتذار وحده ليس دليلاً.",
-   "from": 20263,
-   "durationInFrames": 120
+   "from": 18812,
+   "durationInFrames": 105
   },
   {
    "id": "ep01_s16_sh11",
@@ -22126,7 +22126,7 @@
    "lines": [
     {
      "id": "ep01_s16_l011",
-     "from": 20383,
+     "from": 18917,
      "durationInFrames": 95,
      "character": "tala",
      "text": "ليست مسألة وقت يا بَقْباق! إنها مسألة ماء!",
@@ -22145,7 +22145,7 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 20383,
+   "from": 18917,
    "durationInFrames": 101
   },
   {
@@ -22176,7 +22176,7 @@
      "at": {
       "line": "ep01_s16_l012",
       "edge": "end",
-      "offset": -6
+      "offset": -4
      },
      "camera": {
       "from": "wide",
@@ -22192,7 +22192,7 @@
      "at": {
       "line": "ep01_s16_l013",
       "edge": "start",
-      "offset": -2
+      "offset": -1
      },
      "camera": {
       "from": "close",
@@ -22273,7 +22273,7 @@
        "at": {
         "line": "ep01_s16_l013",
         "edge": "start",
-        "offset": -2
+        "offset": -1
        },
        "motion": "point",
        "emotion": "thinking",
@@ -22302,23 +22302,23 @@
    "lines": [
     {
      "id": "ep01_s16_l012",
-     "from": 20484,
-     "durationInFrames": 66,
+     "from": 19018,
+     "durationInFrames": 46,
      "character": "nuwayr",
      "text": "لحظة! معنا دليل!",
      "emotion": "scared",
-     "seconds": 2.72,
+     "seconds": 1.9155,
      "audio": "clean/ep01/ep01_s16_l012.wav",
      "lipsync": "lipsync/ep01/ep01_s16_l012.json"
     },
     {
      "id": "ep01_s16_l013",
-     "from": 20570,
-     "durationInFrames": 88,
+     "from": 19084,
+     "durationInFrames": 62,
      "character": "nuwayr",
      "text": "دليل صغير. لكنه دليل.",
      "emotion": "thinking",
-     "seconds": 3.63,
+     "seconds": 2.556333,
      "audio": "clean/ep01/ep01_s16_l013.wav",
      "lipsync": "lipsync/ep01/ep01_s16_l013.json"
     }
@@ -22329,7 +22329,7 @@
      "at": {
       "line": "ep01_s16_l012",
       "edge": "end",
-      "offset": -4
+      "offset": -3
      },
      "gain": -6
     }
@@ -22343,8 +22343,8 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "صوت نوير أعلى مما أراد، فيلتفت الجميع.",
-   "from": 20484,
-   "durationInFrames": 179
+   "from": 19018,
+   "durationInFrames": 133
   },
   {
    "id": "ep01_s16_sh13",
@@ -22419,7 +22419,7 @@
    "lines": [
     {
      "id": "ep01_s16_l014",
-     "from": 20663,
+     "from": 19151,
      "durationInFrames": 50,
      "character": "sunbula",
      "text": "أريد أن أراه بعيني!",
@@ -22439,7 +22439,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "تتقدم خطوة والحشد معها، بعيداً عن الحافة.",
-   "from": 20663,
+   "from": 19151,
    "durationInFrames": 53
   },
   {
@@ -22549,7 +22549,7 @@
    "lines": [
     {
      "id": "ep01_s16_l015",
-     "from": 20716,
+     "from": 19204,
      "durationInFrames": 82,
      "character": "salwan",
      "text": "بعينك فقط، أم بيديك أيضاً؟",
@@ -22569,7 +22569,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "الطاولة والوعاء بعيدان عن حافة الرصيف، وسلوان عند الوعاء.",
-   "from": 20716,
+   "from": 19204,
    "durationInFrames": 87
   },
   {
@@ -22702,7 +22702,7 @@
    "lines": [
     {
      "id": "ep01_s17_l001",
-     "from": 20803,
+     "from": 19291,
      "durationInFrames": 114,
      "character": "tala",
      "text": "يا خالة سُنبلة، زني قطعة الصلصال هذه.",
@@ -22722,7 +22722,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "ميزان الورشة لا ميزان الخبز، والماء عند العلامة الأولى نفسها.",
-   "from": 20803,
+   "from": 19291,
    "durationInFrames": 118
   },
   {
@@ -22751,7 +22751,7 @@
      "at": {
       "line": "ep01_s17_l002",
       "edge": "start",
-      "offset": 32
+      "offset": 31
      },
      "camera": {
       "from": "medium",
@@ -22790,7 +22790,7 @@
        "at": {
         "line": "ep01_s17_l002",
         "edge": "end",
-        "offset": -20
+        "offset": -19
        },
        "motion": "laugh"
       }
@@ -22841,12 +22841,12 @@
    "lines": [
     {
      "id": "ep01_s17_l002",
-     "from": 20921,
-     "durationInFrames": 133,
+     "from": 19409,
+     "durationInFrames": 129,
      "character": "sunbula",
      "text": "خمسون غراماً. أصغر من رغيف، وأكبر من كعكتي!",
      "emotion": "laughing",
-     "seconds": 5.54,
+     "seconds": 5.34,
      "audio": "clean/ep01/ep01_s17_l002.wav",
      "lipsync": "lipsync/ep01/ep01_s17_l002.json"
     }
@@ -22866,8 +22866,8 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 20921,
-   "durationInFrames": 137
+   "from": 19409,
+   "durationInFrames": 133
   },
   {
    "id": "ep01_s17_sh03",
@@ -23013,7 +23013,7 @@
    "lines": [
     {
      "id": "ep01_s17_l003",
-     "from": 21058,
+     "from": 19542,
      "durationInFrames": 103,
      "character": "tala",
      "text": "كوّريها مثل العجين، وأنزليها في الماء برفق.",
@@ -23056,7 +23056,7 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 21058,
+   "from": 19542,
    "durationInFrames": 115
   },
   {
@@ -23098,7 +23098,7 @@
        "at": {
         "line": "ep01_s17_l004",
         "edge": "start",
-        "offset": 34
+        "offset": 30
        },
        "emotion": "thinking"
       }
@@ -23124,12 +23124,12 @@
    "lines": [
     {
      "id": "ep01_s17_l004",
-     "from": 21173,
-     "durationInFrames": 72,
+     "from": 19657,
+     "durationInFrames": 64,
      "character": "baqbaq",
      "text": "غرقت! لا أحب أن أكون على حق!",
      "emotion": "sad",
-     "seconds": 2.99,
+     "seconds": 2.664875,
      "audio": "clean/ep01/ep01_s17_l004.wav",
      "lipsync": "lipsync/ep01/ep01_s17_l004.json"
     }
@@ -23143,8 +23143,8 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 21173,
-   "durationInFrames": 76
+   "from": 19657,
+   "durationInFrames": 68
   },
   {
    "id": "ep01_s17_sh05",
@@ -23229,7 +23229,7 @@
    "lines": [
     {
      "id": "ep01_s17_l005",
-     "from": 21249,
+     "from": 19725,
      "durationInFrames": 115,
      "character": "tala",
      "text": "والآن اصنعي من القطعة نفسها وعاءً بجوانب عالية.",
@@ -23249,7 +23249,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "سُنبلة تمسك الكرة نفسها بعد إخراجها: القطعة واحدة.",
-   "from": 21249,
+   "from": 19725,
    "durationInFrames": 118
   },
   {
@@ -23354,7 +23354,7 @@
    "lines": [
     {
      "id": "ep01_s17_l006",
-     "from": 21367,
+     "from": 19843,
      "durationInFrames": 106,
      "character": "sunbula",
      "text": "هذا عملي! نضغط الوسط، ونرفع الحافة!",
@@ -23398,7 +23398,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "خبّازة تعجن الصلصال كالرغيف.",
-   "from": 21367,
+   "from": 19843,
    "durationInFrames": 109
   },
   {
@@ -23527,7 +23527,7 @@
    "lines": [
     {
      "id": "ep01_s17_l007",
-     "from": 21502,
+     "from": 19978,
      "durationInFrames": 80,
      "character": "sunbula",
      "text": "طفت! صنعتُ قارباً بيديّ!",
@@ -23562,7 +23562,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "صمت الحشد لحظة، ثم الفرحة. الماء يبلغ علامة القارب، أعلى من علامة الكرة.",
-   "from": 21476,
+   "from": 19952,
    "durationInFrames": 112
   },
   {
@@ -23628,7 +23628,7 @@
        "at": {
         "line": "ep01_s17_l008",
         "edge": "start",
-        "offset": 26
+        "offset": 20
        },
        "size": 2.1
       }
@@ -23639,12 +23639,12 @@
    "lines": [
     {
      "id": "ep01_s17_l008",
-     "from": 21588,
-     "durationInFrames": 86,
+     "from": 20064,
+     "durationInFrames": 65,
      "character": "baqbaq",
      "text": "ربما نقص منها شيء! زنيها!",
      "emotion": "scared",
-     "seconds": 3.56,
+     "seconds": 2.678708,
      "audio": "clean/ep01/ep01_s17_l008.wav",
      "lipsync": "lipsync/ep01/ep01_s17_l008.json"
     }
@@ -23655,7 +23655,7 @@
      "at": {
       "line": "ep01_s17_l008",
       "edge": "start",
-      "offset": 26
+      "offset": 20
      },
      "gain": 0
     }
@@ -23669,8 +23669,8 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "الدليل يصغّره درجة أولى.",
-   "from": 21588,
-   "durationInFrames": 92
+   "from": 20064,
+   "durationInFrames": 71
   },
   {
    "id": "ep01_s17_sh09",
@@ -23698,7 +23698,7 @@
      "at": {
       "line": "ep01_s17_l009",
       "edge": "start",
-      "offset": 30
+      "offset": 28
      },
      "camera": {
       "from": "medium",
@@ -23741,7 +23741,7 @@
        "at": {
         "line": "ep01_s17_l009",
         "edge": "start",
-        "offset": 54
+        "offset": 50
        },
        "motion": "laugh"
       }
@@ -23792,12 +23792,12 @@
    "lines": [
     {
      "id": "ep01_s17_l009",
-     "from": 21680,
-     "durationInFrames": 83,
+     "from": 20135,
+     "durationInFrames": 77,
      "character": "sunbula",
      "text": "خمسون غراماً! الوزن نفسه!",
      "emotion": "happy",
-     "seconds": 3.43,
+     "seconds": 3.2,
      "audio": "clean/ep01/ep01_s17_l009.wav",
      "lipsync": "lipsync/ep01/ep01_s17_l009.json"
     }
@@ -23817,8 +23817,8 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 21680,
-   "durationInFrames": 87
+   "from": 20135,
+   "durationInFrames": 81
   },
   {
    "id": "ep01_s17_sh10",
@@ -23870,7 +23870,7 @@
        "at": {
         "line": "ep01_s17_l010",
         "edge": "start",
-        "offset": 18
+        "offset": 14
        },
        "emotion": "scared"
       },
@@ -23878,7 +23878,7 @@
        "at": {
         "line": "ep01_s17_l010",
         "edge": "end",
-        "offset": -4
+        "offset": -3
        },
        "motion": "cover_mouth"
       },
@@ -23897,12 +23897,12 @@
    "lines": [
     {
      "id": "ep01_s17_l010",
-     "from": 21767,
-     "durationInFrames": 98,
+     "from": 20216,
+     "durationInFrames": 75,
      "character": "baqbaq",
      "text": "ولماذا؟ أقصد... لا أريد أن أعرف!",
      "emotion": "thinking",
-     "seconds": 4.05,
+     "seconds": 3.086896,
      "audio": "clean/ep01/ep01_s17_l010.wav",
      "lipsync": "lipsync/ep01/ep01_s17_l010.json"
     }
@@ -23927,8 +23927,8 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "يفلت منه السؤال، فيغلق فمه بيديه ويصغر مرة أخرى.",
-   "from": 21767,
-   "durationInFrames": 116
+   "from": 20216,
+   "durationInFrames": 93
   },
   {
    "id": "ep01_s17_sh11",
@@ -24039,7 +24039,7 @@
    "lines": [
     {
      "id": "ep01_s17_l011",
-     "from": 21883,
+     "from": 20309,
      "durationInFrames": 142,
      "character": "tala",
      "text": "الكرة أزاحت ماءً أخف منها، فلم يكفِ دفع الماء.",
@@ -24085,7 +24085,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "على الشاشة: «كبّرنا فرق الماء لتراه بوضوح».",
-   "from": 21883,
+   "from": 20309,
    "durationInFrames": 146
   },
   {
@@ -24220,7 +24220,7 @@
    "lines": [
     {
      "id": "ep01_s17_l012",
-     "from": 22029,
+     "from": 20455,
      "durationInFrames": 123,
      "character": "tala",
      "text": "والقارب المجوّف أزاح ماءً يزن مثله، فحمله الماء.",
@@ -24253,7 +24253,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "العلامتان ظاهرتان: القارب يرفع الماء أكثر من الكرة. الكتابة نفسها تبقى على الشاشة.",
-   "from": 22029,
+   "from": 20455,
    "durationInFrames": 128
   },
   {
@@ -24339,7 +24339,7 @@
    "lines": [
     {
      "id": "ep01_s17_l013",
-     "from": 22157,
+     "from": 20583,
      "durationInFrames": 93,
      "character": "sunbula",
      "text": "مثل عبّارتنا! إنها كبيرة ومجوّفة!",
@@ -24364,7 +24364,7 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 22157,
+   "from": 20583,
    "durationInFrames": 99
   },
   {
@@ -24406,7 +24406,7 @@
        "at": {
         "line": "ep01_s17_l014",
         "edge": "start",
-        "offset": 50
+        "offset": 39
        },
        "emotion": "thinking"
       }
@@ -24431,12 +24431,12 @@
    "lines": [
     {
      "id": "ep01_s17_l014",
-     "from": 22256,
-     "durationInFrames": 111,
+     "from": 20682,
+     "durationInFrames": 87,
      "character": "baqbaq",
      "text": "لكن هذا صغير! والعبّارة كبيرة جداً!",
      "emotion": "scared",
-     "seconds": 4.61,
+     "seconds": 3.615688,
      "audio": "clean/ep01/ep01_s17_l014.wav",
      "lipsync": "lipsync/ep01/ep01_s17_l014.json"
     }
@@ -24450,8 +24450,8 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 22256,
-   "durationInFrames": 115
+   "from": 20682,
+   "durationInFrames": 91
   },
   {
    "id": "ep01_s17_sh15",
@@ -24495,7 +24495,7 @@
      "at": {
       "line": "ep01_s17_l016",
       "edge": "end",
-      "offset": -46
+      "offset": -39
      },
      "camera": {
       "from": "extreme_close",
@@ -24541,7 +24541,7 @@
        "at": {
         "line": "ep01_s17_l015",
         "edge": "start",
-        "offset": 58
+        "offset": 55
        },
        "emotion": "happy",
        "lookAt": "nuwayr"
@@ -24599,23 +24599,23 @@
    "lines": [
     {
      "id": "ep01_s17_l015",
-     "from": 22371,
-     "durationInFrames": 107,
+     "from": 20773,
+     "durationInFrames": 101,
      "character": "nuwayr",
      "text": "إذن نجرّب العبّارة نفسها، إن وافق القبطان.",
      "emotion": "thinking",
-     "seconds": 4.45,
+     "seconds": 4.186271,
      "audio": "clean/ep01/ep01_s17_l015.wav",
      "lipsync": "lipsync/ep01/ep01_s17_l015.json"
     },
     {
      "id": "ep01_s17_l016",
-     "from": 22484,
-     "durationInFrames": 133,
+     "from": 20880,
+     "durationInFrames": 114,
      "character": "haddar",
      "text": "فحصتُها اليوم مرتين. ولن نتجاوز الخط الأحمر.",
      "emotion": "neutral",
-     "seconds": 5.54,
+     "seconds": 4.731,
      "audio": "clean/ep01/ep01_s17_l016.wav",
      "lipsync": "lipsync/ep01/ep01_s17_l016.json"
     }
@@ -24630,8 +24630,8 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "نوير ينظر إلى القبطان لا إلى العبّارة. ثم الخط الأحمر عالياً فوق الماء.",
-   "from": 22371,
-   "durationInFrames": 252
+   "from": 20773,
+   "durationInFrames": 227
   },
   {
    "id": "ep01_s17_sh16",
@@ -24724,7 +24724,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "سلامة: تفرغ سلوان الوعاء فور انتهاء التجربة، قبل تحميل العبّارة.",
-   "from": 22623,
+   "from": 21000,
    "durationInFrames": 28
   },
   {
@@ -24827,7 +24827,7 @@
    "lines": [
     {
      "id": "ep01_s18_l001",
-     "from": 22651,
+     "from": 21028,
      "durationInFrames": 108,
      "character": "tala",
      "text": "أتوقع أن تنزل العبّارة قليلاً، ثم تستقر!",
@@ -24846,7 +24846,7 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 22651,
+   "from": 21028,
    "durationInFrames": 112
   },
   {
@@ -24868,7 +24868,7 @@
       "at": {
        "line": "ep01_s18_l002",
        "edge": "start",
-       "offset": 46
+       "offset": 39
       },
       "to": 0.35,
       "frames": 72
@@ -24884,7 +24884,7 @@
       "at": {
        "line": "ep01_s18_l002",
        "edge": "start",
-       "offset": 50
+       "offset": 42
       },
       "to": 2,
       "frames": 0
@@ -24893,7 +24893,7 @@
       "at": {
        "line": "ep01_s18_l002",
        "edge": "start",
-       "offset": 78
+       "offset": 66
       },
       "to": 4,
       "frames": 0
@@ -24909,7 +24909,7 @@
       "at": {
        "line": "ep01_s18_l002",
        "edge": "start",
-       "offset": 46
+       "offset": 39
       },
       "to": 6,
       "frames": 0
@@ -24918,7 +24918,7 @@
       "at": {
        "line": "ep01_s18_l002",
        "edge": "start",
-       "offset": 74
+       "offset": 62
       },
       "to": 4,
       "frames": 0
@@ -24939,7 +24939,7 @@
      "at": {
       "line": "ep01_s18_l002",
       "edge": "start",
-      "offset": 36
+      "offset": 30
      },
      "camera": {
       "from": "wide",
@@ -24979,7 +24979,7 @@
        "at": {
         "line": "ep01_s18_l002",
         "edge": "start",
-        "offset": 38
+        "offset": 32
        },
        "motion": "explain"
       }
@@ -25001,7 +25001,7 @@
         "at": {
          "line": "ep01_s18_l002",
          "edge": "start",
-         "offset": 46
+         "offset": 39
         },
         "to": 4,
         "frames": 20
@@ -25010,7 +25010,7 @@
         "at": {
          "line": "ep01_s18_l002",
          "edge": "start",
-         "offset": 74
+         "offset": 62
         },
         "to": 2,
         "frames": 20
@@ -25028,12 +25028,12 @@
    "lines": [
     {
      "id": "ep01_s18_l002",
-     "from": 22763,
-     "durationInFrames": 124,
+     "from": 21140,
+     "durationInFrames": 105,
      "character": "haddar",
      "text": "وزّعوا طحين العربتين بالتساوي! وعلى مهل!",
      "emotion": "happy",
-     "seconds": 5.16,
+     "seconds": 4.343438,
      "audio": "clean/ep01/ep01_s18_l002.wav",
      "lipsync": "lipsync/ep01/ep01_s18_l002.json"
     }
@@ -25049,7 +25049,7 @@
      "at": {
       "line": "ep01_s18_l002",
       "edge": "start",
-      "offset": 50
+      "offset": 42
      },
      "gain": 0
     },
@@ -25058,7 +25058,7 @@
      "at": {
       "line": "ep01_s18_l002",
       "edge": "start",
-      "offset": 72
+      "offset": 61
      },
      "gain": 0
     }
@@ -25072,8 +25072,8 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "التحميل متوازن: حملان معاً عن جانبي الوسط، ثم حملان معاً على طرفيهما. البوق يبقى على الرصيف، والطفلان بعيدان.",
-   "from": 22763,
-   "durationInFrames": 129
+   "from": 21140,
+   "durationInFrames": 110
   },
   {
    "id": "ep01_s18_sh03",
@@ -25125,7 +25125,7 @@
      "at": {
       "line": "ep01_s18_l003",
       "edge": "start",
-      "offset": 30
+      "offset": 22
      },
      "camera": {
       "from": "medium",
@@ -25191,12 +25191,12 @@
    "lines": [
     {
      "id": "ep01_s18_l003",
-     "from": 22892,
-     "durationInFrames": 84,
+     "from": 21250,
+     "durationInFrames": 62,
      "character": "baqbaq",
      "text": "تنزل! إنها تنزل! قلتُ لكم!",
      "emotion": "scared",
-     "seconds": 3.49,
+     "seconds": 2.558646,
      "audio": "clean/ep01/ep01_s18_l003.wav",
      "lipsync": "lipsync/ep01/ep01_s18_l003.json"
     }
@@ -25221,8 +25221,8 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 22892,
-   "durationInFrames": 87
+   "from": 21250,
+   "durationInFrames": 65
   },
   {
    "id": "ep01_s18_sh04",
@@ -25334,7 +25334,7 @@
    "lines": [
     {
      "id": "ep01_s18_l004",
-     "from": 22979,
+     "from": 21315,
      "durationInFrames": 123,
      "character": "tala",
      "text": "نعم! زاد وزنها، فصارت تزيح ماءً أكثر! انظروا الآن!",
@@ -25372,7 +25372,7 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 22979,
+   "from": 21315,
    "durationInFrames": 129
   },
   {
@@ -25434,7 +25434,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "البلدة تحبس أنفاسها بخدود منفوخة، ثم الخط الأحمر ثابت فوق الماء: استقرت.",
-   "from": 23108,
+   "from": 21444,
    "durationInFrames": 40
   },
   {
@@ -25555,7 +25555,7 @@
    "lines": [
     {
      "id": "ep01_s18_l005",
-     "from": 23148,
+     "from": 21484,
      "durationInFrames": 68,
      "character": "sunbula",
      "text": "توقفت! نزلت، ولم تغرق!",
@@ -25590,7 +25590,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "بَقْباق صار بطول نوير.",
-   "from": 23148,
+   "from": 21484,
    "durationInFrames": 74
   },
   {
@@ -25771,7 +25771,7 @@
    "lines": [
     {
      "id": "ep01_s18_l006",
-     "from": 23222,
+     "from": 21558,
      "durationInFrames": 269,
      "character": "tala",
      "text": "تنزل العبّارة في الماء حتى يصير وزن الماء الذي أزاحته مساوياً لوزنها مع حمولتها، فتطفو.",
@@ -25801,7 +25801,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "جملة التطبيق: يصل آخر حملين فتنزل العبّارة نزولاً خفيفاً مع «تنزل العبّارة» ثم تستقر، والخط فوق الماء. ثم سهم إلى أعلى تحت العبّارة.",
-   "from": 23222,
+   "from": 21558,
    "durationInFrames": 275
   },
   {
@@ -25851,7 +25851,7 @@
    "lines": [
     {
      "id": "ep01_s18_l007",
-     "from": 23497,
+     "from": 21833,
      "durationInFrames": 75,
      "character": "tala",
      "text": "بقي البوق! بوقي أخيراً!",
@@ -25880,7 +25880,7 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 23497,
+   "from": 21833,
    "durationInFrames": 78
   },
   {
@@ -25908,7 +25908,7 @@
      "at": {
       "line": "ep01_s18_l008",
       "edge": "start",
-      "offset": 26
+      "offset": 23
      },
      "camera": {
       "from": "extreme_close",
@@ -25924,7 +25924,7 @@
      "at": {
       "line": "ep01_s18_l008",
       "edge": "end",
-      "offset": -36
+      "offset": -32
      },
      "camera": {
       "from": "medium",
@@ -26000,12 +26000,12 @@
    "lines": [
     {
      "id": "ep01_s18_l008",
-     "from": 23575,
-     "durationInFrames": 135,
+     "from": 21911,
+     "durationInFrames": 122,
      "character": "nuwayr",
      "text": "لحظة! اقترب الماء من الخط! مع البوق سنتجاوز الحد!",
      "emotion": "scared",
-     "seconds": 5.6,
+     "seconds": 5.045042,
      "audio": "clean/ep01/ep01_s18_l008.wav",
      "lipsync": "lipsync/ep01/ep01_s18_l008.json"
     }
@@ -26037,13 +26037,13 @@
     "ep01_s18_l008": [
      [
       5,
-      80
+      72
      ]
     ]
    },
    "note": "في الوقت المناسب هذه المرة. ثم يلتفت هو نفسه بحثاً عن صاحب الصوت.",
-   "from": 23575,
-   "durationInFrames": 157
+   "from": 21911,
+   "durationInFrames": 144
   },
   {
    "id": "ep01_s18_sh10",
@@ -26144,7 +26144,7 @@
    "lines": [
     {
      "id": "ep01_s18_l009",
-     "from": 23732,
+     "from": 22055,
      "durationInFrames": 133,
      "character": "tala",
      "text": "لكن برنامجي الليلة... وجدتي تنتظر...",
@@ -26155,12 +26155,12 @@
     },
     {
      "id": "ep01_s18_l010",
-     "from": 23873,
-     "durationInFrames": 96,
+     "from": 22196,
+     "durationInFrames": 87,
      "character": "haddar",
      "text": "سيدتي تستطيع أن تعود برحلة ثانية.",
      "emotion": "neutral",
-     "seconds": 4,
+     "seconds": 3.587438,
      "audio": "clean/ep01/ep01_s18_l010.wav",
      "lipsync": "lipsync/ep01/ep01_s18_l010.json"
     }
@@ -26175,8 +26175,8 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "تنظر إلى أعلى بيت، ثم إلى الناس الجائعين.",
-   "from": 23732,
-   "durationInFrames": 241
+   "from": 22055,
+   "durationInFrames": 232
   },
   {
    "id": "ep01_s18_sh11",
@@ -26277,7 +26277,7 @@
    "lines": [
     {
      "id": "ep01_s18_l011",
-     "from": 23985,
+     "from": 22299,
      "durationInFrames": 161,
      "character": "tala",
      "text": "الطحين أولاً. والبوق في الرحلة الثانية. جدتي ستفهم.",
@@ -26296,7 +26296,7 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 23973,
+   "from": 22287,
    "durationInFrames": 181
   },
   {
@@ -26382,7 +26382,7 @@
    "lines": [
     {
      "id": "ep01_s18_l012",
-     "from": 24154,
+     "from": 22468,
      "durationInFrames": 159,
      "character": "tala",
      "text": "وللعبّارة حد حمولة يحدده المختصون، ولا نتجاوزه أبداً.",
@@ -26412,7 +26412,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "الخط الأحمر قريب من الماء وفوقه.",
-   "from": 24154,
+   "from": 22468,
    "durationInFrames": 164
   },
   {
@@ -26448,7 +26448,7 @@
        "at": {
         "line": "ep01_s18_l013",
         "edge": "start",
-        "offset": 60
+        "offset": 44
        },
        "motion": "laugh",
        "emotion": "happy",
@@ -26474,7 +26474,7 @@
        "at": {
         "line": "ep01_s18_l013",
         "edge": "end",
-        "offset": -30
+        "offset": -22
        },
        "lookAt": "tala"
       }
@@ -26492,12 +26492,12 @@
    "lines": [
     {
      "id": "ep01_s18_l013",
-     "from": 24318,
-     "durationInFrames": 123,
+     "from": 22632,
+     "durationInFrames": 91,
      "character": "haddar",
      "text": "سمعتِ يا سيدتي؟ أخيراً قرأ أحد كتابي!",
      "emotion": "laughing",
-     "seconds": 5.12,
+     "seconds": 3.758583,
      "audio": "clean/ep01/ep01_s18_l013.wav",
      "lipsync": "lipsync/ep01/ep01_s18_l013.json"
     }
@@ -26508,7 +26508,7 @@
      "at": {
       "line": "ep01_s18_l013",
       "edge": "end",
-      "offset": -8
+      "offset": -6
      },
      "gain": -8
     }
@@ -26521,8 +26521,8 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 24318,
-   "durationInFrames": 133
+   "from": 22632,
+   "durationInFrames": 101
   },
   {
    "id": "ep01_s19_sh01",
@@ -26589,7 +26589,7 @@
    "lines": [
     {
      "id": "ep01_s19_l001",
-     "from": 24451,
+     "from": 22733,
      "durationInFrames": 106,
      "character": "futat",
      "text": "انطلقي بأمر القبطان فُتات! ومساعدته البصلة!",
@@ -26619,7 +26619,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "خلف السور والعبّارة ما زالت راسية، والبصلة بسترتها بجانب القبطان الأصغر.",
-   "from": 24451,
+   "from": 22733,
    "durationInFrames": 111
   },
   {
@@ -26702,7 +26702,7 @@
    "lines": [
     {
      "id": "ep01_s19_l002",
-     "from": 24562,
+     "from": 22844,
      "durationInFrames": 49,
      "character": "sunbula",
      "text": "إنها تعبر ومعها الطحين!",
@@ -26733,7 +26733,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "تعبر مستوية ومحمّلة. البوق على الرصيف ينتظر الرحلة الثانية.",
-   "from": 24562,
+   "from": 22844,
    "durationInFrames": 65
   },
   {
@@ -26860,18 +26860,18 @@
    "lines": [
     {
      "id": "ep01_s19_l003",
-     "from": 24627,
-     "durationInFrames": 47,
+     "from": 22909,
+     "durationInFrames": 42,
      "character": "baqbaq",
      "text": "إذن... لم تكن عنيدة؟",
      "emotion": "sad",
-     "seconds": 1.95,
+     "seconds": 1.733333,
      "audio": "clean/ep01/ep01_s19_l003.wav",
      "lipsync": "lipsync/ep01/ep01_s19_l003.json"
     },
     {
      "id": "ep01_s19_l004",
-     "from": 24684,
+     "from": 22961,
      "durationInFrames": 117,
      "character": "tala",
      "text": "لا. كان الماء يدفعها إلى أعلى طوال الوقت.",
@@ -26891,8 +26891,8 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "بَقْباق صغير الآن، وتالة بجانبه على الصناديق. العبّارة تبتعد خلفهما طافية.",
-   "from": 24627,
-   "durationInFrames": 179
+   "from": 22909,
+   "durationInFrames": 174
   },
   {
    "id": "ep01_s19_sh04",
@@ -26954,7 +26954,7 @@
        "at": {
         "line": "ep01_s19_l005",
         "edge": "start",
-        "offset": 10
+        "offset": 9
        },
        "emotion": "neutral"
       },
@@ -26962,7 +26962,7 @@
        "at": {
         "line": "ep01_s19_l005",
         "edge": "start",
-        "offset": 44
+        "offset": 38
        },
        "emotion": "happy"
       }
@@ -26999,12 +26999,12 @@
    "lines": [
     {
      "id": "ep01_s19_l005",
-     "from": 24806,
-     "durationInFrames": 60,
+     "from": 23083,
+     "durationInFrames": 52,
      "character": "baqbaq",
      "text": "كنتُ خائفاً عليها فقط.",
      "emotion": "sad",
-     "seconds": 2.46,
+     "seconds": 2.146604,
      "audio": "clean/ep01/ep01_s19_l005.wav",
      "lipsync": "lipsync/ep01/ep01_s19_l005.json"
     }
@@ -27018,8 +27018,8 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 24806,
-   "durationInFrames": 65
+   "from": 23083,
+   "durationInFrames": 57
   },
   {
    "id": "ep01_s19_sh05",
@@ -27114,7 +27114,7 @@
    "lines": [
     {
      "id": "ep01_s19_l006",
-     "from": 24871,
+     "from": 23140,
      "durationInFrames": 111,
      "character": "salwan",
      "text": "الخوف لطيف يا بَقْباق. أليس السؤال ألطف؟",
@@ -27133,7 +27133,7 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 24871,
+   "from": 23140,
    "durationInFrames": 117
   },
   {
@@ -27275,12 +27275,12 @@
    "lines": [
     {
      "id": "ep01_s19_l007",
-     "from": 24988,
-     "durationInFrames": 100,
+     "from": 23257,
+     "durationInFrames": 90,
      "character": "baqbaq",
      "text": "كنتُ أعرف أنني سأصغر. كانت... مسألة وقت.",
      "emotion": "happy",
-     "seconds": 4.15,
+     "seconds": 3.721979,
      "audio": "clean/ep01/ep01_s19_l007.wav",
      "lipsync": "lipsync/ep01/ep01_s19_l007.json"
     }
@@ -27316,13 +27316,13 @@
     "ep01_s19_l007": [
      [
       5,
-      73
+      66
      ]
     ]
    },
    "note": "أول ابتسامة له، ثم يصير حصاة.",
-   "from": 24988,
-   "durationInFrames": 134
+   "from": 23257,
+   "durationInFrames": 124
   },
   {
    "id": "ep01_s19_sh07",
@@ -27384,7 +27384,7 @@
        "at": {
         "line": "ep01_s19_l008",
         "edge": "start",
-        "offset": 28
+        "offset": 20
        },
        "emotion": "surprised"
       },
@@ -27392,7 +27392,7 @@
        "at": {
         "line": "ep01_s19_l008",
         "edge": "start",
-        "offset": 92
+        "offset": 66
        },
        "emotion": "happy"
       }
@@ -27414,12 +27414,12 @@
    "lines": [
     {
      "id": "ep01_s19_l008",
-     "from": 25122,
-     "durationInFrames": 133,
+     "from": 23381,
+     "durationInFrames": 96,
      "character": "nuwayr",
      "text": "حصاة عليها قارب، وتحته سهم إلى أعلى.",
      "emotion": "thinking",
-     "seconds": 5.54,
+     "seconds": 4,
      "audio": "clean/ep01/ep01_s19_l008.wav",
      "lipsync": "lipsync/ep01/ep01_s19_l008.json"
     }
@@ -27434,8 +27434,8 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "الحصاة في كفه: قارب وتحته سهم إلى أعلى.",
-   "from": 25122,
-   "durationInFrames": 141
+   "from": 23381,
+   "durationInFrames": 104
   },
   {
    "id": "ep01_s20_sh01",
@@ -27499,7 +27499,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "الرحلة الثانية: البوق وحده على السطح والخط فوق الماء.",
-   "from": 25263,
+   "from": 23485,
    "durationInFrames": 44
   },
   {
@@ -27570,7 +27570,7 @@
    "lines": [
     {
      "id": "ep01_s20_l001",
-     "from": 25307,
+     "from": 23529,
      "durationInFrames": 114,
      "character": "sunbula",
      "text": "خبز ساخن! والخبر هذه المرة ساخن وصحيح!",
@@ -27601,7 +27601,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "اللافتة تنقلب إلى «خبز اليوم».",
-   "from": 25307,
+   "from": 23529,
    "durationInFrames": 119
   },
   {
@@ -27632,7 +27632,7 @@
      "at": {
       "line": "ep01_s20_l002",
       "edge": "start",
-      "offset": 26
+      "offset": 25
      },
      "camera": {
       "from": "medium",
@@ -27660,7 +27660,7 @@
        "at": {
         "line": "ep01_s20_l002",
         "edge": "start",
-        "offset": 44
+        "offset": 42
        },
        "motion": "shrug",
        "lookAt": "tala"
@@ -27682,12 +27682,12 @@
    "lines": [
     {
      "id": "ep01_s20_l002",
-     "from": 25426,
-     "durationInFrames": 90,
+     "from": 23648,
+     "durationInFrames": 87,
      "character": "nuwayr",
      "text": "البوق جاهز. تأخرنا ثلاثاً وعشرين دقيقة.",
      "emotion": "neutral",
-     "seconds": 3.74,
+     "seconds": 3.596146,
      "audio": "clean/ep01/ep01_s20_l002.wav",
      "lipsync": "lipsync/ep01/ep01_s20_l002.json"
     }
@@ -27698,7 +27698,7 @@
      "at": {
       "line": "ep01_s20_l002",
       "edge": "start",
-      "offset": 36
+      "offset": 35
      },
      "gain": -4
     }
@@ -27711,8 +27711,8 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 25426,
-   "durationInFrames": 94
+   "from": 23648,
+   "durationInFrames": 91
   },
   {
    "id": "ep01_s20_sh04",
@@ -27804,7 +27804,7 @@
    "lines": [
     {
      "id": "ep01_s20_l003",
-     "from": 25536,
+     "from": 23755,
      "durationInFrames": 140,
      "character": "tala",
      "text": "هنا إذاعة رَجْع. نسأل، ثم نقول. مساء الخير يا جدتي.",
@@ -27830,7 +27830,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "نفَس عميق أولاً. نافذة الجدة مطفأة عند التحية.",
-   "from": 25520,
+   "from": 23739,
    "durationInFrames": 164
   },
   {
@@ -27950,7 +27950,7 @@
    "lines": [
     {
      "id": "ep01_s20_l004",
-     "from": 25684,
+     "from": 23903,
      "durationInFrames": 176,
      "character": "tala",
      "text": "تصحيح عاجل! الثقيل يطفو إذا أزاح ماءً وزنه يساوي وزنه قبل أن يغمره الماء.",
@@ -27987,7 +27987,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "على الشاشة: جملة التلخيص كاملة، وبجانبها العبّارة وسهم إلى أعلى.",
-   "from": 25684,
+   "from": 23903,
    "durationInFrames": 182
   },
   {
@@ -28087,7 +28087,7 @@
    "lines": [
     {
      "id": "ep01_s20_l005",
-     "from": 25902,
+     "from": 24121,
      "durationInFrames": 81,
      "character": "tala",
      "text": "المصباح! جدتي تسمعني!",
@@ -28113,7 +28113,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "يضيء أعلى بيت في البلدة، صمت قصير، ثم الفرحة.",
-   "from": 25866,
+   "from": 24085,
    "durationInFrames": 127
   },
   {
@@ -28138,7 +28138,7 @@
       "at": {
        "line": "ep01_s20_l006",
        "edge": "start",
-       "offset": 28
+       "offset": 27
       },
       "to": 5,
       "frames": 36
@@ -28155,7 +28155,7 @@
      "at": {
       "line": "ep01_s20_l006",
       "edge": "start",
-      "offset": 24
+      "offset": 23
      },
      "camera": {
       "from": "close",
@@ -28199,12 +28199,12 @@
    "lines": [
     {
      "id": "ep01_s20_l006",
-     "from": 25993,
-     "durationInFrames": 70,
+     "from": 24212,
+     "durationInFrames": 67,
      "character": "nuwayr",
      "text": "انتقلت العصافير إلى البوق الجديد.",
      "emotion": "surprised",
-     "seconds": 2.88,
+     "seconds": 2.769229,
      "audio": "clean/ep01/ep01_s20_l006.wav",
      "lipsync": "lipsync/ep01/ep01_s20_l006.json"
     }
@@ -28215,7 +28215,7 @@
      "at": {
       "line": "ep01_s20_l006",
       "edge": "start",
-      "offset": 30
+      "offset": 29
      },
      "gain": 0
     }
@@ -28229,8 +28229,8 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "خمسة رؤوس صغيرة تطل من البوق اللامع.",
-   "from": 25993,
-   "durationInFrames": 88
+   "from": 24212,
+   "durationInFrames": 85
   },
   {
    "id": "ep01_s21_sh01",
@@ -28339,7 +28339,7 @@
    "lines": [
     {
      "id": "ep01_s21_l001",
-     "from": 26081,
+     "from": 24297,
      "durationInFrames": 108,
      "character": "tala",
      "text": "جرّبوا الكرة والقارب مع بالغ من البداية إلى النهاية!",
@@ -28359,7 +28359,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "الطاولة منفصلة وبعيدة عن الميكروفون والأجهزة. سلوان بجانب الوعاء، وهو فارغ إلى أن تملأه.",
-   "from": 26081,
+   "from": 24297,
    "durationInFrames": 112
   },
   {
@@ -28523,7 +28523,7 @@
    "lines": [
     {
      "id": "ep01_s21_l002",
-     "from": 26193,
+     "from": 24409,
      "durationInFrames": 159,
      "character": "salwan",
      "text": "البالغ يملأ وعاءً بلاستيكياً، ويبقى بجانبه، ثم يفرغه فوراً.",
@@ -28596,7 +28596,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "الخطوات الثلاث تُرى: يملأ، يبقى، يفرغ. رموز مرقمة على الشاشة.",
-   "from": 26193,
+   "from": 24409,
    "durationInFrames": 163
   },
   {
@@ -28620,7 +28620,7 @@
      "at": {
       "line": "ep01_s21_l003",
       "edge": "end",
-      "offset": -44
+      "offset": -41
      },
      "camera": {
       "from": "extreme_close",
@@ -28660,7 +28660,7 @@
        "at": {
         "line": "ep01_s21_l003",
         "edge": "start",
-        "offset": 44
+        "offset": 41
        },
        "lookAt": "camera"
       },
@@ -28668,7 +28668,7 @@
        "at": {
         "line": "ep01_s21_l003",
         "edge": "start",
-        "offset": 84
+        "offset": 78
        },
        "lookAt": "nuwayr"
       }
@@ -28687,7 +28687,7 @@
        "at": {
         "line": "ep01_s21_l003",
         "edge": "start",
-        "offset": 62
+        "offset": 57
        },
        "emotion": "happy"
       }
@@ -28716,7 +28716,7 @@
         "at": {
          "line": "ep01_s21_l003",
          "edge": "end",
-         "offset": -42
+         "offset": -39
         },
         "to": 2,
         "frames": 0
@@ -28732,7 +28732,7 @@
         "at": {
          "line": "ep01_s21_l003",
          "edge": "end",
-         "offset": -38
+         "offset": -35
         },
         "to": 1,
         "frames": 20
@@ -28753,12 +28753,12 @@
    "lines": [
     {
      "id": "ep01_s21_l003",
-     "from": 26356,
-     "durationInFrames": 150,
+     "from": 24572,
+     "durationInFrames": 139,
      "character": "nuwayr",
      "text": "كوّروا قطعة صلصال زيتي لا يتصلب، وأنزلوها في الماء برفق.",
      "emotion": "neutral",
-     "seconds": 6.24,
+     "seconds": 5.783125,
      "audio": "clean/ep01/ep01_s21_l003.wav",
      "lipsync": "lipsync/ep01/ep01_s21_l003.json"
     }
@@ -28774,7 +28774,7 @@
      "at": {
       "line": "ep01_s21_l003",
       "edge": "end",
-      "offset": -28
+      "offset": -26
      },
      "gain": -4
     },
@@ -28783,7 +28783,7 @@
      "at": {
       "line": "ep01_s21_l003",
       "edge": "end",
-      "offset": -18
+      "offset": -17
      },
      "gain": 0
     }
@@ -28796,8 +28796,8 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 26356,
-   "durationInFrames": 155
+   "from": 24572,
+   "durationInFrames": 144
   },
   {
    "id": "ep01_s21_sh04",
@@ -28943,7 +28943,7 @@
    "lines": [
     {
      "id": "ep01_s21_l004",
-     "from": 26511,
+     "from": 24716,
      "durationInFrames": 182,
      "character": "tala",
      "text": "ثم جففوها. واصنعوا من القطعة نفسها قارباً مجوّفاً بجوانب عالية!",
@@ -28981,7 +28981,7 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 26511,
+   "from": 24716,
    "durationInFrames": 187
   },
   {
@@ -29005,7 +29005,7 @@
      "at": {
       "line": "ep01_s21_l005",
       "edge": "start",
-      "offset": 22
+      "offset": 20
      },
      "camera": {
       "from": "extreme_close",
@@ -29075,7 +29075,7 @@
         "at": {
          "line": "ep01_s21_l005",
          "edge": "start",
-         "offset": 26
+         "offset": 24
         },
         "to": 1,
         "frames": 14
@@ -29084,7 +29084,7 @@
         "at": {
          "line": "ep01_s21_l005",
          "edge": "start",
-         "offset": 48
+         "offset": 44
         },
         "to": 2,
         "frames": 14
@@ -29093,7 +29093,7 @@
         "at": {
          "line": "ep01_s21_l005",
          "edge": "start",
-         "offset": 70
+         "offset": 65
         },
         "to": 3,
         "frames": 14
@@ -29114,12 +29114,12 @@
    "lines": [
     {
      "id": "ep01_s21_l005",
-     "from": 26698,
-     "durationInFrames": 175,
+     "from": 24903,
+     "durationInFrames": 162,
      "character": "nuwayr",
      "text": "وأضيفوا قطعاً نقدية، واحدة واحدة، بالتساوي. وراقبوا القارب ينزل.",
      "emotion": "neutral",
-     "seconds": 7.27,
+     "seconds": 6.712833,
      "audio": "clean/ep01/ep01_s21_l005.wav",
      "lipsync": "lipsync/ep01/ep01_s21_l005.json"
     }
@@ -29130,7 +29130,7 @@
      "at": {
       "line": "ep01_s21_l005",
       "edge": "start",
-      "offset": 36
+      "offset": 33
      },
      "gain": 0
     },
@@ -29139,7 +29139,7 @@
      "at": {
       "line": "ep01_s21_l005",
       "edge": "start",
-      "offset": 58
+      "offset": 54
      },
      "gain": 0
     },
@@ -29148,7 +29148,7 @@
      "at": {
       "line": "ep01_s21_l005",
       "edge": "start",
-      "offset": 80
+      "offset": 74
      },
      "gain": 0
     }
@@ -29162,8 +29162,8 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "ثلاث قطع تنزل واحدة واحدة، والقارب يغطس معها قليلاً ويبقى طافياً.",
-   "from": 26698,
-   "durationInFrames": 179
+   "from": 24903,
+   "durationInFrames": 166
   },
   {
    "id": "ep01_s21_sh06",
@@ -29261,7 +29261,7 @@
    "lines": [
     {
      "id": "ep01_s21_l006",
-     "from": 26877,
+     "from": 25069,
      "durationInFrames": 85,
      "character": "futat",
      "text": "رائع! وأنا سأركبه في البحيرة!",
@@ -29292,7 +29292,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "قبعة القبطان الورقية على قرنه.",
-   "from": 26877,
+   "from": 25069,
    "durationInFrames": 87
   },
   {
@@ -29428,7 +29428,7 @@
    "lines": [
     {
      "id": "ep01_s21_l007",
-     "from": 26964,
+     "from": 25156,
      "durationInFrames": 149,
      "character": "salwan",
      "text": "لا! التجربة في الوعاء فقط. ولا نصنع أبداً قارباً نركبه.",
@@ -29465,7 +29465,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "رمز على الشاشة: وعاء فقط، نفرغه فوراً.",
-   "from": 26964,
+   "from": 25156,
    "durationInFrames": 154
   },
   {
@@ -29489,7 +29489,7 @@
      "at": {
       "line": "ep01_s21_l008",
       "edge": "start",
-      "offset": 26
+      "offset": 23
      },
      "camera": {
       "from": "close",
@@ -29505,7 +29505,7 @@
      "at": {
       "line": "ep01_s21_l008",
       "edge": "start",
-      "offset": 60
+      "offset": 54
      },
      "camera": {
       "from": "medium",
@@ -29538,7 +29538,7 @@
        "at": {
         "line": "ep01_s21_l008",
         "edge": "start",
-        "offset": 60
+        "offset": 54
        },
        "lookAt": "camera"
       }
@@ -29568,7 +29568,7 @@
        "at": {
         "line": "ep01_s21_l008",
         "edge": "start",
-        "offset": 32
+        "offset": 29
        },
        "motion": "shrug",
        "emotion": "scared",
@@ -29606,12 +29606,12 @@
    "lines": [
     {
      "id": "ep01_s21_l008",
-     "from": 27118,
-     "durationInFrames": 167,
+     "from": 25310,
+     "durationInFrames": 150,
      "character": "nuwayr",
      "text": "والصلصال ليس للأكل. ونبعد القطع الصغيرة عن إخوتنا الصغار.",
      "emotion": "neutral",
-     "seconds": 6.92,
+     "seconds": 6.239854,
      "audio": "clean/ep01/ep01_s21_l008.wav",
      "lipsync": "lipsync/ep01/ep01_s21_l008.json"
     }
@@ -29622,7 +29622,7 @@
      "at": {
       "line": "ep01_s21_l008",
       "edge": "start",
-      "offset": 32
+      "offset": 29
      },
      "gain": -6
     }
@@ -29635,7 +29635,7 @@
      "at": {
       "line": "ep01_s21_l008",
       "edge": "start",
-      "offset": 10
+      "offset": 9
      },
      "held": false
     },
@@ -29646,7 +29646,7 @@
      "at": {
       "line": "ep01_s21_l008",
       "edge": "start",
-      "offset": 60
+      "offset": 54
      },
      "held": false
     }
@@ -29659,8 +29659,8 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "فُتات يخفي قطعة الصلصال حين ينظر إليه نوير. رمزان: ليس للأكل، والقطع الصغيرة بعيدة عن الصغار.",
-   "from": 27118,
-   "durationInFrames": 171
+   "from": 25310,
+   "durationInFrames": 154
   },
   {
    "id": "ep01_s21_sh09",
@@ -29758,7 +29758,7 @@
    "lines": [
     {
      "id": "ep01_s21_l009",
-     "from": 27289,
+     "from": 25464,
      "durationInFrames": 94,
      "character": "tala",
      "text": "لماذا طفا القارب، ووزنه لم يتغير؟",
@@ -29797,7 +29797,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "نحو ثانيتين ونصف ليفكر المشاهد، والقارب الطافي أمامه.",
-   "from": 27289,
+   "from": 25464,
    "durationInFrames": 154
   },
   {
@@ -29912,7 +29912,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "يُفرَّغ الوعاء فوراً، والزهرة الخامسة تتفتح.",
-   "from": 27443,
+   "from": 25618,
    "durationInFrames": 30
   },
   {
@@ -29963,19 +29963,19 @@
      "from": {
       "line": "ep01_s22_l001",
       "edge": "start",
-      "offset": 14
+      "offset": 13
      }
     }
    ],
    "lines": [
     {
      "id": "ep01_s22_l001",
-     "from": 27473,
-     "durationInFrames": 66,
+     "from": 25648,
+     "durationInFrames": 63,
      "character": "nuwayr",
      "text": "حصاة جديدة على رف البراهين.",
      "emotion": "happy",
-     "seconds": 2.72,
+     "seconds": 2.615375,
      "audio": "clean/ep01/ep01_s22_l001.wav",
      "lipsync": "lipsync/ep01/ep01_s22_l001.json"
     }
@@ -29986,7 +29986,7 @@
      "at": {
       "line": "ep01_s22_l001",
       "edge": "start",
-      "offset": 14
+      "offset": 13
      },
      "gain": -6
     },
@@ -29995,7 +29995,7 @@
      "at": {
       "line": "ep01_s22_l001",
       "edge": "start",
-      "offset": 40
+      "offset": 38
      },
      "gain": -6
     }
@@ -30009,8 +30009,8 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "المكان السادس الفارغ على رف البراهين.",
-   "from": 27473,
-   "durationInFrames": 71
+   "from": 25648,
+   "durationInFrames": 68
   },
   {
    "id": "ep01_s22_sh02",
@@ -30076,7 +30076,7 @@
    "lines": [
     {
      "id": "ep01_s22_l002",
-     "from": 27544,
+     "from": 25716,
      "durationInFrames": 93,
      "character": "tala",
      "text": "يطفو الثقيل إذا أزاح ماءً يزن مثله.",
@@ -30096,7 +30096,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "آخر ذكر للدرس، بلا زخرفة.",
-   "from": 27544,
+   "from": 25716,
    "durationInFrames": 98
   },
   {
@@ -30193,7 +30193,7 @@
    "lines": [
     {
      "id": "ep01_s22_l003",
-     "from": 27642,
+     "from": 25814,
      "durationInFrames": 133,
      "character": "futat",
      "text": "إعلان مهم! الكراسي تتعب من الجلوس! خذوها إلى السرير!",
@@ -30224,7 +30224,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "البصلة نائمة تحت بطانيتها. الكرسي النائم خلفه رسم ناقص.",
-   "from": 27642,
+   "from": 25814,
    "durationInFrames": 137
   },
   {
@@ -30316,7 +30316,7 @@
    "lines": [
     {
      "id": "ep01_s22_l004",
-     "from": 27779,
+     "from": 25951,
      "durationInFrames": 91,
      "character": "tala",
      "text": "الكرسي لا ينام يا فُتات!",
@@ -30345,7 +30345,7 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 27779,
+   "from": 25951,
    "durationInFrames": 95
   },
   {
@@ -30491,18 +30491,18 @@
    "lines": [
     {
      "id": "ep01_s22_l005",
-     "from": 27874,
-     "durationInFrames": 81,
+     "from": 26046,
+     "durationInFrames": 76,
      "character": "nuwayr",
      "text": "لحظة... ولماذا غطّيتَ البصلة أيضاً؟",
      "emotion": "surprised",
-     "seconds": 3.34,
+     "seconds": 3.142042,
      "audio": "clean/ep01/ep01_s22_l005.wav",
      "lipsync": "lipsync/ep01/ep01_s22_l005.json"
     },
     {
      "id": "ep01_s22_l006",
-     "from": 27963,
+     "from": 26130,
      "durationInFrames": 90,
      "character": "futat",
      "text": "لأنها مساعدتي! وعندها عمل غداً!",
@@ -30532,8 +30532,8 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "همس حنون. يرفع طرف البطانية ليريهم مساعدته، ثم يسوّيه عليها.",
-   "from": 27874,
-   "durationInFrames": 189
+   "from": 26046,
+   "durationInFrames": 184
   },
   {
    "id": "ep01_s22_sh06",
@@ -30639,7 +30639,7 @@
    "lines": [
     {
      "id": "ep01_s22_l007",
-     "from": 28063,
+     "from": 26230,
      "durationInFrames": 98,
      "character": "salwan",
      "text": "سؤال صغير. من ترك هذه البصمات على رغيفي؟",
@@ -30665,7 +30665,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "الوقار نفسه في سؤال المشهد الأول. البصمات الملونة على الرغيف رسم ناقص.",
-   "from": 28063,
+   "from": 26230,
    "durationInFrames": 108
   },
   {
@@ -30826,7 +30826,7 @@
    "lines": [
     {
      "id": "ep01_s22_l008",
-     "from": 28171,
+     "from": 26338,
      "durationInFrames": 77,
      "character": "tala",
      "text": "لستُ أنا! يداي نظيفتان!",
@@ -30856,7 +30856,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "ترفع كفيها، وبصماتها على كل ما خلفها. البصمات تُضاف.",
-   "from": 28171,
+   "from": 26338,
    "durationInFrames": 97
   },
   {
@@ -30931,7 +30931,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "يرتد من الجبل صدى الشارة «متأكدة؟» (تسجيل ناقص)، ثم الأسماء فوق البلدة المسائية.",
-   "from": 28268,
+   "from": 26435,
    "durationInFrames": 240
   }
  ]

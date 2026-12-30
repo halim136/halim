@@ -546,7 +546,7 @@
           {
             "at": {
               "line": "ep01_s01_l004",
-              "offset": 50
+              "offset": 41
             },
             "motion": "think",
             "hold": null
@@ -562,14 +562,14 @@
         "id": "tape_zip",
         "at": {
           "line": "ep01_s01_l004",
-          "offset": 10
+          "offset": 8
         }
       },
       {
         "id": "water_pour",
         "at": {
           "line": "ep01_s01_l004",
-          "offset": 54
+          "offset": 45
         },
         "gain": -8
       }
@@ -901,7 +901,7 @@
           {
             "at": {
               "line": "ep01_s01_l008",
-              "offset": 30
+              "offset": 21
             },
             "motion": "explain",
             "params": {
@@ -916,7 +916,7 @@
             "at": {
               "line": "ep01_s01_l008",
               "edge": "end",
-              "offset": -20
+              "offset": -14
             },
             "motion": "shrug",
             "emotion": "scared"
@@ -933,7 +933,7 @@
           {
             "at": {
               "line": "ep01_s01_l008",
-              "offset": 44
+              "offset": 31
             },
             "emotion": "thinking"
           }
@@ -994,7 +994,7 @@
           {
             "at": {
               "line": "ep01_s01_l010",
-              "offset": 18
+              "offset": 13
             },
             "emotion": "thinking"
           }
@@ -1017,7 +1017,7 @@
         "id": "sad_slide",
         "at": {
           "line": "ep01_s01_l010",
-          "offset": 8
+          "offset": 6
         },
         "gain": -16
       }
@@ -1710,7 +1710,7 @@
           {
             "at": {
               "line": "ep01_s03_l004",
-              "offset": 42
+              "offset": 30
             },
             "lookAt": {
               "x": 0.7,
@@ -1866,14 +1866,14 @@
           {
             "at": {
               "line": "ep01_s03_l006",
-              "offset": 16
+              "offset": 11
             },
             "motion": "explain"
           },
           {
             "at": {
               "line": "ep01_s03_l006",
-              "offset": 50
+              "offset": 35
             },
             "motion": "idle"
           }
@@ -1891,7 +1891,7 @@
             "at": {
               "line": "ep01_s03_l006",
               "edge": "end",
-              "offset": -14
+              "offset": -10
             },
             "emotion": "scared"
           }
@@ -1910,7 +1910,7 @@
             {
               "at": {
                 "line": "ep01_s03_l006",
-                "offset": 24
+                "offset": 17
               },
               "to": 7,
               "frames": 14
@@ -1927,7 +1927,7 @@
         "id": "bread_pat",
         "at": {
           "line": "ep01_s03_l006",
-          "offset": 34
+          "offset": 24
         }
       }
     ]
@@ -2040,7 +2040,7 @@
             {
               "at": {
                 "line": "ep01_s03_l008",
-                "offset": 22
+                "offset": 17
               },
               "to": 8,
               "frames": 14
@@ -2057,7 +2057,7 @@
         "id": "bread_pat",
         "at": {
           "line": "ep01_s03_l008",
-          "offset": 32
+          "offset": 25
         }
       }
     ],
@@ -2407,7 +2407,7 @@
           {
             "at": {
               "line": "ep01_s04_l002",
-              "offset": 56
+              "offset": 47
             },
             "emotion": "scared",
             "motion": "explain",
@@ -2451,7 +2451,7 @@
       {
         "at": {
           "line": "ep01_s04_l004",
-          "offset": 30
+          "offset": 29
         },
         "camera": {
           "from": "close",
@@ -2482,7 +2482,7 @@
           {
             "at": {
               "line": "ep01_s04_l004",
-              "offset": 30
+              "offset": 29
             },
             "flip": false,
             "motion": "point",
@@ -2505,7 +2505,7 @@
         "id": "bread_pat",
         "at": {
           "line": "ep01_s04_l004",
-          "offset": 46
+          "offset": 44
         },
         "gain": -10
       }
@@ -2533,7 +2533,7 @@
       {
         "at": {
           "line": "ep01_s04_l006",
-          "offset": -2
+          "offset": -1
         },
         "camera": {
           "from": "close",
@@ -2711,7 +2711,7 @@
       {
         "at": {
           "line": "ep01_s04_l008",
-          "offset": 58
+          "offset": 43
         },
         "camera": {
           "from": "close",
@@ -2740,7 +2740,7 @@
           {
             "at": {
               "line": "ep01_s04_l008",
-              "offset": 58
+              "offset": 43
             },
             "motion": "scared"
           }
@@ -2813,7 +2813,7 @@
       {
         "at": {
           "line": "ep01_s05_l001",
-          "offset": 104
+          "offset": 73
         },
         "camera": {
           "from": "close",
@@ -2834,7 +2834,7 @@
       {
         "at": {
           "line": "ep01_s05_l001",
-          "offset": 205
+          "offset": 144
         },
         "camera": {
           "from": "medium",
@@ -2866,14 +2866,14 @@
           {
             "at": {
               "line": "ep01_s05_l001",
-              "offset": 60
+              "offset": 42
             },
             "motion": "proud_speech"
           },
           {
             "at": {
               "line": "ep01_s05_l001",
-              "offset": 100
+              "offset": 70
             },
             "motion": "idle",
             "params": {
@@ -2883,7 +2883,7 @@
           {
             "at": {
               "line": "ep01_s05_l001",
-              "offset": 203
+              "offset": 143
             },
             "motion": "proud_speech"
           }
@@ -2932,7 +2932,7 @@
       {
         "at": {
           "line": "ep01_s05_l002",
-          "offset": 60
+          "offset": 53
         },
         "camera": {
           "from": "close",
@@ -2955,7 +2955,7 @@
           {
             "at": {
               "line": "ep01_s05_l002",
-              "offset": 30
+              "offset": 26
             },
             "motion": "lean_in"
           }
@@ -2977,7 +2977,7 @@
           {
             "at": {
               "line": "ep01_s05_l002",
-              "offset": 60
+              "offset": 53
             },
             "motion": "sad_slump"
           }
@@ -3055,7 +3055,7 @@
           {
             "at": {
               "line": "ep01_s05_l003",
-              "offset": 22
+              "offset": 18
             },
             "motion": "explain"
           }
@@ -3095,7 +3095,7 @@
       {
         "at": {
           "line": "ep01_s05_l005",
-          "offset": 74
+          "offset": 64
         },
         "camera": {
           "from": "close",
@@ -3135,7 +3135,7 @@
           {
             "at": {
               "line": "ep01_s05_l005",
-              "offset": 80
+              "offset": 69
             },
             "motion": "sad_slump",
             "lookAt": "camera"
@@ -3242,7 +3242,7 @@
           {
             "at": {
               "line": "ep01_s05_l007",
-              "offset": 14
+              "offset": 11
             },
             "motion": "cover_mouth"
           },
@@ -3250,7 +3250,7 @@
             "at": {
               "line": "ep01_s05_l007",
               "edge": "end",
-              "offset": -10
+              "offset": -8
             },
             "lookAt": "cabin",
             "emotion": "scared"
@@ -3293,7 +3293,7 @@
       {
         "at": {
           "line": "ep01_s05_l008",
-          "offset": 26
+          "offset": 25
         },
         "camera": {
           "from": "close",
@@ -3339,7 +3339,7 @@
         "id": "dock_lap",
         "at": {
           "line": "ep01_s05_l008",
-          "offset": 26
+          "offset": 25
         },
         "gain": -4
       }
@@ -3735,7 +3735,7 @@
           {
             "at": {
               "line": "ep01_s05_l012",
-              "offset": 30
+              "offset": 23
             },
             "motion": "explain",
             "params": {
@@ -3745,7 +3745,7 @@
           {
             "at": {
               "line": "ep01_s05_l012",
-              "offset": 74
+              "offset": 57
             },
             "motion": "lean_in",
             "lookAt": "camera"
@@ -4124,7 +4124,7 @@
             "at": {
               "line": "ep01_s06_l004",
               "edge": "end",
-              "offset": -14
+              "offset": -10
             },
             "lookAt": "tala"
           }
@@ -4144,7 +4144,7 @@
           {
             "at": {
               "line": "ep01_s06_l004",
-              "offset": 44
+              "offset": 32
             },
             "lookAt": "nuwayr"
           },
@@ -4152,7 +4152,7 @@
             "at": {
               "line": "ep01_s06_l004",
               "edge": "end",
-              "offset": -6
+              "offset": -4
             },
             "emotion": "happy",
             "lookAt": "camera"
@@ -4196,7 +4196,7 @@
       "ep01_s06_l004": [
         [
           4,
-          84
+          60
         ]
       ]
     }
@@ -4255,7 +4255,7 @@
         {
           "at": {
             "line": "ep01_s06_l007",
-            "offset": 14
+            "offset": 12
           },
           "to": 5,
           "frames": 56
@@ -4290,7 +4290,7 @@
         "id": "birds",
         "at": {
           "line": "ep01_s06_l007",
-          "offset": 20
+          "offset": 17
         },
         "gain": -4
       }
@@ -4582,7 +4582,7 @@
             "at": {
               "line": "ep01_s06_l011",
               "edge": "end",
-              "offset": -22
+              "offset": -19
             },
             "motion": "gasp",
             "attachments": [],
@@ -4604,14 +4604,14 @@
           {
             "at": {
               "line": "ep01_s06_l011",
-              "offset": 56
+              "offset": 49
             },
             "lookAt": "nuwayr"
           },
           {
             "at": {
               "line": "ep01_s06_l011",
-              "offset": 114
+              "offset": 100
             },
             "emotion": "scared",
             "lookAt": {
@@ -4635,11 +4635,11 @@
       "ep01_s06_l011": [
         [
           4,
-          66
+          58
         ],
         [
           7,
-          127
+          108
         ]
       ]
     }
@@ -5074,7 +5074,7 @@
           {
             "at": {
               "line": "ep01_s07_l001",
-              "offset": 40
+              "offset": 28
             },
             "lookAt": {
               "x": 0.2,
@@ -5084,7 +5084,7 @@
           {
             "at": {
               "line": "ep01_s07_l001",
-              "offset": 72
+              "offset": 51
             },
             "lookAt": "haddar"
           }
@@ -5100,7 +5100,7 @@
           {
             "at": {
               "line": "ep01_s07_l001",
-              "offset": 50
+              "offset": 35
             },
             "lookAt": "tala"
           }
@@ -5117,7 +5117,7 @@
           {
             "at": {
               "line": "ep01_s07_l001",
-              "offset": 22
+              "offset": 15
             },
             "motion": "point",
             "params": {
@@ -5128,7 +5128,7 @@
           {
             "at": {
               "line": "ep01_s07_l001",
-              "offset": 108
+              "offset": 76
             },
             "motion": "idle",
             "lookAt": "camera"
@@ -5144,14 +5144,14 @@
         "id": "vest_click",
         "at": {
           "line": "ep01_s07_l001",
-          "offset": 26
+          "offset": 18
         }
       },
       {
         "id": "vest_click",
         "at": {
           "line": "ep01_s07_l001",
-          "offset": 38
+          "offset": 27
         }
       },
       {
@@ -5313,7 +5313,7 @@
           {
             "at": {
               "line": "ep01_s07_l003",
-              "offset": 44
+              "offset": 36
             },
             "motion": "explain",
             "params": {
@@ -5456,7 +5456,7 @@
           {
             "at": {
               "line": "ep01_s07_l005",
-              "offset": 30
+              "offset": 25
             },
             "lookAt": {
               "x": -0.8,
@@ -5467,7 +5467,7 @@
             "at": {
               "line": "ep01_s07_l005",
               "edge": "end",
-              "offset": -6
+              "offset": -5
             },
             "lookAt": "camera",
             "motion": "shrug"
@@ -5618,7 +5618,7 @@
         "at": {
           "line": "ep01_s07_l007",
           "edge": "end",
-          "offset": -22
+          "offset": -20
         },
         "camera": {
           "from": "two_shot",
@@ -5653,7 +5653,7 @@
             "at": {
               "line": "ep01_s07_l007",
               "edge": "end",
-              "offset": -20
+              "offset": -18
             },
             "emotion": "surprised"
           }
@@ -5676,7 +5676,7 @@
         "id": "tick",
         "at": {
           "line": "ep01_s07_l007",
-          "offset": 10
+          "offset": 9
         },
         "gain": -4
       },
@@ -5684,7 +5684,7 @@
         "id": "tick",
         "at": {
           "line": "ep01_s07_l007",
-          "offset": 26
+          "offset": 24
         },
         "gain": -4
       },
@@ -5692,7 +5692,7 @@
         "id": "tick",
         "at": {
           "line": "ep01_s07_l007",
-          "offset": 42
+          "offset": 38
         },
         "gain": -4
       },
@@ -5701,7 +5701,7 @@
         "at": {
           "line": "ep01_s07_l007",
           "edge": "end",
-          "offset": -8
+          "offset": -7
         }
       }
     ],
@@ -5725,11 +5725,11 @@
       "ep01_s07_l007": [
         [
           4,
-          50
+          45
         ],
         [
           10,
-          129
+          118
         ]
       ]
     }
@@ -5911,7 +5911,7 @@
             "at": {
               "line": "ep01_s07_l009",
               "edge": "end",
-              "offset": -12
+              "offset": -9
             },
             "lookAt": "camera"
           }
@@ -5960,7 +5960,7 @@
         {
           "at": {
             "line": "ep01_s07_l010",
-            "offset": 4
+            "offset": 3
           },
           "to": 0.3,
           "frames": 90
@@ -5979,7 +5979,7 @@
       {
         "at": {
           "line": "ep01_s07_l010",
-          "offset": 38
+          "offset": 33
         },
         "camera": {
           "from": "wide",
@@ -6039,7 +6039,7 @@
         "id": "ferry_horn",
         "at": {
           "line": "ep01_s07_l010",
-          "offset": 6
+          "offset": 5
         },
         "gain": -6
       }
@@ -6587,7 +6587,7 @@
         {
           "at": {
             "line": "ep01_s08_l007",
-            "offset": 56
+            "offset": 45
           },
           "to": 1,
           "frames": 14
@@ -6606,7 +6606,7 @@
       {
         "at": {
           "line": "ep01_s08_l007",
-          "offset": 28
+          "offset": 22
         },
         "camera": {
           "from": "close",
@@ -6643,7 +6643,7 @@
         "id": "sign_flip",
         "at": {
           "line": "ep01_s08_l007",
-          "offset": 56
+          "offset": 45
         }
       }
     ]
@@ -7283,7 +7283,7 @@
           {
             "at": {
               "line": "ep01_s09_l005",
-              "offset": 46
+              "offset": 44
             },
             "motion": "shrug",
             "attachments": []
@@ -7370,7 +7370,7 @@
       {
         "at": {
           "line": "ep01_s09_l006",
-          "offset": 101
+          "offset": 71
         },
         "camera": {
           "from": "close",
@@ -7391,7 +7391,7 @@
       {
         "at": {
           "line": "ep01_s09_l006",
-          "offset": 170
+          "offset": 120
         },
         "camera": {
           "from": "medium",
@@ -7405,7 +7405,7 @@
       {
         "at": {
           "line": "ep01_s09_l006",
-          "offset": 214
+          "offset": 151
         },
         "camera": {
           "from": "close",
@@ -7435,7 +7435,7 @@
           {
             "at": {
               "line": "ep01_s09_l006",
-              "offset": 30
+              "offset": 21
             },
             "lookAt": "haddar"
           }
@@ -7459,7 +7459,7 @@
             "at": {
               "line": "ep01_s09_l006",
               "edge": "end",
-              "offset": -14
+              "offset": -10
             },
             "lookAt": "camera"
           }
@@ -7518,7 +7518,7 @@
       {
         "at": {
           "line": "ep01_s09_l007",
-          "offset": 60
+          "offset": 45
         },
         "camera": {
           "from": "medium",
@@ -7540,7 +7540,7 @@
         "at": {
           "line": "ep01_s09_l007",
           "edge": "end",
-          "offset": -40
+          "offset": -30
         },
         "camera": {
           "from": "close",
@@ -7579,7 +7579,7 @@
             "at": {
               "line": "ep01_s09_l007",
               "edge": "end",
-              "offset": -8
+              "offset": -6
             },
             "asleep": true
           }
@@ -7614,7 +7614,7 @@
         "id": "snore_soft",
         "at": {
           "line": "ep01_s09_l007",
-          "offset": 64
+          "offset": 48
         },
         "gain": -4
       },
@@ -7890,7 +7890,7 @@
           {
             "at": {
               "line": "ep01_s09_l010",
-              "offset": 58
+              "offset": 43
             },
             "emotion": "surprised"
           }
@@ -8097,7 +8097,7 @@
             "at": {
               "line": "ep01_s10_l002",
               "edge": "end",
-              "offset": -20
+              "offset": -15
             },
             "emotion": "surprised",
             "lookAt": "nuwayr"
@@ -8119,14 +8119,14 @@
           {
             "at": {
               "line": "ep01_s10_l002",
-              "offset": 42
+              "offset": 31
             },
             "lookAt": "ferry"
           },
           {
             "at": {
               "line": "ep01_s10_l002",
-              "offset": 88
+              "offset": 64
             },
             "lookAt": {
               "x": -0.3,
@@ -8173,7 +8173,7 @@
       {
         "at": {
           "line": "ep01_s10_l004",
-          "offset": 97
+          "offset": 70
         },
         "camera": {
           "from": "close",
@@ -8194,7 +8194,7 @@
       {
         "at": {
           "line": "ep01_s10_l004",
-          "offset": 134
+          "offset": 96
         },
         "camera": {
           "from": "close",
@@ -8218,7 +8218,7 @@
           {
             "at": {
               "line": "ep01_s10_l004",
-              "offset": 100
+              "offset": 72
             },
             "lookAt": "ferry"
           }
@@ -8236,7 +8236,7 @@
           {
             "at": {
               "line": "ep01_s10_l004",
-              "offset": 74
+              "offset": 53
             },
             "lookAt": "tala"
           }
@@ -8252,7 +8252,7 @@
         "at": {
           "line": "ep01_s10_l004",
           "edge": "end",
-          "offset": -6
+          "offset": -4
         },
         "gain": -8
       }
@@ -8283,7 +8283,7 @@
       {
         "at": {
           "line": "ep01_s10_l006",
-          "offset": -3
+          "offset": -2
         },
         "camera": {
           "from": "close",
@@ -8297,7 +8297,7 @@
       {
         "at": {
           "line": "ep01_s10_l006",
-          "offset": 66
+          "offset": 48
         },
         "camera": {
           "from": "wide",
@@ -8321,14 +8321,14 @@
           {
             "at": {
               "line": "ep01_s10_l006",
-              "offset": 34
+              "offset": 25
             },
             "emotion": "sad"
           },
           {
             "at": {
               "line": "ep01_s10_l006",
-              "offset": 88
+              "offset": 65
             },
             "lookAt": {
               "x": 0.3,
@@ -8352,7 +8352,7 @@
           {
             "at": {
               "line": "ep01_s10_l006",
-              "offset": 30
+              "offset": 22
             },
             "lookAt": "tala"
           }
@@ -8390,7 +8390,7 @@
       {
         "at": {
           "line": "ep01_s10_l008",
-          "offset": -10
+          "offset": -8
         },
         "camera": {
           "from": "close",
@@ -8436,7 +8436,7 @@
           {
             "at": {
               "line": "ep01_s10_l008",
-              "offset": 12
+              "offset": 10
             },
             "lookAt": "tala"
           }
@@ -8452,7 +8452,7 @@
         "id": "tick",
         "at": {
           "line": "ep01_s10_l008",
-          "offset": -8
+          "offset": -7
         }
       },
       {
@@ -8843,7 +8843,7 @@
       {
         "at": {
           "line": "ep01_s10_l013",
-          "offset": 36
+          "offset": 35
         },
         "camera": {
           "from": "two_shot",
@@ -9037,7 +9037,7 @@
           {
             "at": {
               "line": "ep01_s10_l015",
-              "offset": 26
+              "offset": 21
             },
             "hold": "clay_ball",
             "motion": "point",
@@ -9049,7 +9049,7 @@
           {
             "at": {
               "line": "ep01_s10_l015",
-              "offset": 62
+              "offset": 51
             },
             "hold": "workshop_scale",
             "motion": "carry"
@@ -9071,14 +9071,14 @@
         "id": "pop",
         "at": {
           "line": "ep01_s10_l015",
-          "offset": 26
+          "offset": 21
         }
       },
       {
         "id": "pop",
         "at": {
           "line": "ep01_s10_l015",
-          "offset": 62
+          "offset": 51
         }
       }
     ],
@@ -9203,7 +9203,7 @@
       {
         "at": {
           "line": "ep01_s11_l003",
-          "offset": -3
+          "offset": -2
         },
         "camera": {
           "from": "medium",
@@ -9217,7 +9217,7 @@
       {
         "at": {
           "line": "ep01_s11_l003",
-          "offset": 18
+          "offset": 11
         },
         "camera": {
           "from": "close",
@@ -9238,7 +9238,7 @@
           {
             "at": {
               "line": "ep01_s11_l003",
-              "offset": -3
+              "offset": -2
             },
             "motion": "lean_in",
             "lookAt": "workshop_scale"
@@ -9287,7 +9287,7 @@
             {
               "at": {
                 "line": "ep01_s11_l003",
-                "offset": 6
+                "offset": 4
               },
               "to": 50,
               "frames": 18
@@ -9316,7 +9316,7 @@
         "id": "scale_settle",
         "at": {
           "line": "ep01_s11_l003",
-          "offset": 18
+          "offset": 11
         }
       }
     ],
@@ -9463,7 +9463,7 @@
       {
         "at": {
           "line": "ep01_s11_l005",
-          "offset": 26
+          "offset": 23
         },
         "camera": {
           "from": "close",
@@ -9518,7 +9518,7 @@
             {
               "at": {
                 "line": "ep01_s11_l005",
-                "offset": 28
+                "offset": 25
               },
               "to": 10,
               "frames": 14
@@ -9542,7 +9542,7 @@
         "id": "scale_settle",
         "at": {
           "line": "ep01_s11_l005",
-          "offset": 32
+          "offset": 28
         },
         "gain": -4
       }
@@ -9932,7 +9932,7 @@
           {
             "at": {
               "line": "ep01_s11_l010",
-              "offset": 36
+              "offset": 34
             },
             "motion": "idle",
             "emotion": "surprised",
@@ -10154,7 +10154,7 @@
             "at": {
               "line": "ep01_s11_l013",
               "edge": "end",
-              "offset": -8
+              "offset": -7
             },
             "emotion": "surprised",
             "motion": "idle",
@@ -10964,7 +10964,7 @@
       {
         "at": {
           "line": "ep01_s12_l009",
-          "offset": 34
+          "offset": 23
         },
         "camera": {
           "from": "extreme_close",
@@ -10979,7 +10979,7 @@
         "at": {
           "line": "ep01_s12_l009",
           "edge": "end",
-          "offset": -30
+          "offset": -20
         },
         "camera": {
           "from": "close",
@@ -10998,7 +10998,7 @@
           {
             "at": {
               "line": "ep01_s12_l009",
-              "offset": 34
+              "offset": 23
             },
             "hold": null,
             "motion": "idle"
@@ -11014,7 +11014,7 @@
             "at": {
               "line": "ep01_s12_l009",
               "edge": "end",
-              "offset": -26
+              "offset": -18
             },
             "emotion": "surprised"
           }
@@ -11047,7 +11047,7 @@
             {
               "at": {
                 "line": "ep01_s12_l009",
-                "offset": 38
+                "offset": 26
               },
               "to": 3,
               "frames": 0
@@ -11060,7 +11060,7 @@
             {
               "at": {
                 "line": "ep01_s12_l009",
-                "offset": 38
+                "offset": 26
               },
               "to": 50,
               "frames": 16
@@ -11083,7 +11083,7 @@
         "id": "scale_settle",
         "at": {
           "line": "ep01_s12_l009",
-          "offset": 40
+          "offset": 27
         }
       },
       {
@@ -11091,7 +11091,7 @@
         "at": {
           "line": "ep01_s12_l009",
           "edge": "end",
-          "offset": -28
+          "offset": -19
         },
         "gain": -6
       }
@@ -11335,14 +11335,14 @@
           {
             "at": {
               "line": "ep01_s12_l011",
-              "offset": 46
+              "offset": 35
             },
             "lookAt": "water_bowl"
           },
           {
             "at": {
               "line": "ep01_s12_l011",
-              "offset": 96
+              "offset": 74
             },
             "lookAt": "nuwayr"
           }
@@ -11365,14 +11365,14 @@
         "id": "tick",
         "at": {
           "line": "ep01_s12_l011",
-          "offset": 14
+          "offset": 11
         }
       },
       {
         "id": "tick",
         "at": {
           "line": "ep01_s12_l011",
-          "offset": 50
+          "offset": 38
         }
       }
     ],
@@ -11593,7 +11593,7 @@
             {
               "at": {
                 "line": "ep01_s13_l001",
-                "offset": 48
+                "offset": 46
               },
               "to": 2,
               "frames": 0
@@ -11602,7 +11602,7 @@
               "at": {
                 "line": "ep01_s13_l001",
                 "edge": "end",
-                "offset": -46
+                "offset": -44
               },
               "to": 3,
               "frames": 0
@@ -11615,7 +11615,7 @@
             {
               "at": {
                 "line": "ep01_s13_l001",
-                "offset": 48
+                "offset": 46
               },
               "to": 1,
               "frames": 12
@@ -11624,7 +11624,7 @@
               "at": {
                 "line": "ep01_s13_l001",
                 "edge": "end",
-                "offset": -46
+                "offset": -44
               },
               "to": 0,
               "frames": 0
@@ -11633,7 +11633,7 @@
               "at": {
                 "line": "ep01_s13_l001",
                 "edge": "end",
-                "offset": -45
+                "offset": -43
               },
               "to": 1,
               "frames": 14
@@ -11654,7 +11654,7 @@
             {
               "at": {
                 "line": "ep01_s13_l001",
-                "offset": 66
+                "offset": 63
               },
               "to": 2,
               "frames": 10
@@ -11663,7 +11663,7 @@
               "at": {
                 "line": "ep01_s13_l001",
                 "edge": "end",
-                "offset": -20
+                "offset": -19
               },
               "to": 3,
               "frames": 10
@@ -11687,7 +11687,7 @@
         "id": "splash_small",
         "at": {
           "line": "ep01_s13_l001",
-          "offset": 54
+          "offset": 52
         },
         "gain": -4
       },
@@ -11695,7 +11695,7 @@
         "id": "tape_zip",
         "at": {
           "line": "ep01_s13_l001",
-          "offset": 64
+          "offset": 62
         }
       },
       {
@@ -11703,7 +11703,7 @@
         "at": {
           "line": "ep01_s13_l001",
           "edge": "end",
-          "offset": -34
+          "offset": -33
         }
       },
       {
@@ -11711,7 +11711,7 @@
         "at": {
           "line": "ep01_s13_l001",
           "edge": "end",
-          "offset": -20
+          "offset": -19
         }
       }
     ],
@@ -11819,7 +11819,7 @@
       {
         "at": {
           "line": "ep01_s13_l003",
-          "offset": 64
+          "offset": 45
         },
         "camera": {
           "from": "extreme_close",
@@ -11840,7 +11840,7 @@
           {
             "at": {
               "line": "ep01_s13_l003",
-              "offset": 60
+              "offset": 42
             },
             "motion": "explain"
           }
@@ -11854,7 +11854,7 @@
           {
             "at": {
               "line": "ep01_s13_l003",
-              "offset": 30
+              "offset": 21
             },
             "emotion": "surprised"
           }
@@ -11874,7 +11874,7 @@
             {
               "at": {
                 "line": "ep01_s13_l003",
-                "offset": 66
+                "offset": 46
               },
               "to": 0,
               "frames": 16
@@ -11882,7 +11882,7 @@
             {
               "at": {
                 "line": "ep01_s13_l003",
-                "offset": 92
+                "offset": 64
               },
               "to": 1,
               "frames": 24
@@ -11899,14 +11899,14 @@
         "id": "water_drip",
         "at": {
           "line": "ep01_s13_l003",
-          "offset": 72
+          "offset": 50
         }
       },
       {
         "id": "splash_tiny",
         "at": {
           "line": "ep01_s13_l003",
-          "offset": 108
+          "offset": 76
         }
       }
     ],
@@ -12189,7 +12189,7 @@
       {
         "at": {
           "line": "ep01_s13_l007",
-          "offset": 30
+          "offset": 29
         },
         "camera": {
           "from": "extreme_close",
@@ -12492,7 +12492,7 @@
       {
         "at": {
           "line": "ep01_s13_l010",
-          "offset": 46
+          "offset": 38
         },
         "camera": {
           "from": "extreme_close",
@@ -12553,7 +12553,7 @@
             {
               "at": {
                 "line": "ep01_s13_l010",
-                "offset": 50
+                "offset": 41
               },
               "to": 1,
               "frames": 24
@@ -12568,7 +12568,7 @@
         "scale": 0.45,
         "from": {
           "line": "ep01_s13_l010",
-          "offset": 66
+          "offset": 55
         },
         "values": {
           "show": [
@@ -12578,7 +12578,7 @@
             {
               "at": {
                 "line": "ep01_s13_l010",
-                "offset": 70
+                "offset": 58
               },
               "to": 1,
               "frames": 14
@@ -12595,7 +12595,7 @@
         "id": "splash_tiny",
         "at": {
           "line": "ep01_s13_l010",
-          "offset": 66
+          "offset": 55
         }
       }
     ]
@@ -12619,7 +12619,7 @@
       {
         "at": {
           "line": "ep01_s13_l012",
-          "offset": -8
+          "offset": -6
         },
         "camera": {
           "from": "medium",
@@ -12692,7 +12692,7 @@
             "at": {
               "line": "ep01_s13_l012",
               "edge": "end",
-              "offset": -4
+              "offset": -3
             },
             "motion": "sad_slump"
           }
@@ -12715,7 +12715,7 @@
         "id": "tick",
         "at": {
           "line": "ep01_s13_l012",
-          "offset": -6
+          "offset": -4
         }
       },
       {
@@ -12723,7 +12723,7 @@
         "at": {
           "line": "ep01_s13_l012",
           "edge": "end",
-          "offset": -2
+          "offset": -1
         },
         "gain": -4
       }
@@ -12744,7 +12744,7 @@
         {
           "at": {
             "line": "ep01_s13_l013",
-            "offset": 94
+            "offset": 91
           },
           "to": 2,
           "frames": 16
@@ -12763,7 +12763,7 @@
       {
         "at": {
           "line": "ep01_s13_l013",
-          "offset": 94
+          "offset": 91
         },
         "camera": {
           "from": "close",
@@ -12802,7 +12802,7 @@
           {
             "at": {
               "line": "ep01_s13_l013",
-              "offset": 100
+              "offset": 97
             },
             "emotion": "happy"
           }
@@ -12821,7 +12821,7 @@
         "id": "chalk",
         "at": {
           "line": "ep01_s13_l013",
-          "offset": 94
+          "offset": 91
         }
       }
     ],
@@ -13203,7 +13203,7 @@
           {
             "at": {
               "line": "ep01_s14_l001",
-              "offset": 44
+              "offset": 30
             },
             "emotion": "thinking",
             "lookAt": "haddar"
@@ -13223,7 +13223,7 @@
           {
             "at": {
               "line": "ep01_s14_l001",
-              "offset": 34
+              "offset": 24
             },
             "motion": "look_around"
           }
@@ -13453,7 +13453,7 @@
             {
               "at": {
                 "line": "ep01_s14_l004",
-                "offset": 40
+                "offset": 38
               },
               "to": 2,
               "frames": 18
@@ -13479,7 +13479,7 @@
             {
               "at": {
                 "line": "ep01_s14_l004",
-                "offset": 40
+                "offset": 38
               },
               "to": 10,
               "frames": 0
@@ -13496,7 +13496,7 @@
         "id": "box_down",
         "at": {
           "line": "ep01_s14_l004",
-          "offset": 18
+          "offset": 17
         },
         "gain": -6
       },
@@ -13504,7 +13504,7 @@
         "id": "box_down",
         "at": {
           "line": "ep01_s14_l004",
-          "offset": 50
+          "offset": 48
         },
         "gain": -6
       }
@@ -13634,7 +13634,7 @@
         "at": {
           "line": "ep01_s14_l006",
           "edge": "end",
-          "offset": -34
+          "offset": -33
         },
         "camera": {
           "from": "close",
@@ -13673,7 +13673,7 @@
             {
               "at": {
                 "line": "ep01_s14_l006",
-                "offset": 28
+                "offset": 27
               },
               "to": 6,
               "frames": 18
@@ -13700,7 +13700,7 @@
         "id": "box_down",
         "at": {
           "line": "ep01_s14_l006",
-          "offset": 38
+          "offset": 37
         },
         "gain": -6
       }
@@ -13883,7 +13883,7 @@
       {
         "at": {
           "line": "ep01_s14_l010",
-          "offset": 38
+          "offset": 27
         },
         "camera": {
           "from": "extreme_close",
@@ -13898,7 +13898,7 @@
         "at": {
           "line": "ep01_s14_l010",
           "edge": "end",
-          "offset": -22
+          "offset": -16
         },
         "camera": {
           "from": "close",
@@ -13924,7 +13924,7 @@
           {
             "at": {
               "line": "ep01_s14_l010",
-              "offset": 26
+              "offset": 19
             },
             "emotion": "happy"
           }
@@ -13949,7 +13949,7 @@
             {
               "at": {
                 "line": "ep01_s14_l010",
-                "offset": 44
+                "offset": 32
               },
               "to": 1,
               "frames": 34
@@ -13978,7 +13978,7 @@
         "id": "chalk",
         "at": {
           "line": "ep01_s14_l010",
-          "offset": 44
+          "offset": 32
         }
       }
     ]
@@ -14083,7 +14083,7 @@
           {
             "at": {
               "line": "ep01_s15_l002",
-              "offset": 70
+              "offset": 56
             },
             "emotion": "happy"
           }
@@ -14102,7 +14102,7 @@
             "at": {
               "line": "ep01_s15_l002",
               "edge": "end",
-              "offset": -40
+              "offset": -32
             },
             "motion": "explain",
             "params": {
@@ -14368,7 +14368,7 @@
       {
         "at": {
           "line": "ep01_s15_l006",
-          "offset": 24
+          "offset": 21
         },
         "camera": {
           "from": "extreme_close",
@@ -14828,7 +14828,7 @@
           {
             "at": {
               "line": "ep01_s15_l010",
-              "offset": 52
+              "offset": 50
             },
             "emotion": "thinking"
           }
@@ -14883,7 +14883,7 @@
       {
         "at": {
           "line": "ep01_s15_l012",
-          "offset": 102
+          "offset": 80
         },
         "camera": {
           "from": "close",
@@ -14901,7 +14901,7 @@
           {
             "at": {
               "line": "ep01_s15_l012",
-              "offset": 46
+              "offset": 36
             },
             "emotion": "happy"
           }
@@ -15198,7 +15198,7 @@
           {
             "at": {
               "line": "ep01_s16_l001",
-              "offset": 56
+              "offset": 50
             },
             "lookAt": "deck"
           }
@@ -15365,7 +15365,7 @@
             "at": {
               "line": "ep01_s16_l003",
               "edge": "end",
-              "offset": -22
+              "offset": -21
             },
             "motion": "sad_slump"
           }
@@ -16053,7 +16053,7 @@
           {
             "at": {
               "line": "ep01_s16_l010",
-              "offset": 58
+              "offset": 50
             },
             "emotion": "sad",
             "lookAt": {
@@ -16187,7 +16187,7 @@
         "at": {
           "line": "ep01_s16_l012",
           "edge": "end",
-          "offset": -6
+          "offset": -4
         },
         "camera": {
           "from": "wide",
@@ -16201,7 +16201,7 @@
       {
         "at": {
           "line": "ep01_s16_l013",
-          "offset": -2
+          "offset": -1
         },
         "camera": {
           "from": "close",
@@ -16268,7 +16268,7 @@
           {
             "at": {
               "line": "ep01_s16_l013",
-              "offset": -2
+              "offset": -1
             },
             "motion": "point",
             "params": {
@@ -16300,7 +16300,7 @@
         "at": {
           "line": "ep01_s16_l012",
           "edge": "end",
-          "offset": -4
+          "offset": -3
         },
         "gain": -6
       }
@@ -16601,7 +16601,7 @@
       {
         "at": {
           "line": "ep01_s17_l002",
-          "offset": 32
+          "offset": 31
         },
         "camera": {
           "from": "medium",
@@ -16632,7 +16632,7 @@
             "at": {
               "line": "ep01_s17_l002",
               "edge": "end",
-              "offset": -20
+              "offset": -19
             },
             "motion": "laugh"
           }
@@ -16869,7 +16869,7 @@
           {
             "at": {
               "line": "ep01_s17_l004",
-              "offset": 34
+              "offset": 30
             },
             "emotion": "thinking"
           }
@@ -17260,7 +17260,7 @@
           {
             "at": {
               "line": "ep01_s17_l008",
-              "offset": 26
+              "offset": 20
             },
             "size": 2.1
           }
@@ -17275,7 +17275,7 @@
         "id": "baqbaq_shrink",
         "at": {
           "line": "ep01_s17_l008",
-          "offset": 26
+          "offset": 20
         }
       }
     ],
@@ -17307,7 +17307,7 @@
       {
         "at": {
           "line": "ep01_s17_l009",
-          "offset": 30
+          "offset": 28
         },
         "camera": {
           "from": "medium",
@@ -17341,7 +17341,7 @@
           {
             "at": {
               "line": "ep01_s17_l009",
-              "offset": 54
+              "offset": 50
             },
             "motion": "laugh"
           }
@@ -17436,7 +17436,7 @@
           {
             "at": {
               "line": "ep01_s17_l010",
-              "offset": 18
+              "offset": 14
             },
             "emotion": "scared"
           },
@@ -17444,7 +17444,7 @@
             "at": {
               "line": "ep01_s17_l010",
               "edge": "end",
-              "offset": -4
+              "offset": -3
             },
             "motion": "cover_mouth"
           },
@@ -17840,7 +17840,7 @@
           {
             "at": {
               "line": "ep01_s17_l014",
-              "offset": 50
+              "offset": 39
             },
             "emotion": "thinking"
           }
@@ -17905,7 +17905,7 @@
         "at": {
           "line": "ep01_s17_l016",
           "edge": "end",
-          "offset": -46
+          "offset": -39
         },
         "camera": {
           "from": "extreme_close",
@@ -17942,7 +17942,7 @@
           {
             "at": {
               "line": "ep01_s17_l015",
-              "offset": 58
+              "offset": 55
             },
             "lookAt": "nuwayr",
             "emotion": "happy"
@@ -18170,7 +18170,7 @@
         {
           "at": {
             "line": "ep01_s18_l002",
-            "offset": 46
+            "offset": 39
           },
           "to": 0.35,
           "frames": 72
@@ -18183,7 +18183,7 @@
         {
           "at": {
             "line": "ep01_s18_l002",
-            "offset": 50
+            "offset": 42
           },
           "to": 2,
           "frames": 0
@@ -18191,7 +18191,7 @@
         {
           "at": {
             "line": "ep01_s18_l002",
-            "offset": 78
+            "offset": 66
           },
           "to": 4,
           "frames": 0
@@ -18204,7 +18204,7 @@
         {
           "at": {
             "line": "ep01_s18_l002",
-            "offset": 46
+            "offset": 39
           },
           "to": 6,
           "frames": 0
@@ -18212,7 +18212,7 @@
         {
           "at": {
             "line": "ep01_s18_l002",
-            "offset": 74
+            "offset": 62
           },
           "to": 4,
           "frames": 0
@@ -18231,7 +18231,7 @@
       {
         "at": {
           "line": "ep01_s18_l002",
-          "offset": 36
+          "offset": 30
         },
         "camera": {
           "from": "wide",
@@ -18262,7 +18262,7 @@
           {
             "at": {
               "line": "ep01_s18_l002",
-              "offset": 38
+              "offset": 32
             },
             "motion": "explain"
           }
@@ -18281,7 +18281,7 @@
             {
               "at": {
                 "line": "ep01_s18_l002",
-                "offset": 46
+                "offset": 39
               },
               "to": 4,
               "frames": 20
@@ -18289,7 +18289,7 @@
             {
               "at": {
                 "line": "ep01_s18_l002",
-                "offset": 74
+                "offset": 62
               },
               "to": 2,
               "frames": 20
@@ -18317,14 +18317,14 @@
         "id": "box_down",
         "at": {
           "line": "ep01_s18_l002",
-          "offset": 50
+          "offset": 42
         }
       },
       {
         "id": "box_down",
         "at": {
           "line": "ep01_s18_l002",
-          "offset": 72
+          "offset": 61
         }
       }
     ],
@@ -18376,7 +18376,7 @@
       {
         "at": {
           "line": "ep01_s18_l003",
-          "offset": 30
+          "offset": 22
         },
         "camera": {
           "from": "medium",
@@ -18963,7 +18963,7 @@
       {
         "at": {
           "line": "ep01_s18_l008",
-          "offset": 26
+          "offset": 23
         },
         "camera": {
           "from": "extreme_close",
@@ -18978,7 +18978,7 @@
         "at": {
           "line": "ep01_s18_l008",
           "edge": "end",
-          "offset": -36
+          "offset": -32
         },
         "camera": {
           "from": "medium",
@@ -19060,7 +19060,7 @@
       "ep01_s18_l008": [
         [
           5,
-          80
+          72
         ]
       ]
     }
@@ -19365,7 +19365,7 @@
           {
             "at": {
               "line": "ep01_s18_l013",
-              "offset": 60
+              "offset": 44
             },
             "emotion": "happy",
             "motion": "laugh",
@@ -19390,7 +19390,7 @@
             "at": {
               "line": "ep01_s18_l013",
               "edge": "end",
-              "offset": -30
+              "offset": -22
             },
             "lookAt": "tala"
           }
@@ -19406,7 +19406,7 @@
         "at": {
           "line": "ep01_s18_l013",
           "edge": "end",
-          "offset": -8
+          "offset": -6
         },
         "gain": -8
       }
@@ -19736,14 +19736,14 @@
           {
             "at": {
               "line": "ep01_s19_l005",
-              "offset": 10
+              "offset": 9
             },
             "emotion": "neutral"
           },
           {
             "at": {
               "line": "ep01_s19_l005",
-              "offset": 44
+              "offset": 38
             },
             "emotion": "happy"
           }
@@ -20018,7 +20018,7 @@
       "ep01_s19_l007": [
         [
           5,
-          73
+          66
         ]
       ]
     }
@@ -20075,14 +20075,14 @@
           {
             "at": {
               "line": "ep01_s19_l008",
-              "offset": 28
+              "offset": 20
             },
             "emotion": "surprised"
           },
           {
             "at": {
               "line": "ep01_s19_l008",
-              "offset": 92
+              "offset": 66
             },
             "emotion": "happy"
           }
@@ -20253,7 +20253,7 @@
       {
         "at": {
           "line": "ep01_s20_l002",
-          "offset": 26
+          "offset": 25
         },
         "camera": {
           "from": "medium",
@@ -20275,7 +20275,7 @@
           {
             "at": {
               "line": "ep01_s20_l002",
-              "offset": 44
+              "offset": 42
             },
             "motion": "shrug",
             "lookAt": "tala"
@@ -20298,7 +20298,7 @@
         "id": "tick",
         "at": {
           "line": "ep01_s20_l002",
-          "offset": 36
+          "offset": 35
         },
         "gain": -4
       }
@@ -20638,7 +20638,7 @@
         {
           "at": {
             "line": "ep01_s20_l006",
-            "offset": 28
+            "offset": 27
           },
           "to": 5,
           "frames": 36
@@ -20653,7 +20653,7 @@
       {
         "at": {
           "line": "ep01_s20_l006",
-          "offset": 24
+          "offset": 23
         },
         "camera": {
           "from": "close",
@@ -20691,7 +20691,7 @@
         "id": "birds",
         "at": {
           "line": "ep01_s20_l006",
-          "offset": 30
+          "offset": 29
         }
       }
     ],
@@ -21007,7 +21007,7 @@
         "at": {
           "line": "ep01_s21_l003",
           "edge": "end",
-          "offset": -44
+          "offset": -41
         },
         "camera": {
           "from": "extreme_close",
@@ -21038,14 +21038,14 @@
           {
             "at": {
               "line": "ep01_s21_l003",
-              "offset": 44
+              "offset": 41
             },
             "lookAt": "camera"
           },
           {
             "at": {
               "line": "ep01_s21_l003",
-              "offset": 84
+              "offset": 78
             },
             "lookAt": "nuwayr"
           }
@@ -21061,7 +21061,7 @@
           {
             "at": {
               "line": "ep01_s21_l003",
-              "offset": 62
+              "offset": 57
             },
             "emotion": "happy"
           }
@@ -21088,7 +21088,7 @@
               "at": {
                 "line": "ep01_s21_l003",
                 "edge": "end",
-                "offset": -42
+                "offset": -39
               },
               "to": 2,
               "frames": 0
@@ -21102,7 +21102,7 @@
               "at": {
                 "line": "ep01_s21_l003",
                 "edge": "end",
-                "offset": -38
+                "offset": -35
               },
               "to": 1,
               "frames": 20
@@ -21133,7 +21133,7 @@
         "at": {
           "line": "ep01_s21_l003",
           "edge": "end",
-          "offset": -28
+          "offset": -26
         },
         "gain": -4
       },
@@ -21142,7 +21142,7 @@
         "at": {
           "line": "ep01_s21_l003",
           "edge": "end",
-          "offset": -18
+          "offset": -17
         }
       }
     ]
@@ -21310,7 +21310,7 @@
       {
         "at": {
           "line": "ep01_s21_l005",
-          "offset": 22
+          "offset": 20
         },
         "camera": {
           "from": "extreme_close",
@@ -21369,7 +21369,7 @@
             {
               "at": {
                 "line": "ep01_s21_l005",
-                "offset": 26
+                "offset": 24
               },
               "to": 1,
               "frames": 14
@@ -21377,7 +21377,7 @@
             {
               "at": {
                 "line": "ep01_s21_l005",
-                "offset": 48
+                "offset": 44
               },
               "to": 2,
               "frames": 14
@@ -21385,7 +21385,7 @@
             {
               "at": {
                 "line": "ep01_s21_l005",
-                "offset": 70
+                "offset": 65
               },
               "to": 3,
               "frames": 14
@@ -21411,21 +21411,21 @@
         "id": "coin_drop",
         "at": {
           "line": "ep01_s21_l005",
-          "offset": 36
+          "offset": 33
         }
       },
       {
         "id": "coin_drop",
         "at": {
           "line": "ep01_s21_l005",
-          "offset": 58
+          "offset": 54
         }
       },
       {
         "id": "coin_drop",
         "at": {
           "line": "ep01_s21_l005",
-          "offset": 80
+          "offset": 74
         }
       }
     ],
@@ -21684,7 +21684,7 @@
       {
         "at": {
           "line": "ep01_s21_l008",
-          "offset": 26
+          "offset": 23
         },
         "camera": {
           "from": "close",
@@ -21698,7 +21698,7 @@
       {
         "at": {
           "line": "ep01_s21_l008",
-          "offset": 60
+          "offset": 54
         },
         "camera": {
           "from": "medium",
@@ -21725,7 +21725,7 @@
           {
             "at": {
               "line": "ep01_s21_l008",
-              "offset": 60
+              "offset": 54
             },
             "lookAt": "camera"
           }
@@ -21749,7 +21749,7 @@
           {
             "at": {
               "line": "ep01_s21_l008",
-              "offset": 32
+              "offset": 29
             },
             "hold": null,
             "emotion": "scared",
@@ -21792,7 +21792,7 @@
         "id": "pop",
         "at": {
           "line": "ep01_s21_l008",
-          "offset": 32
+          "offset": 29
         },
         "gain": -6
       }
@@ -21805,7 +21805,7 @@
         "text": "ليس للأكل",
         "at": {
           "line": "ep01_s21_l008",
-          "offset": 10
+          "offset": 9
         }
       },
       {
@@ -21814,7 +21814,7 @@
         "text": "بعيداً عن إخوتنا الصغار",
         "at": {
           "line": "ep01_s21_l008",
-          "offset": 60
+          "offset": 54
         }
       }
     ]
@@ -22060,7 +22060,7 @@
         "y": 738,
         "from": {
           "line": "ep01_s22_l001",
-          "offset": 14
+          "offset": 13
         }
       }
     ],
@@ -22072,7 +22072,7 @@
         "id": "baqbaq_pebble",
         "at": {
           "line": "ep01_s22_l001",
-          "offset": 14
+          "offset": 13
         },
         "gain": -6
       },
@@ -22080,7 +22080,7 @@
         "id": "tape_zip",
         "at": {
           "line": "ep01_s22_l001",
-          "offset": 40
+          "offset": 38
         },
         "gain": -6
       }
