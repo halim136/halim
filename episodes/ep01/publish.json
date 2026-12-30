@@ -198,5 +198,17 @@
     "officialPagesOpened": false,
     "reason": "getaddrinfo ENOTFOUND support.google.com",
     "basis": "نتائج WebSearch، مصدر ثانوي"
+  },
+  "youtube": {
+    "videoId": "A8gDfQfVRJ8",
+    "url": "https://www.youtube.com/watch?v=A8gDfQfVRJ8",
+    "uploadedAt": "2026-12-30",
+    "privacyStatus": "private",
+    "via": "vidIQ",
+    "pendingInStudio": [
+      "madeForKids",
+      "aiDisclosure",
+      "thumbnail"
+    ]
   }
 }
