@@ -171,7 +171,14 @@
       "title": "القطعة نفسها: تغرق أم تطفو؟",
       "description": "التجربة مع بالغ دائماً، والصلصال ليس للأكل.\nمن الحلقة 1 «العبّارة العنيدة»، وادي الوهاميش.\nالأصوات مولّدة بالذكاء الاصطناعي (VoxCPM2 من OpenBMB). الخط: Baloo Bhaijaan 2 (OFL 1.1).",
       "privacyStatus": "private",
-      "madeForKids": true
+      "madeForKids": true,
+      "youtube": {
+        "videoId": "2yomBxGnFFI",
+        "url": "https://www.youtube.com/watch?v=2yomBxGnFFI",
+        "uploadedAt": "2026-12-30",
+        "privacyStatus": "private",
+        "via": "vidIQ"
+      }
     },
     {
       "file": "out/ep01/publish/short-2.mp4",
