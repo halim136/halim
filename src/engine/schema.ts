@@ -32,6 +32,8 @@ export const scriptLine = z.strictObject({
   /** ضبط توليد الصوت لهذه الجملة (scripts/tts.py). لا أثر له في المحرّك. */
   tts_seed: z.number().int().optional(),
   tts_style: z.string().optional(),
+  /** ديسيبل يضيفه المازج لهذه الجملة وحدها حين يكون تسجيلها خافتاً. */
+  gain: z.number().min(-12).max(8).optional(),
 });
 export type ScriptLine = z.infer<typeof scriptLine>;
 export const scriptSchema = z.array(scriptLine).min(1);

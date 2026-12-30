@@ -19,10 +19,11 @@ export const Character: FC<{c: CharacterFrame; frame: number; shadow?: boolean}>
   const worldScale = CHARACTERS[c.id].worldScale * c.size;
   const refs: AttachmentRef[] = [...c.attachments, ...(c.hold ? [{slot: 'handR' as const, prop: c.hold}] : [])];
   const attachments: Attachment[] = refs.map((r) => {
-    const P = propOf(r.prop).Component;
+    const {Component: P, readable} = propOf(r.prop);
+    const s = (r.scale ?? 1) / worldScale;
     return {
       slot: r.slot, upright: r.upright ?? true,
-      node: <g transform={`rotate(${r.tilt ?? (r.slot === 'horn' ? -16 : 0)}) scale(${(r.scale ?? 1) / worldScale})`}><P frame={frame} secondary={Math.max(-28, Math.min(28, c.sway * 2.4 * (r.slot === 'horn' ? 1 : 0.5)))} /></g>,
+      node: <g transform={`rotate(${r.tilt ?? (r.slot === 'horn' ? -16 : 0)}) scale(${readable && c.flip ? -s : s} ${s})`}><P frame={frame} secondary={Math.max(-28, Math.min(28, c.sway * 2.4 * (r.slot === 'horn' ? 1 : 0.5)))} /></g>,
     };
   });
   const air = Math.max(0, -(c.pose.rootY ?? 0)) / CHARACTERS[c.id].height;

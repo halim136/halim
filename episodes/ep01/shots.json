@@ -14,14 +14,14 @@
       "to": "close",
       "move": "push_in",
       "focus": {
-        "x": 390,
-        "y": 895,
-        "h": 450
+        "x": 400,
+        "y": 955,
+        "h": 520
       },
       "toFocus": {
-        "x": 390,
-        "y": 900,
-        "h": 410
+        "x": 395,
+        "y": 965,
+        "h": 480
       }
     },
     "cuts": [
@@ -955,7 +955,7 @@
     "scene": 1,
     "background": "radio_studio",
     "padFrames": 10,
-    "music": "playful",
+    "music": null,
     "camera": {
       "from": "two_shot",
       "focus": {
@@ -1019,7 +1019,7 @@
           "line": "ep01_s01_l010",
           "offset": 8
         },
-        "gain": -8
+        "gain": -16
       }
     ]
   },
@@ -5160,7 +5160,22 @@
         "gain": -8
       }
     ],
-    "note": "السترات مقفلة والبوابة مغلقة والقبطان أمامها."
+    "note": "السترات مقفلة والبوابة مغلقة والقبطان أمامها.",
+    "props": [
+      {
+        "id": "crate_stack",
+        "x": 0.774,
+        "y": 1290,
+        "plane": "back"
+      },
+      {
+        "id": "horn_new",
+        "x": 0.93,
+        "values": {
+          "tag": 1
+        }
+      }
+    ]
   },
   {
     "id": "ep01_s07_sh02",
@@ -5242,6 +5257,21 @@
         "at": 4,
         "gain": -6
       }
+    ],
+    "props": [
+      {
+        "id": "crate_stack",
+        "x": 0.774,
+        "y": 1290,
+        "plane": "back"
+      },
+      {
+        "id": "horn_new",
+        "x": 0.93,
+        "values": {
+          "tag": 1
+        }
+      }
     ]
   },
   {
@@ -5299,6 +5329,21 @@
     ],
     "lines": [
       "ep01_s07_l003"
+    ],
+    "props": [
+      {
+        "id": "crate_stack",
+        "x": 0.774,
+        "y": 1290,
+        "plane": "back"
+      },
+      {
+        "id": "horn_new",
+        "x": 0.93,
+        "values": {
+          "tag": 1
+        }
+      }
     ]
   },
   {
@@ -5356,6 +5401,21 @@
         "id": "scale_settle",
         "at": 6,
         "gain": -4
+      }
+    ],
+    "props": [
+      {
+        "id": "crate_stack",
+        "x": 0.774,
+        "y": 1290,
+        "plane": "back"
+      },
+      {
+        "id": "horn_new",
+        "x": 0.93,
+        "values": {
+          "tag": 1
+        }
       }
     ]
   },
@@ -5418,7 +5478,22 @@
     "lines": [
       "ep01_s07_l005"
     ],
-    "note": "ينظر إلى العبّارة، ثم إلى البصلة، ثم إلينا."
+    "note": "ينظر إلى العبّارة، ثم إلى البصلة، ثم إلينا.",
+    "props": [
+      {
+        "id": "crate_stack",
+        "x": 0.774,
+        "y": 1290,
+        "plane": "back"
+      },
+      {
+        "id": "horn_new",
+        "x": 0.93,
+        "values": {
+          "tag": 1
+        }
+      }
+    ]
   },
   {
     "id": "ep01_s07_sh06",
@@ -5493,6 +5568,21 @@
     ],
     "lines": [
       "ep01_s07_l006"
+    ],
+    "props": [
+      {
+        "id": "crate_stack",
+        "x": 0.774,
+        "y": 1290,
+        "plane": "back"
+      },
+      {
+        "id": "horn_new",
+        "x": 0.93,
+        "values": {
+          "tag": 1
+        }
+      }
     ]
   },
   {
@@ -5616,6 +5706,21 @@
       }
     ],
     "note": "القطع إلى تالة قبيل «ورحلتين» ليظهر أثرها على وجهها.",
+    "props": [
+      {
+        "id": "crate_stack",
+        "x": 0.774,
+        "y": 1290,
+        "plane": "back"
+      },
+      {
+        "id": "horn_new",
+        "x": 0.93,
+        "values": {
+          "tag": 1
+        }
+      }
+    ],
     "captionBreaks": {
       "ep01_s07_l007": [
         [
@@ -5702,10 +5807,23 @@
     ],
     "props": [
       {
+        "id": "crate_stack",
+        "x": 0.774,
+        "y": 1290,
+        "plane": "back"
+      },
+      {
         "id": "crate",
         "anchor": "flour_cart",
         "dx": -305,
         "y": 1530
+      },
+      {
+        "id": "horn_new",
+        "x": 0.93,
+        "values": {
+          "tag": 1
+        }
       }
     ],
     "lines": [
@@ -5803,7 +5921,22 @@
     "lines": [
       "ep01_s07_l009"
     ],
-    "note": "القبطان يرفع كتابه، والجميع يلوّح للبصلة وراءه."
+    "note": "القبطان يرفع كتابه، والجميع يلوّح للبصلة وراءه.",
+    "props": [
+      {
+        "id": "crate_stack",
+        "x": 0.774,
+        "y": 1290,
+        "plane": "back"
+      },
+      {
+        "id": "horn_new",
+        "x": 0.93,
+        "values": {
+          "tag": 1
+        }
+      }
+    ]
   },
   {
     "id": "ep01_s07_sh10",
@@ -5911,7 +6044,22 @@
         "gain": -6
       }
     ],
-    "note": "القبطان في المقصورة قبل الحركة، والطفلان وسلوان خلف البوابة المغلقة."
+    "note": "القبطان في المقصورة قبل الحركة، والطفلان وسلوان خلف البوابة المغلقة.",
+    "props": [
+      {
+        "id": "crate_stack",
+        "x": 0.774,
+        "y": 1290,
+        "plane": "back"
+      },
+      {
+        "id": "horn_new",
+        "x": 0.93,
+        "values": {
+          "tag": 1
+        }
+      }
+    ]
   },
   {
     "id": "ep01_s07_sh11",
@@ -5964,7 +6112,22 @@
         "gain": -10
       }
     ],
-    "note": "عبور ملحمي بطيء من أجل بصلة واحدة."
+    "note": "عبور ملحمي بطيء من أجل بصلة واحدة.",
+    "props": [
+      {
+        "id": "crate_stack",
+        "x": 0.774,
+        "y": 1290,
+        "plane": "back"
+      },
+      {
+        "id": "horn_new",
+        "x": 0.93,
+        "values": {
+          "tag": 1
+        }
+      }
+    ]
   },
   {
     "id": "ep01_s08_sh01",
@@ -6821,6 +6984,12 @@
     ],
     "props": [
       {
+        "id": "crate_stack",
+        "x": 0.774,
+        "y": 1290,
+        "plane": "back"
+      },
+      {
         "id": "flour_cart",
         "anchor": "flour_cart",
         "scale": 0.64,
@@ -6836,6 +7005,13 @@
               "frames": 56
             }
           ]
+        }
+      },
+      {
+        "id": "horn_new",
+        "x": 0.93,
+        "values": {
+          "tag": 1
         }
       }
     ],
@@ -6952,9 +7128,22 @@
     ],
     "props": [
       {
+        "id": "crate_stack",
+        "x": 0.774,
+        "y": 1290,
+        "plane": "back"
+      },
+      {
         "id": "flour_cart",
         "anchor": "flour_cart",
         "scale": 0.64
+      },
+      {
+        "id": "horn_new",
+        "x": 0.93,
+        "values": {
+          "tag": 1
+        }
       }
     ],
     "lines": [
@@ -7016,9 +7205,22 @@
     ],
     "props": [
       {
+        "id": "crate_stack",
+        "x": 0.774,
+        "y": 1290,
+        "plane": "back"
+      },
+      {
         "id": "flour_cart",
         "anchor": "flour_cart",
         "scale": 0.64
+      },
+      {
+        "id": "horn_new",
+        "x": 0.93,
+        "values": {
+          "tag": 1
+        }
       }
     ],
     "lines": [
@@ -7108,9 +7310,22 @@
     ],
     "props": [
       {
+        "id": "crate_stack",
+        "x": 0.774,
+        "y": 1290,
+        "plane": "back"
+      },
+      {
         "id": "flour_cart",
         "anchor": "flour_cart",
         "scale": 0.64
+      },
+      {
+        "id": "horn_new",
+        "x": 0.93,
+        "values": {
+          "tag": 1
+        }
       }
     ],
     "lines": [
@@ -7260,6 +7475,21 @@
         "at": 0,
         "gain": -4
       }
+    ],
+    "props": [
+      {
+        "id": "crate_stack",
+        "x": 0.774,
+        "y": 1290,
+        "plane": "back"
+      },
+      {
+        "id": "horn_new",
+        "x": 0.93,
+        "values": {
+          "tag": 1
+        }
+      }
     ]
   },
   {
@@ -7397,7 +7627,22 @@
         }
       }
     ],
-    "note": "البلدة نامت واقفة، والقبطان آخرهم. سلوان مستيقظة قرب البوابة المغلقة."
+    "note": "البلدة نامت واقفة، والقبطان آخرهم. سلوان مستيقظة قرب البوابة المغلقة.",
+    "props": [
+      {
+        "id": "crate_stack",
+        "x": 0.774,
+        "y": 1290,
+        "plane": "back"
+      },
+      {
+        "id": "horn_new",
+        "x": 0.93,
+        "values": {
+          "tag": 1
+        }
+      }
+    ]
   },
   {
     "id": "ep01_s09_sh07",
@@ -7477,10 +7722,23 @@
     ],
     "props": [
       {
+        "id": "crate_stack",
+        "x": 0.774,
+        "y": 1290,
+        "plane": "back"
+      },
+      {
         "id": "crate",
         "anchor": "flour_cart",
         "dx": -305,
         "y": 1530
+      },
+      {
+        "id": "horn_new",
+        "x": 0.93,
+        "values": {
+          "tag": 1
+        }
       }
     ],
     "lines": [
@@ -7565,10 +7823,23 @@
     ],
     "props": [
       {
+        "id": "crate_stack",
+        "x": 0.774,
+        "y": 1290,
+        "plane": "back"
+      },
+      {
         "id": "captain_book",
         "anchor": "flour_cart",
         "dx": -280,
         "y": 1462
+      },
+      {
+        "id": "horn_new",
+        "x": 0.93,
+        "values": {
+          "tag": 1
+        }
       }
     ],
     "lines": [
@@ -7657,7 +7928,22 @@
     "lines": [
       "ep01_s09_l010"
     ],
-    "note": "وقفة بعد الجملة: هذا هو السؤال الصحيح."
+    "note": "وقفة بعد الجملة: هذا هو السؤال الصحيح.",
+    "props": [
+      {
+        "id": "crate_stack",
+        "x": 0.774,
+        "y": 1290,
+        "plane": "back"
+      },
+      {
+        "id": "horn_new",
+        "x": 0.93,
+        "values": {
+          "tag": 1
+        }
+      }
+    ]
   },
   {
     "id": "ep01_s10_sh01",
@@ -9422,7 +9708,8 @@
             {
               "at": {
                 "line": "ep01_s11_l007",
-                "offset": 8
+                "edge": "end",
+                "offset": 0
               },
               "to": 5,
               "frames": 0
@@ -11621,7 +11908,7 @@
     "id": "ep01_s13_sh04",
     "scene": 13,
     "background": "workshop",
-    "music": "playful",
+    "music": null,
     "padFrames": 6,
     "camera": {
       "from": "medium",
@@ -11693,7 +11980,8 @@
     "sfx": [
       {
         "id": "book_thud",
-        "at": 2
+        "at": 2,
+        "gain": -8
       },
       {
         "id": "boing",
@@ -19114,6 +19402,14 @@
         },
         "gain": -8
       }
+    ],
+    "props": [
+      {
+        "id": "horn_new",
+        "values": {
+          "tag": 1
+        }
+      }
     ]
   },
   {
@@ -21816,6 +22112,11 @@
       }
     ],
     "props": [
+      {
+        "id": "pebble_boat",
+        "x": 0.866,
+        "y": 738
+      },
       "papers",
       {
         "id": "flower_pot",
@@ -21840,42 +22141,19 @@
     "padFrames": 4,
     "camera": {
       "from": "close",
+      "to": "close",
+      "move": "push_in",
       "focus": {
-        "x": 1340,
-        "y": 840,
-        "h": 560
+        "x": 1600,
+        "y": 1000,
+        "h": 460
+      },
+      "toFocus": {
+        "x": 1620,
+        "y": 1005,
+        "h": 390
       }
     },
-    "cuts": [
-      {
-        "at": {
-          "line": "ep01_s22_l003",
-          "offset": 32
-        },
-        "camera": {
-          "from": "medium",
-          "focus": {
-            "x": 1570,
-            "y": 790,
-            "h": 900
-          }
-        }
-      },
-      {
-        "at": {
-          "line": "ep01_s22_l003",
-          "offset": 80
-        },
-        "camera": {
-          "from": "close",
-          "focus": {
-            "x": 1620,
-            "y": 1000,
-            "h": 400
-          }
-        }
-      }
-    ],
     "characters": [
       {
         "id": "nuwayr",
@@ -21903,6 +22181,11 @@
       }
     ],
     "props": [
+      {
+        "id": "pebble_boat",
+        "x": 0.866,
+        "y": 738
+      },
       {
         "id": "chair_blanket"
       },
@@ -21983,6 +22266,11 @@
       }
     ],
     "props": [
+      {
+        "id": "pebble_boat",
+        "x": 0.866,
+        "y": 738
+      },
       {
         "id": "chair_blanket"
       },
@@ -22103,6 +22391,11 @@
     ],
     "props": [
       {
+        "id": "pebble_boat",
+        "x": 0.866,
+        "y": 738
+      },
+      {
         "id": "chair_blanket"
       },
       {
@@ -22195,9 +22488,25 @@
     ],
     "props": [
       {
+        "id": "chair_blanket"
+      },
+      {
+        "id": "pebble_boat",
+        "x": 0.866,
+        "y": 738
+      },
+      {
+        "id": "flower_pot",
+        "anchor": "tea_glass_desk",
+        "dx": -120,
+        "values": {
+          "flowers": 5
+        }
+      },
+      {
         "id": "bread_prints",
         "anchor": "tea_glass_desk",
-        "dx": -100
+        "dx": -70
       },
       {
         "id": "hand_prints",
@@ -22318,6 +22627,22 @@
       }
     ],
     "props": [
+      {
+        "id": "chair_blanket"
+      },
+      {
+        "id": "pebble_boat",
+        "x": 0.866,
+        "y": 738
+      },
+      {
+        "id": "flower_pot",
+        "anchor": "tea_glass_desk",
+        "dx": -120,
+        "values": {
+          "flowers": 5
+        }
+      },
       "papers",
       {
         "id": "onion_blanket",
@@ -22330,7 +22655,7 @@
       {
         "id": "bread_prints",
         "anchor": "tea_glass_desk",
-        "dx": -100
+        "dx": -70
       },
       {
         "id": "hand_prints",

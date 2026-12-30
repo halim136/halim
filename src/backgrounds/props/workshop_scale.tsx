@@ -52,4 +52,4 @@ const CONTENT: ScaleContent[] = ['none', 'ball', 'boat', 'helmet', 'small_ball',
 const Default: FC<{frame: number; secondary?: number; values?: Record<string, number>}> = ({frame, values: v = {}}) => (
   <WorkshopScale frame={frame} content={CONTENT[Math.round(v.content ?? 0)] ?? 'none'} grams={v.grams} label={(v.label ?? 1) > 0.5} />
 );
-export const workshopScale: PropDef = {id: 'workshop_scale', Component: Default};
+export const workshopScale: PropDef = {id: 'workshop_scale', Component: Default, readable: true};

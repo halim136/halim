@@ -1,5 +1,5 @@
 [
-{"id": "ep01_s01_sh01", "scene": 1, "background": "radio_studio", "flags": {"on_air": false}, "leadFrames": 6, "padFrames": 34, "music": "playful", "camera": {"from": "close", "to": "close", "move": "push_in", "focus": {"x": 390, "y": 895, "h": 450}, "toFocus": {"x": 390, "y": 900, "h": 410}}, "cuts": [{"at": {"line": "ep01_s01_l001", "offset": 56}, "camera": {"from": "medium", "to": "medium", "move": "push_in", "focus": {"x": 800, "y": 800, "h": 900}, "toFocus": {"x": 711, "y": 750, "h": 800}}}], "characters": [{"id": "tala", "x": 0.08, "plane": "back", "motion": "point", "params": {"aim": 26, "hand": "R"}, "warm": 20, "hold": "brass_key", "emotion": "thinking", "lookAt": {"x": 0.6, "y": 0.6}, "beats": [{"at": {"line": "ep01_s01_l001", "edge": "end", "offset": 2}, "hold": null, "emotion": "surprised"}]}, {"id": "salwan", "x": 0.235, "plane": "back", "flip": true, "emotion": "neutral", "lookAt": "futat", "beats": [{"at": {"line": "ep01_s01_l001", "offset": 98}, "lookAt": {"x": -0.7, "y": 0.5}}]}, {"id": "nuwayr", "anchor": "nuwayr_desk", "flip": true, "emotion": "neutral", "lookAt": "futat", "beats": [{"at": {"line": "ep01_s01_l001", "offset": 90}, "emotion": "thinking", "lookAt": "tala"}, {"at": {"line": "ep01_s01_l001", "edge": "end", "offset": 14}, "emotion": "surprised"}]}, {"id": "futat", "anchor": "futat_desk", "dx": -1064, "emotion": "angry", "motion": "proud_speech", "params": {"intensity": 1.3}, "lookAt": {"x": 0.7, "y": -0.6}, "beats": [{"at": {"line": "ep01_s01_l001", "edge": "end", "offset": 4}, "motion": "lean_in", "lookAt": {"x": 0.9, "y": 0.1}}]}], "props": [{"id": "test_table", "x": 0.15, "y": 1490}, {"id": "flower_pot", "x": 0.275, "y": 1092, "values": {"flowers": 0}}, {"id": "water_bowl", "x": 0.16, "y": 1092, "values": {"content": [{"to": 0}, {"at": {"line": "ep01_s01_l001", "edge": "end", "offset": 2}, "to": 1, "frames": 0}], "drop": [{"to": 0}, {"at": {"line": "ep01_s01_l001", "edge": "end", "offset": 2}, "to": 1, "frames": 18}], "ripple": [{"to": 0}, {"at": {"line": "ep01_s01_l001", "edge": "end", "offset": 10}, "to": 1, "frames": 4}]}}], "lines": ["ep01_s01_l001"], "sfx": [{"id": "splash_small", "at": {"line": "ep01_s01_l001", "edge": "end", "offset": 9}}, {"id": "bottom_tap", "at": {"line": "ep01_s01_l001", "edge": "end", "offset": 19}}], "note": "المفتاح في يد تالة فوق الوعاء، تفلته بعد الخطبة فيغرق. الوعاء على طاولة منفصلة بعيدة عن الأجهزة، وسلوان بجانبه."},
+{"id": "ep01_s01_sh01", "scene": 1, "background": "radio_studio", "flags": {"on_air": false}, "leadFrames": 6, "padFrames": 34, "music": "playful", "camera": {"from": "close", "to": "close", "move": "push_in", "focus": {"x": 400, "y": 955, "h": 520}, "toFocus": {"x": 395, "y": 965, "h": 480}}, "cuts": [{"at": {"line": "ep01_s01_l001", "offset": 56}, "camera": {"from": "medium", "to": "medium", "move": "push_in", "focus": {"x": 800, "y": 800, "h": 900}, "toFocus": {"x": 711, "y": 750, "h": 800}}}], "characters": [{"id": "tala", "x": 0.08, "plane": "back", "motion": "point", "params": {"aim": 26, "hand": "R"}, "warm": 20, "hold": "brass_key", "emotion": "thinking", "lookAt": {"x": 0.6, "y": 0.6}, "beats": [{"at": {"line": "ep01_s01_l001", "edge": "end", "offset": 2}, "hold": null, "emotion": "surprised"}]}, {"id": "salwan", "x": 0.235, "plane": "back", "flip": true, "emotion": "neutral", "lookAt": "futat", "beats": [{"at": {"line": "ep01_s01_l001", "offset": 98}, "lookAt": {"x": -0.7, "y": 0.5}}]}, {"id": "nuwayr", "anchor": "nuwayr_desk", "flip": true, "emotion": "neutral", "lookAt": "futat", "beats": [{"at": {"line": "ep01_s01_l001", "offset": 90}, "emotion": "thinking", "lookAt": "tala"}, {"at": {"line": "ep01_s01_l001", "edge": "end", "offset": 14}, "emotion": "surprised"}]}, {"id": "futat", "anchor": "futat_desk", "dx": -1064, "emotion": "angry", "motion": "proud_speech", "params": {"intensity": 1.3}, "lookAt": {"x": 0.7, "y": -0.6}, "beats": [{"at": {"line": "ep01_s01_l001", "edge": "end", "offset": 4}, "motion": "lean_in", "lookAt": {"x": 0.9, "y": 0.1}}]}], "props": [{"id": "test_table", "x": 0.15, "y": 1490}, {"id": "flower_pot", "x": 0.275, "y": 1092, "values": {"flowers": 0}}, {"id": "water_bowl", "x": 0.16, "y": 1092, "values": {"content": [{"to": 0}, {"at": {"line": "ep01_s01_l001", "edge": "end", "offset": 2}, "to": 1, "frames": 0}], "drop": [{"to": 0}, {"at": {"line": "ep01_s01_l001", "edge": "end", "offset": 2}, "to": 1, "frames": 18}], "ripple": [{"to": 0}, {"at": {"line": "ep01_s01_l001", "edge": "end", "offset": 10}, "to": 1, "frames": 4}]}}], "lines": ["ep01_s01_l001"], "sfx": [{"id": "splash_small", "at": {"line": "ep01_s01_l001", "edge": "end", "offset": 9}}, {"id": "bottom_tap", "at": {"line": "ep01_s01_l001", "edge": "end", "offset": 19}}], "note": "المفتاح في يد تالة فوق الوعاء، تفلته بعد الخطبة فيغرق. الوعاء على طاولة منفصلة بعيدة عن الأجهزة، وسلوان بجانبه."},
 
 {"id":"ep01_s01_sh02","scene":1,"background":"radio_studio","flags":{"on_air":false},"leadFrames":8,"padFrames":6,"music":"playful",
  "camera":{"from":"close","to":"close","move":"push_in","focus":{"x":400,"y":985,"h":350},"toFocus":{"x":390,"y":990,"h":310}},
@@ -78,15 +78,7 @@
  ],
  "lines":["ep01_s01_l008"]},
 
-{"id":"ep01_s01_sh10","scene":1,"background":"radio_studio","padFrames":10,"music":"playful",
- "camera":{"from":"two_shot","focus":{"x":1370,"y":820,"h":850}},
- "characters":[
-  {"id":"nuwayr","anchor":"nuwayr_desk","emotion":"scared","beats":[{"at":{"line":"ep01_s01_l010"},"motion":"sad_slump","emotion":"sad","lookAt":{"x":-0.3,"y":0.8}}]},
-  {"id":"tala","anchor":"tala_mic","dx":80,"flip":true,"emotion":"neutral","lookAt":"nuwayr","beats":[{"at":{"line":"ep01_s01_l010","offset":18},"emotion":"thinking"}]},
-  {"id":"futat","anchor":"futat_desk","flip":true,"emotion":"thinking","lookAt":"nuwayr"}
- ],
- "lines":["ep01_s01_l009","ep01_s01_l010"],
- "sfx":[{"id":"sad_slide","at":{"line":"ep01_s01_l010","offset":8},"gain":-8}]},
+{"id": "ep01_s01_sh10", "scene": 1, "background": "radio_studio", "padFrames": 10, "music": null, "camera": {"from": "two_shot", "focus": {"x": 1370, "y": 820, "h": 850}}, "characters": [{"id": "nuwayr", "anchor": "nuwayr_desk", "emotion": "scared", "beats": [{"at": {"line": "ep01_s01_l010"}, "motion": "sad_slump", "emotion": "sad", "lookAt": {"x": -0.3, "y": 0.8}}]}, {"id": "tala", "anchor": "tala_mic", "dx": 80, "flip": true, "emotion": "neutral", "lookAt": "nuwayr", "beats": [{"at": {"line": "ep01_s01_l010", "offset": 18}, "emotion": "thinking"}]}, {"id": "futat", "anchor": "futat_desk", "flip": true, "emotion": "thinking", "lookAt": "nuwayr"}], "lines": ["ep01_s01_l009", "ep01_s01_l010"], "sfx": [{"id": "sad_slide", "at": {"line": "ep01_s01_l010", "offset": 8}, "gain": -16}]},
 
 {"id":"ep01_s01_sh11","scene":1,"background":"radio_studio","padFrames":28,"music":null,
  "camera":{"from":"medium","focus":{"x":740,"y":760,"h":780}},
@@ -448,120 +440,27 @@
  "sfx":[{"id":"gate_creak","at":0,"gain":-10}],
  "note":"تسأل الباب بعد خروج تالة. قلب الاتجاه نحو الباب مقصود."},
 
-{"id":"ep01_s07_sh01","scene":7,"background":"lake_dock","flags":{"crowd":true},"leadFrames":4,"padFrames":4,"music":"dock_calm",
- "values":{"ferry_load":0,"dock_cargo":8,"gate":0},
- "camera":{"from":"wide","to":"wide","move":"push_in","focus":{"x":1160,"y":810,"h":1300},"toFocus":{"x":1140,"y":785,"h":1220}},
- "characters":[
-  {"id":"nuwayr","anchor":"left","vest":true,"emotion":"neutral"},
-  {"id":"tala","anchor":"mid_left","vest":true,"emotion":"happy","beats":[{"at":{"line":"ep01_s07_l001","offset":40},"lookAt":{"x":0.2,"y":0.9}},{"at":{"line":"ep01_s07_l001","offset":72},"lookAt":"haddar"}]},
-  {"id":"salwan","anchor":"center","dx":-60,"vest":true,"emotion":"neutral","beats":[{"at":{"line":"ep01_s07_l001","offset":50},"lookAt":"tala"}]},
-  {"id":"haddar","anchor":"gate","vest":true,"flip":true,"emotion":"happy","motion":"wave","beats":[{"at":{"line":"ep01_s07_l001","offset":22},"motion":"point","params":{"aim":-32},"lookAt":"tala"},{"at":{"line":"ep01_s07_l001","offset":108},"motion":"idle","lookAt":"camera"}]}
- ],
- "lines":["ep01_s07_l001"],
- "sfx":[{"id":"vest_click","at":{"line":"ep01_s07_l001","offset":26}},{"id":"vest_click","at":{"line":"ep01_s07_l001","offset":38}},{"id":"dock_lap","at":0,"gain":-8}],
- "note":"السترات مقفلة والبوابة مغلقة والقبطان أمامها."},
+{"id": "ep01_s07_sh01", "scene": 7, "background": "lake_dock", "flags": {"crowd": true}, "leadFrames": 4, "padFrames": 4, "music": "dock_calm", "values": {"ferry_load": 0, "dock_cargo": 8, "gate": 0}, "camera": {"from": "wide", "to": "wide", "move": "push_in", "focus": {"x": 1160, "y": 810, "h": 1300}, "toFocus": {"x": 1140, "y": 785, "h": 1220}}, "characters": [{"id": "nuwayr", "anchor": "left", "vest": true, "emotion": "neutral"}, {"id": "tala", "anchor": "mid_left", "vest": true, "emotion": "happy", "beats": [{"at": {"line": "ep01_s07_l001", "offset": 40}, "lookAt": {"x": 0.2, "y": 0.9}}, {"at": {"line": "ep01_s07_l001", "offset": 72}, "lookAt": "haddar"}]}, {"id": "salwan", "anchor": "center", "dx": -60, "vest": true, "emotion": "neutral", "beats": [{"at": {"line": "ep01_s07_l001", "offset": 50}, "lookAt": "tala"}]}, {"id": "haddar", "anchor": "gate", "vest": true, "flip": true, "emotion": "happy", "motion": "wave", "beats": [{"at": {"line": "ep01_s07_l001", "offset": 22}, "motion": "point", "params": {"aim": -32}, "lookAt": "tala"}, {"at": {"line": "ep01_s07_l001", "offset": 108}, "motion": "idle", "lookAt": "camera"}]}], "lines": ["ep01_s07_l001"], "sfx": [{"id": "vest_click", "at": {"line": "ep01_s07_l001", "offset": 26}}, {"id": "vest_click", "at": {"line": "ep01_s07_l001", "offset": 38}}, {"id": "dock_lap", "at": 0, "gain": -8}], "note": "السترات مقفلة والبوابة مغلقة والقبطان أمامها.", "props": [{"id": "crate_stack", "x": 0.774, "y": 1290, "plane": "back"}, {"id": "horn_new", "x": 0.93, "values": {"tag": 1}}]},
 
-{"id":"ep01_s07_sh02","scene":7,"background":"lake_dock","flags":{"crowd":true},"padFrames":4,"music":"playful",
- "values":{"ferry_load":0,"dock_cargo":8},
- "camera":{"from":"medium","focus":{"x":1080,"y":640,"h":900}},
- "cuts":[{"at":{"line":"ep01_s07_l002","offset":60},"camera":{"from":"close","focus":{"x":630,"y":690,"h":490}}}],
- "characters":[
-  {"id":"nuwayr","anchor":"left","vest":true,"emotion":"thinking"},
-  {"id":"tala","anchor":"mid_left","vest":true,"emotion":"happy","motion":"explain","params":{"intensity":1.3},"lookAt":"haddar"},
-  {"id":"salwan","anchor":"center","dx":-60,"vest":true,"flip":true,"emotion":"thinking"},
-  {"id":"haddar","anchor":"gate","vest":true,"flip":true,"emotion":"surprised"}
- ],
- "lines":["ep01_s07_l002"],
- "sfx":[{"id":"idea_ding","at":4,"gain":-6}]},
+{"id": "ep01_s07_sh02", "scene": 7, "background": "lake_dock", "flags": {"crowd": true}, "padFrames": 4, "music": "playful", "values": {"ferry_load": 0, "dock_cargo": 8}, "camera": {"from": "medium", "focus": {"x": 1080, "y": 640, "h": 900}}, "cuts": [{"at": {"line": "ep01_s07_l002", "offset": 60}, "camera": {"from": "close", "focus": {"x": 630, "y": 690, "h": 490}}}], "characters": [{"id": "nuwayr", "anchor": "left", "vest": true, "emotion": "thinking"}, {"id": "tala", "anchor": "mid_left", "vest": true, "emotion": "happy", "motion": "explain", "params": {"intensity": 1.3}, "lookAt": "haddar"}, {"id": "salwan", "anchor": "center", "dx": -60, "vest": true, "flip": true, "emotion": "thinking"}, {"id": "haddar", "anchor": "gate", "vest": true, "flip": true, "emotion": "surprised"}], "lines": ["ep01_s07_l002"], "sfx": [{"id": "idea_ding", "at": 4, "gain": -6}], "props": [{"id": "crate_stack", "x": 0.774, "y": 1290, "plane": "back"}, {"id": "horn_new", "x": 0.93, "values": {"tag": 1}}]},
 
-{"id":"ep01_s07_sh03","scene":7,"background":"lake_dock","padFrames":6,"music":"tension_light",
- "values":{"ferry_load":0,"dock_cargo":8},
- "camera":{"from":"medium","to":"close","move":"push_in","focus":{"x":2130,"y":1040,"h":1050},"toFocus":{"x":2200,"y":1060,"h":820}},
- "characters":[{"id":"baqbaq","anchor":"right","dx":-240,"size":1.5,"vest":true,"flip":true,"emotion":"thinking","motion":"think","beats":[{"at":{"line":"ep01_s07_l003","offset":44},"motion":"explain","params":{"tempo":0.6},"lookAt":{"x":-0.8,"y":0.1}}]}],
- "lines":["ep01_s07_l003"]},
+{"id": "ep01_s07_sh03", "scene": 7, "background": "lake_dock", "padFrames": 6, "music": "tension_light", "values": {"ferry_load": 0, "dock_cargo": 8}, "camera": {"from": "medium", "to": "close", "move": "push_in", "focus": {"x": 2130, "y": 1040, "h": 1050}, "toFocus": {"x": 2200, "y": 1060, "h": 820}}, "characters": [{"id": "baqbaq", "anchor": "right", "dx": -240, "size": 1.5, "vest": true, "flip": true, "emotion": "thinking", "motion": "think", "beats": [{"at": {"line": "ep01_s07_l003", "offset": 44}, "motion": "explain", "params": {"tempo": 0.6}, "lookAt": {"x": -0.8, "y": 0.1}}]}], "lines": ["ep01_s07_l003"], "props": [{"id": "crate_stack", "x": 0.774, "y": 1290, "plane": "back"}, {"id": "horn_new", "x": 0.93, "values": {"tag": 1}}]},
 
-{"id":"ep01_s07_sh04","scene":7,"background":"lake_dock","flags":{"crowd":true},"padFrames":4,"music":"playful",
- "values":{"ferry_load":0,"dock_cargo":8},
- "camera":{"from":"close","focus":{"x":500,"y":860,"h":620}},
- "characters":[
-  {"id":"nuwayr","anchor":"left","vest":true,"emotion":"neutral","hold":"onion","motion":"point","params":{"aim":-8,"hand":"R"},"warm":14,"lookAt":{"x":0.7,"y":0.3}},
-  {"id":"tala","anchor":"mid_left","vest":true,"flip":true,"emotion":"happy"}
- ],
- "lines":["ep01_s07_l004"],
- "sfx":[{"id":"scale_settle","at":6,"gain":-4}]},
+{"id": "ep01_s07_sh04", "scene": 7, "background": "lake_dock", "flags": {"crowd": true}, "padFrames": 4, "music": "playful", "values": {"ferry_load": 0, "dock_cargo": 8}, "camera": {"from": "close", "focus": {"x": 500, "y": 860, "h": 620}}, "characters": [{"id": "nuwayr", "anchor": "left", "vest": true, "emotion": "neutral", "hold": "onion", "motion": "point", "params": {"aim": -8, "hand": "R"}, "warm": 14, "lookAt": {"x": 0.7, "y": 0.3}}, {"id": "tala", "anchor": "mid_left", "vest": true, "flip": true, "emotion": "happy"}], "lines": ["ep01_s07_l004"], "sfx": [{"id": "scale_settle", "at": 6, "gain": -4}], "props": [{"id": "crate_stack", "x": 0.774, "y": 1290, "plane": "back"}, {"id": "horn_new", "x": 0.93, "values": {"tag": 1}}]},
 
-{"id":"ep01_s07_sh05","scene":7,"background":"lake_dock","padFrames":10,"music":"playful",
- "values":{"ferry_load":0,"dock_cargo":8},
- "camera":{"from":"medium","to":"medium","move":"push_in","focus":{"x":1640,"y":660,"h":1040},"toFocus":{"x":1640,"y":600,"h":860}},
- "characters":[{"id":"haddar","anchor":"gate","vest":true,"flip":true,"emotion":"surprised","lookAt":"deck","beats":[{"at":{"line":"ep01_s07_l005","offset":30},"lookAt":{"x":-0.8,"y":0.5}},{"at":{"line":"ep01_s07_l005","edge":"end","offset":-6},"lookAt":"camera","motion":"shrug"}]}],
- "lines":["ep01_s07_l005"],
- "note":"ينظر إلى العبّارة، ثم إلى البصلة، ثم إلينا."},
+{"id": "ep01_s07_sh05", "scene": 7, "background": "lake_dock", "padFrames": 10, "music": "playful", "values": {"ferry_load": 0, "dock_cargo": 8}, "camera": {"from": "medium", "to": "medium", "move": "push_in", "focus": {"x": 1640, "y": 660, "h": 1040}, "toFocus": {"x": 1640, "y": 600, "h": 860}}, "characters": [{"id": "haddar", "anchor": "gate", "vest": true, "flip": true, "emotion": "surprised", "lookAt": "deck", "beats": [{"at": {"line": "ep01_s07_l005", "offset": 30}, "lookAt": {"x": -0.8, "y": 0.5}}, {"at": {"line": "ep01_s07_l005", "edge": "end", "offset": -6}, "lookAt": "camera", "motion": "shrug"}]}], "lines": ["ep01_s07_l005"], "note": "ينظر إلى العبّارة، ثم إلى البصلة، ثم إلينا.", "props": [{"id": "crate_stack", "x": 0.774, "y": 1290, "plane": "back"}, {"id": "horn_new", "x": 0.93, "values": {"tag": 1}}]},
 
-{"id":"ep01_s07_sh06","scene":7,"background":"lake_dock","flags":{"crowd":true},"padFrames":2,"music":"playful",
- "values":{"ferry_load":0,"dock_cargo":8},
- "camera":{"from":"two_shot","focus":{"x":800,"y":800,"h":900}},
- "characters":[
-  {"id":"nuwayr","anchor":"left","vest":true,"emotion":"thinking","hold":"onion","beats":[{"at":{"line":"ep01_s07_l006","offset":52},"lookAt":{"x":0.4,"y":0.7}},{"at":{"line":"ep01_s07_l006","offset":84},"lookAt":"salwan"}]},
-  {"id":"tala","anchor":"mid_left","vest":true,"emotion":"happy","motion":"proud_speech","params":{"tempo":1.4},"lookAt":{"x":0.8,"y":-0.2}},
-  {"id":"salwan","anchor":"center","dx":-60,"vest":true,"flip":true,"emotion":"thinking"}
- ],
- "lines":["ep01_s07_l006"]},
+{"id": "ep01_s07_sh06", "scene": 7, "background": "lake_dock", "flags": {"crowd": true}, "padFrames": 2, "music": "playful", "values": {"ferry_load": 0, "dock_cargo": 8}, "camera": {"from": "two_shot", "focus": {"x": 800, "y": 800, "h": 900}}, "characters": [{"id": "nuwayr", "anchor": "left", "vest": true, "emotion": "thinking", "hold": "onion", "beats": [{"at": {"line": "ep01_s07_l006", "offset": 52}, "lookAt": {"x": 0.4, "y": 0.7}}, {"at": {"line": "ep01_s07_l006", "offset": 84}, "lookAt": "salwan"}]}, {"id": "tala", "anchor": "mid_left", "vest": true, "emotion": "happy", "motion": "proud_speech", "params": {"tempo": 1.4}, "lookAt": {"x": 0.8, "y": -0.2}}, {"id": "salwan", "anchor": "center", "dx": -60, "vest": true, "flip": true, "emotion": "thinking"}], "lines": ["ep01_s07_l006"], "props": [{"id": "crate_stack", "x": 0.774, "y": 1290, "plane": "back"}, {"id": "horn_new", "x": 0.93, "values": {"tag": 1}}]},
 
-{"id":"ep01_s07_sh07","scene":7,"background":"lake_dock","flags":{"crowd":true},"padFrames":8,"music":"playful",
- "values":{"ferry_load":0,"dock_cargo":8},
- "camera":{"from":"medium","to":"close","move":"push_in","focus":{"x":570,"y":745,"h":560},"toFocus":{"x":610,"y":725,"h":510}},
- "cuts":[{"at":{"line":"ep01_s07_l007","edge":"end","offset":-22},"camera":{"from":"two_shot","focus":{"x":800,"y":790,"h":900}}}],
- "characters":[
-  {"id":"nuwayr","anchor":"left","vest":true,"emotion":"neutral","motion":"count_fingers","params":{"count":5,"every":16}},
-  {"id":"tala","anchor":"mid_left","vest":true,"flip":true,"emotion":"happy","beats":[{"at":{"line":"ep01_s07_l007","edge":"end","offset":-20},"emotion":"surprised"}]},
-  {"id":"salwan","anchor":"center","dx":-60,"vest":true,"flip":true,"emotion":"neutral"}
- ],
- "lines":["ep01_s07_l007"],
- "sfx":[{"id":"tick","at":{"line":"ep01_s07_l007","offset":10},"gain":-4},{"id":"tick","at":{"line":"ep01_s07_l007","offset":26},"gain":-4},{"id":"tick","at":{"line":"ep01_s07_l007","offset":42},"gain":-4},{"id":"pop","at":{"line":"ep01_s07_l007","edge":"end","offset":-8}}],
- "note":"القطع إلى تالة قبيل «ورحلتين» ليظهر أثرها على وجهها."},
+{"id": "ep01_s07_sh07", "scene": 7, "background": "lake_dock", "flags": {"crowd": true}, "padFrames": 8, "music": "playful", "values": {"ferry_load": 0, "dock_cargo": 8}, "camera": {"from": "medium", "to": "close", "move": "push_in", "focus": {"x": 570, "y": 745, "h": 560}, "toFocus": {"x": 610, "y": 725, "h": 510}}, "cuts": [{"at": {"line": "ep01_s07_l007", "edge": "end", "offset": -22}, "camera": {"from": "two_shot", "focus": {"x": 800, "y": 790, "h": 900}}}], "characters": [{"id": "nuwayr", "anchor": "left", "vest": true, "emotion": "neutral", "motion": "count_fingers", "params": {"count": 5, "every": 16}}, {"id": "tala", "anchor": "mid_left", "vest": true, "flip": true, "emotion": "happy", "beats": [{"at": {"line": "ep01_s07_l007", "edge": "end", "offset": -20}, "emotion": "surprised"}]}, {"id": "salwan", "anchor": "center", "dx": -60, "vest": true, "flip": true, "emotion": "neutral"}], "lines": ["ep01_s07_l007"], "sfx": [{"id": "tick", "at": {"line": "ep01_s07_l007", "offset": 10}, "gain": -4}, {"id": "tick", "at": {"line": "ep01_s07_l007", "offset": 26}, "gain": -4}, {"id": "tick", "at": {"line": "ep01_s07_l007", "offset": 42}, "gain": -4}, {"id": "pop", "at": {"line": "ep01_s07_l007", "edge": "end", "offset": -8}}], "note": "القطع إلى تالة قبيل «ورحلتين» ليظهر أثرها على وجهها.", "props": [{"id": "crate_stack", "x": 0.774, "y": 1290, "plane": "back"}, {"id": "horn_new", "x": 0.93, "values": {"tag": 1}}]},
 
-{"id":"ep01_s07_sh08","scene":7,"background":"lake_dock","flags":{"crowd":true,"onion_aboard":true},"padFrames":4,"music":"onion_epic",
- "values":{"ferry_load":0,"dock_cargo":8},
- "camera":{"from":"close","focus":{"x":1060,"y":1250,"h":380}},
- "cuts":[{"at":{"line":"ep01_s07_l008","offset":48},"camera":{"from":"wide","to":"medium","move":"push_in","focus":{"x":1680,"y":620,"h":900},"toFocus":{"x":1620,"y":660,"h":460}}}],
- "characters":[{"id":"futat","anchor":"flour_cart","dx":-305,"vest":true,"emotion":"angry","motion":"proud_speech","params":{"intensity":1.5},"beats":[{"at":{"line":"ep01_s07_l008","offset":40},"motion":"point","params":{"aim":35},"lookAt":"deck"}]}],
- "props":[{"id":"crate","anchor":"flour_cart","dx":-305,"y":1530}],
- "lines":["ep01_s07_l008"],
- "sfx":[{"id":"fanfare","at":{"line":"ep01_s07_l008","offset":44},"gain":-6}],
- "note":"فُتات على صندوق في الرصيف. البصلة بسترتها وحدها على سطح فارغ، والعبّارة لا تنزل بسببها."},
+{"id": "ep01_s07_sh08", "scene": 7, "background": "lake_dock", "flags": {"crowd": true, "onion_aboard": true}, "padFrames": 4, "music": "onion_epic", "values": {"ferry_load": 0, "dock_cargo": 8}, "camera": {"from": "close", "focus": {"x": 1060, "y": 1250, "h": 380}}, "cuts": [{"at": {"line": "ep01_s07_l008", "offset": 48}, "camera": {"from": "wide", "to": "medium", "move": "push_in", "focus": {"x": 1680, "y": 620, "h": 900}, "toFocus": {"x": 1620, "y": 660, "h": 460}}}], "characters": [{"id": "futat", "anchor": "flour_cart", "dx": -305, "vest": true, "emotion": "angry", "motion": "proud_speech", "params": {"intensity": 1.5}, "beats": [{"at": {"line": "ep01_s07_l008", "offset": 40}, "motion": "point", "params": {"aim": 35}, "lookAt": "deck"}]}], "props": [{"id": "crate_stack", "x": 0.774, "y": 1290, "plane": "back"}, {"id": "crate", "anchor": "flour_cart", "dx": -305, "y": 1530}, {"id": "horn_new", "x": 0.93, "values": {"tag": 1}}], "lines": ["ep01_s07_l008"], "sfx": [{"id": "fanfare", "at": {"line": "ep01_s07_l008", "offset": 44}, "gain": -6}], "note": "فُتات على صندوق في الرصيف. البصلة بسترتها وحدها على سطح فارغ، والعبّارة لا تنزل بسببها."},
 
-{"id":"ep01_s07_sh09","scene":7,"background":"lake_dock","flags":{"crowd":true,"crowd_wave":true,"onion_aboard":true},"padFrames":4,"music":"onion_epic",
- "values":{"ferry_load":0,"dock_cargo":8},
- "camera":{"from":"wide","to":"medium","move":"push_in","focus":{"x":1160,"y":810,"h":1300},"toFocus":{"x":1330,"y":745,"h":1150}},
- "characters":[
-  {"id":"nuwayr","anchor":"left","vest":true,"emotion":"happy","motion":"wave","lookAt":"deck"},
-  {"id":"tala","anchor":"mid_left","dx":-50,"vest":true,"emotion":"happy","motion":"wave","lookAt":"deck"},
-  {"id":"salwan","anchor":"center","dx":-150,"vest":true,"emotion":"neutral","lookAt":"haddar"},
-  {"id":"haddar","anchor":"gate","dx":110,"vest":true,"flip":true,"emotion":"sad","hold":"captain_book","motion":"carry","beats":[{"at":{"line":"ep01_s07_l009","edge":"end","offset":-12},"lookAt":"camera"}]}
- ],
- "lines":["ep01_s07_l009"],
- "note":"القبطان يرفع كتابه، والجميع يلوّح للبصلة وراءه."},
+{"id": "ep01_s07_sh09", "scene": 7, "background": "lake_dock", "flags": {"crowd": true, "crowd_wave": true, "onion_aboard": true}, "padFrames": 4, "music": "onion_epic", "values": {"ferry_load": 0, "dock_cargo": 8}, "camera": {"from": "wide", "to": "medium", "move": "push_in", "focus": {"x": 1160, "y": 810, "h": 1300}, "toFocus": {"x": 1330, "y": 745, "h": 1150}}, "characters": [{"id": "nuwayr", "anchor": "left", "vest": true, "emotion": "happy", "motion": "wave", "lookAt": "deck"}, {"id": "tala", "anchor": "mid_left", "dx": -50, "vest": true, "emotion": "happy", "motion": "wave", "lookAt": "deck"}, {"id": "salwan", "anchor": "center", "dx": -150, "vest": true, "emotion": "neutral", "lookAt": "haddar"}, {"id": "haddar", "anchor": "gate", "dx": 110, "vest": true, "flip": true, "emotion": "sad", "hold": "captain_book", "motion": "carry", "beats": [{"at": {"line": "ep01_s07_l009", "edge": "end", "offset": -12}, "lookAt": "camera"}]}], "lines": ["ep01_s07_l009"], "note": "القبطان يرفع كتابه، والجميع يلوّح للبصلة وراءه.", "props": [{"id": "crate_stack", "x": 0.774, "y": 1290, "plane": "back"}, {"id": "horn_new", "x": 0.93, "values": {"tag": 1}}]},
 
-{"id":"ep01_s07_sh10","scene":7,"background":"lake_dock","flags":{"crowd":true,"crowd_wave":true,"onion_aboard":true,"haddar_aboard":true},"padFrames":4,"music":"onion_epic",
- "values":{"ferry_load":0,"dock_cargo":8,"ferry_x":[{"to":0},{"at":{"line":"ep01_s07_l010","offset":4},"to":0.3,"frames":90}]},
- "camera":{"from":"medium","focus":{"x":2124,"y":1085,"h":850}},
- "cuts":[{"at":{"line":"ep01_s07_l010","offset":38},"camera":{"from":"wide","focus":{"x":1300,"y":760,"h":1400}}}],
- "characters":[
-  {"id":"baqbaq","anchor":"right","dx":-240,"size":1.5,"vest":true,"flip":true,"emotion":"sad","motion":"wave","params":{"tempo":0.6},"lookAt":"deck"},
-  {"id":"tala","anchor":"mid_left","vest":true,"emotion":"happy","motion":"wave","lookAt":"deck"},
-  {"id":"nuwayr","anchor":"left","vest":true,"emotion":"neutral","motion":"wave","lookAt":"deck"},
-  {"id":"salwan","anchor":"center","dx":-60,"vest":true,"emotion":"neutral","lookAt":"deck"}
- ],
- "lines":["ep01_s07_l010"],
- "sfx":[{"id":"ferry_horn","at":{"line":"ep01_s07_l010","offset":6},"gain":-6}],
- "note":"القبطان في المقصورة قبل الحركة، والطفلان وسلوان خلف البوابة المغلقة."},
+{"id": "ep01_s07_sh10", "scene": 7, "background": "lake_dock", "flags": {"crowd": true, "crowd_wave": true, "onion_aboard": true, "haddar_aboard": true}, "padFrames": 4, "music": "onion_epic", "values": {"ferry_load": 0, "dock_cargo": 8, "ferry_x": [{"to": 0}, {"at": {"line": "ep01_s07_l010", "offset": 4}, "to": 0.3, "frames": 90}]}, "camera": {"from": "medium", "focus": {"x": 2124, "y": 1085, "h": 850}}, "cuts": [{"at": {"line": "ep01_s07_l010", "offset": 38}, "camera": {"from": "wide", "focus": {"x": 1300, "y": 760, "h": 1400}}}], "characters": [{"id": "baqbaq", "anchor": "right", "dx": -240, "size": 1.5, "vest": true, "flip": true, "emotion": "sad", "motion": "wave", "params": {"tempo": 0.6}, "lookAt": "deck"}, {"id": "tala", "anchor": "mid_left", "vest": true, "emotion": "happy", "motion": "wave", "lookAt": "deck"}, {"id": "nuwayr", "anchor": "left", "vest": true, "emotion": "neutral", "motion": "wave", "lookAt": "deck"}, {"id": "salwan", "anchor": "center", "dx": -60, "vest": true, "emotion": "neutral", "lookAt": "deck"}], "lines": ["ep01_s07_l010"], "sfx": [{"id": "ferry_horn", "at": {"line": "ep01_s07_l010", "offset": 6}, "gain": -6}], "note": "القبطان في المقصورة قبل الحركة، والطفلان وسلوان خلف البوابة المغلقة.", "props": [{"id": "crate_stack", "x": 0.774, "y": 1290, "plane": "back"}, {"id": "horn_new", "x": 0.93, "values": {"tag": 1}}]},
 
-{"id":"ep01_s07_sh11","scene":7,"background":"lake_dock","flags":{"onion_aboard":true,"haddar_aboard":true},"padFrames":80,"music":"onion_epic",
- "values":{"ferry_load":0,"ferry_x":[{"to":0.3},{"at":0,"to":0.72,"frames":80}]},
- "camera":{"from":"medium","to":"medium","move":"push_in","focus":{"x":1350,"y":600,"h":860},"toFocus":{"x":1180,"y":580,"h":560}},
- "lines":[],
- "sfx":[{"id":"dock_lap","at":0,"gain":-8},{"id":"bell_dock","at":40,"gain":-10}],
- "note":"عبور ملحمي بطيء من أجل بصلة واحدة."},
+{"id": "ep01_s07_sh11", "scene": 7, "background": "lake_dock", "flags": {"onion_aboard": true, "haddar_aboard": true}, "padFrames": 80, "music": "onion_epic", "values": {"ferry_load": 0, "ferry_x": [{"to": 0.3}, {"at": 0, "to": 0.72, "frames": 80}]}, "camera": {"from": "medium", "to": "medium", "move": "push_in", "focus": {"x": 1350, "y": 600, "h": 860}, "toFocus": {"x": 1180, "y": 580, "h": 560}}, "lines": [], "sfx": [{"id": "dock_lap", "at": 0, "gain": -8}, {"id": "bell_dock", "at": 40, "gain": -10}], "note": "عبور ملحمي بطيء من أجل بصلة واحدة.", "props": [{"id": "crate_stack", "x": 0.774, "y": 1290, "plane": "back"}, {"id": "horn_new", "x": 0.93, "values": {"tag": 1}}]},
 
 {"id":"ep01_s08_sh01","scene":8,"background":"town_square","flags":{"crowd_queue":true},"leadFrames":4,"padFrames":4,"music":"playful",
  "values":{"sign":0,"bread":0},
@@ -658,109 +557,23 @@
  "sfx":[{"id":"pop","at":{"line":"ep01_s08_l010","offset":36},"gain":-4}],
  "note":"يبدأ مرعباً وينتهي بطلب مهذب."},
 
-{"id":"ep01_s09_sh01","scene":9,"background":"lake_dock","flags":{"crowd":true},"padFrames":4,"music":"tension_light",
- "values":{"ferry_load":0,"dock_cargo":8},
- "camera":{"from":"wide","to":"wide","move":"push_in","focus":{"x":1440,"y":810,"h":1600},"toFocus":{"x":1400,"y":815,"h":1460},"delay":30},
- "characters":[
-  {"id":"sunbula","anchor":"left","vest":true,"emotion":"surprised","beats":[{"at":{"line":"ep01_s09_l001","offset":46},"emotion":"thinking"}]},
-  {"id":"tala","anchor":"mid_left","vest":true,"flip":true,"emotion":"angry","motion":"explain","params":{"intensity":1.5,"tempo":1.3},"lookAt":"sunbula"},
-  {"id":"nuwayr","anchor":"center","dx":-100,"vest":true,"flip":true,"emotion":"scared"},
-  {"id":"salwan","anchor":"gate","dx":-150,"vest":true,"flip":true,"emotion":"neutral","beats":[{"at":{"line":"ep01_s09_l001","offset":88},"lookAt":"nuwayr"}]},
-  {"id":"baqbaq","anchor":"right","dx":-120,"size":1.6,"vest":true,"flip":true,"emotion":"sad","beats":[{"at":{"line":"ep01_s09_l001","offset":50},"motion":"sad_slump"}]}
- ],
- "props":[{"id":"flour_cart","anchor":"flour_cart","scale":0.64,"values":{"sacks":6,"x":[{"to":-300},{"at":0,"to":0,"frames":56}]}}],
- "lines":["ep01_s09_l001"],
- "sfx":[{"id":"cart_wheels","at":0,"gain":-6}],
- "note":"عربة طحين ثانية تصل خلف نوير. سلوان بين الطفلين والماء."},
+{"id": "ep01_s09_sh01", "scene": 9, "background": "lake_dock", "flags": {"crowd": true}, "padFrames": 4, "music": "tension_light", "values": {"ferry_load": 0, "dock_cargo": 8}, "camera": {"from": "wide", "to": "wide", "move": "push_in", "focus": {"x": 1440, "y": 810, "h": 1600}, "toFocus": {"x": 1400, "y": 815, "h": 1460}, "delay": 30}, "characters": [{"id": "sunbula", "anchor": "left", "vest": true, "emotion": "surprised", "beats": [{"at": {"line": "ep01_s09_l001", "offset": 46}, "emotion": "thinking"}]}, {"id": "tala", "anchor": "mid_left", "vest": true, "flip": true, "emotion": "angry", "motion": "explain", "params": {"intensity": 1.5, "tempo": 1.3}, "lookAt": "sunbula"}, {"id": "nuwayr", "anchor": "center", "dx": -100, "vest": true, "flip": true, "emotion": "scared"}, {"id": "salwan", "anchor": "gate", "dx": -150, "vest": true, "flip": true, "emotion": "neutral", "beats": [{"at": {"line": "ep01_s09_l001", "offset": 88}, "lookAt": "nuwayr"}]}, {"id": "baqbaq", "anchor": "right", "dx": -120, "size": 1.6, "vest": true, "flip": true, "emotion": "sad", "beats": [{"at": {"line": "ep01_s09_l001", "offset": 50}, "motion": "sad_slump"}]}], "props": [{"id": "crate_stack", "x": 0.774, "y": 1290, "plane": "back"}, {"id": "flour_cart", "anchor": "flour_cart", "scale": 0.64, "values": {"sacks": 6, "x": [{"to": -300}, {"at": 0, "to": 0, "frames": 56}]}}, {"id": "horn_new", "x": 0.93, "values": {"tag": 1}}], "lines": ["ep01_s09_l001"], "sfx": [{"id": "cart_wheels", "at": 0, "gain": -6}], "note": "عربة طحين ثانية تصل خلف نوير. سلوان بين الطفلين والماء."},
 
-{"id":"ep01_s09_sh02","scene":9,"background":"lake_dock","flags":{"crowd":true},"padFrames":6,"music":"tension_light",
- "values":{"ferry_load":0,"dock_cargo":8},
- "camera":{"from":"medium","focus":{"x":676,"y":690,"h":760}},
- "cuts":[{"at":{"line":"ep01_s09_l003","offset":-3},"camera":{"from":"medium","to":"close","move":"push_in","focus":{"x":790,"y":665,"h":630},"toFocus":{"x":800,"y":645,"h":570}}}],
- "characters":[
-  {"id":"sunbula","anchor":"left","vest":true,"emotion":"thinking","motion":"shrug","lookAt":"tala"},
-  {"id":"tala","anchor":"mid_left","vest":true,"flip":true,"emotion":"angry","beats":[{"at":{"line":"ep01_s09_l003"},"motion":"explain","params":{"intensity":1.6,"tempo":1.4}},{"at":{"line":"ep01_s09_l003","edge":"end","offset":-10},"motion":"idle","emotion":"surprised","lookAt":"camera"}]},
-  {"id":"nuwayr","anchor":"center","dx":-100,"vest":true,"flip":true,"emotion":"scared"},
-  {"id":"salwan","anchor":"gate","dx":-150,"vest":true,"flip":true,"emotion":"thinking"}
- ],
- "props":[{"id":"flour_cart","anchor":"flour_cart","scale":0.64}],
- "lines":["ep01_s09_l002","ep01_s09_l003"],
- "note":"تسمع سخافة كلامها في آخر كلمة."},
+{"id": "ep01_s09_sh02", "scene": 9, "background": "lake_dock", "flags": {"crowd": true}, "padFrames": 6, "music": "tension_light", "values": {"ferry_load": 0, "dock_cargo": 8}, "camera": {"from": "medium", "focus": {"x": 676, "y": 690, "h": 760}}, "cuts": [{"at": {"line": "ep01_s09_l003", "offset": -3}, "camera": {"from": "medium", "to": "close", "move": "push_in", "focus": {"x": 790, "y": 665, "h": 630}, "toFocus": {"x": 800, "y": 645, "h": 570}}}], "characters": [{"id": "sunbula", "anchor": "left", "vest": true, "emotion": "thinking", "motion": "shrug", "lookAt": "tala"}, {"id": "tala", "anchor": "mid_left", "vest": true, "flip": true, "emotion": "angry", "beats": [{"at": {"line": "ep01_s09_l003"}, "motion": "explain", "params": {"intensity": 1.6, "tempo": 1.4}}, {"at": {"line": "ep01_s09_l003", "edge": "end", "offset": -10}, "motion": "idle", "emotion": "surprised", "lookAt": "camera"}]}, {"id": "nuwayr", "anchor": "center", "dx": -100, "vest": true, "flip": true, "emotion": "scared"}, {"id": "salwan", "anchor": "gate", "dx": -150, "vest": true, "flip": true, "emotion": "thinking"}], "props": [{"id": "crate_stack", "x": 0.774, "y": 1290, "plane": "back"}, {"id": "flour_cart", "anchor": "flour_cart", "scale": 0.64}, {"id": "horn_new", "x": 0.93, "values": {"tag": 1}}], "lines": ["ep01_s09_l002", "ep01_s09_l003"], "note": "تسمع سخافة كلامها في آخر كلمة."},
 
-{"id":"ep01_s09_sh03","scene":9,"background":"lake_dock","padFrames":20,"music":"tension_light",
- "values":{"ferry_load":0,"dock_cargo":8},
- "camera":{"from":"wide","focus":{"x":2000,"y":860,"h":1400}},
- "characters":[
-  {"id":"salwan","anchor":"gate","dx":-150,"vest":true,"emotion":"neutral"},
-  {"id":"baqbaq","anchor":"right","dx":-120,"size":1.6,"vest":true,"flip":true,"emotion":"neutral","lookAt":{"x":-0.9,"y":0.2},"beats":[{"at":{"line":"ep01_s09_l004","edge":"end","offset":2},"size":2.2,"emotion":"surprised"}]}
- ],
- "props":[{"id":"flour_cart","anchor":"flour_cart","scale":0.64}],
- "lines":["ep01_s09_l004"],
- "sfx":[{"id":"baqbaq_grow","at":{"line":"ep01_s09_l004","edge":"end","offset":1}}],
- "note":"هو على حق هذه المرة، ثم يكبر من الصراخ."},
+{"id": "ep01_s09_sh03", "scene": 9, "background": "lake_dock", "padFrames": 20, "music": "tension_light", "values": {"ferry_load": 0, "dock_cargo": 8}, "camera": {"from": "wide", "focus": {"x": 2000, "y": 860, "h": 1400}}, "characters": [{"id": "salwan", "anchor": "gate", "dx": -150, "vest": true, "emotion": "neutral"}, {"id": "baqbaq", "anchor": "right", "dx": -120, "size": 1.6, "vest": true, "flip": true, "emotion": "neutral", "lookAt": {"x": -0.9, "y": 0.2}, "beats": [{"at": {"line": "ep01_s09_l004", "edge": "end", "offset": 2}, "size": 2.2, "emotion": "surprised"}]}], "props": [{"id": "crate_stack", "x": 0.774, "y": 1290, "plane": "back"}, {"id": "flour_cart", "anchor": "flour_cart", "scale": 0.64}, {"id": "horn_new", "x": 0.93, "values": {"tag": 1}}], "lines": ["ep01_s09_l004"], "sfx": [{"id": "baqbaq_grow", "at": {"line": "ep01_s09_l004", "edge": "end", "offset": 1}}], "note": "هو على حق هذه المرة، ثم يكبر من الصراخ."},
 
-{"id":"ep01_s09_sh04","scene":9,"background":"lake_dock","padFrames":4,"music":"tension_light",
- "values":{"ferry_load":0,"dock_cargo":8},
- "camera":{"from":"wide","focus":{"x":1720,"y":830,"h":1300}},
- "characters":[
-  {"id":"nuwayr","anchor":"center","dx":-200,"vest":true,"emotion":"surprised","motion":"point","params":{"aim":-4},"warm":14,"attachments":[{"slot":"handR","prop":"tape_out","tilt":-80}],"lookAt":{"x":0.8,"y":-0.7},"beats":[{"at":{"line":"ep01_s09_l005","offset":46},"motion":"shrug","attachments":[]}]},
-  {"id":"salwan","anchor":"gate","dx":-150,"vest":true,"emotion":"thinking"},
-  {"id":"baqbaq","anchor":"right","dx":-120,"size":2.2,"vest":true,"flip":true,"emotion":"sad","lookAt":"nuwayr"}
- ],
- "props":[{"id":"flour_cart","anchor":"flour_cart","scale":0.64}],
- "lines":["ep01_s09_l005"],
- "sfx":[{"id":"tape_zip","at":4}]},
+{"id": "ep01_s09_sh04", "scene": 9, "background": "lake_dock", "padFrames": 4, "music": "tension_light", "values": {"ferry_load": 0, "dock_cargo": 8}, "camera": {"from": "wide", "focus": {"x": 1720, "y": 830, "h": 1300}}, "characters": [{"id": "nuwayr", "anchor": "center", "dx": -200, "vest": true, "emotion": "surprised", "motion": "point", "params": {"aim": -4}, "warm": 14, "attachments": [{"slot": "handR", "prop": "tape_out", "tilt": -80}], "lookAt": {"x": 0.8, "y": -0.7}, "beats": [{"at": {"line": "ep01_s09_l005", "offset": 46}, "motion": "shrug", "attachments": []}]}, {"id": "salwan", "anchor": "gate", "dx": -150, "vest": true, "emotion": "thinking"}, {"id": "baqbaq", "anchor": "right", "dx": -120, "size": 2.2, "vest": true, "flip": true, "emotion": "sad", "lookAt": "nuwayr"}], "props": [{"id": "crate_stack", "x": 0.774, "y": 1290, "plane": "back"}, {"id": "flour_cart", "anchor": "flour_cart", "scale": 0.64}, {"id": "horn_new", "x": 0.93, "values": {"tag": 1}}], "lines": ["ep01_s09_l005"], "sfx": [{"id": "tape_zip", "at": 4}]},
 
-{"id":"ep01_s09_sh05","scene":9,"background":"lake_dock","flags":{"crowd":true},"padFrames":4,"music":"dock_calm",
- "values":{"ferry_load":0,"dock_cargo":8},
- "camera":{"from":"medium","to":"medium","move":"push_in","focus":{"x":1680,"y":770,"h":1080},"toFocus":{"x":1690,"y":740,"h":1000}},
- "cuts":[{"at":{"line":"ep01_s09_l006","offset":101},"camera":{"from":"close","to":"close","move":"push_in","focus":{"x":1770,"y":900,"h":440},"toFocus":{"x":1770,"y":900,"h":390}}},{"at":{"line":"ep01_s09_l006","offset":170},"camera":{"from":"medium","focus":{"x":560,"y":790,"h":640}}},{"at":{"line":"ep01_s09_l006","offset":214},"camera":{"from":"close","to":"close","move":"push_in","focus":{"x":1990,"y":580,"h":620},"toFocus":{"x":1980,"y":570,"h":580}}}],
- "characters":[
-  {"id":"salwan","anchor":"gate","dx":-370,"vest":true,"emotion":"neutral","beats":[{"at":{"line":"ep01_s09_l006","offset":30},"lookAt":"haddar"}]},
-  {"id":"haddar","anchor":"mid_right","dx":-180,"vest":true,"flip":true,"emotion":"happy","hold":"captain_book","motion":"carry","lookAt":{"x":-0.8,"y":0},"beats":[{"at":{"line":"ep01_s09_l006","edge":"end","offset":-14},"lookAt":"camera"}]}
- ],
- "lines":["ep01_s09_l006"],
- "sfx":[{"id":"book_thud","at":0,"gain":-4}]},
+{"id": "ep01_s09_sh05", "scene": 9, "background": "lake_dock", "flags": {"crowd": true}, "padFrames": 4, "music": "dock_calm", "values": {"ferry_load": 0, "dock_cargo": 8}, "camera": {"from": "medium", "to": "medium", "move": "push_in", "focus": {"x": 1680, "y": 770, "h": 1080}, "toFocus": {"x": 1690, "y": 740, "h": 1000}}, "cuts": [{"at": {"line": "ep01_s09_l006", "offset": 101}, "camera": {"from": "close", "to": "close", "move": "push_in", "focus": {"x": 1770, "y": 900, "h": 440}, "toFocus": {"x": 1770, "y": 900, "h": 390}}}, {"at": {"line": "ep01_s09_l006", "offset": 170}, "camera": {"from": "medium", "focus": {"x": 560, "y": 790, "h": 640}}}, {"at": {"line": "ep01_s09_l006", "offset": 214}, "camera": {"from": "close", "to": "close", "move": "push_in", "focus": {"x": 1990, "y": 580, "h": 620}, "toFocus": {"x": 1980, "y": 570, "h": 580}}}], "characters": [{"id": "salwan", "anchor": "gate", "dx": -370, "vest": true, "emotion": "neutral", "beats": [{"at": {"line": "ep01_s09_l006", "offset": 30}, "lookAt": "haddar"}]}, {"id": "haddar", "anchor": "mid_right", "dx": -180, "vest": true, "flip": true, "emotion": "happy", "hold": "captain_book", "motion": "carry", "lookAt": {"x": -0.8, "y": 0}, "beats": [{"at": {"line": "ep01_s09_l006", "edge": "end", "offset": -14}, "lookAt": "camera"}]}], "lines": ["ep01_s09_l006"], "sfx": [{"id": "book_thud", "at": 0, "gain": -4}], "props": [{"id": "crate_stack", "x": 0.774, "y": 1290, "plane": "back"}, {"id": "horn_new", "x": 0.93, "values": {"tag": 1}}]},
 
-{"id":"ep01_s09_sh06","scene":9,"background":"lake_dock","flags":{"crowd":true,"crowd_asleep":true},"padFrames":14,"music":"dock_calm",
- "values":{"ferry_load":0,"dock_cargo":8},
- "camera":{"from":"medium","focus":{"x":1780,"y":680,"h":900}},
- "cuts":[{"at":{"line":"ep01_s09_l007","offset":60},"camera":{"from":"medium","to":"medium","move":"pan","focus":{"x":560,"y":670,"h":620},"toFocus":{"x":610,"y":670,"h":620}}},{"at":{"line":"ep01_s09_l007","edge":"end","offset":-40},"camera":{"from":"close","to":"close","move":"push_in","focus":{"x":1990,"y":570,"h":620},"toFocus":{"x":1990,"y":550,"h":580}}}],
- "characters":[
-  {"id":"haddar","anchor":"mid_right","dx":-180,"vest":true,"flip":true,"emotion":"neutral","hold":"captain_book_open","motion":"carry","warm":20,"lookAt":{"x":-0.3,"y":0.8},"beats":[{"at":{"line":"ep01_s09_l007","edge":"end","offset":-8},"asleep":true}]},
-  {"id":"salwan","anchor":"gate","dx":-370,"vest":true,"flip":true,"emotion":"neutral"},
-  {"id":"sunbula","anchor":"left","vest":true,"emotion":"neutral","asleep":true,"motion":"idle"}
- ],
- "lines":["ep01_s09_l007"],
- "sfx":[{"id":"paper_flip","at":4},{"id":"snore_soft","at":{"line":"ep01_s09_l007","offset":64},"gain":-4},{"id":"snore_soft","at":{"line":"ep01_s09_l007","edge":"end","offset":0}}],
- "note":"البلدة نامت واقفة، والقبطان آخرهم. سلوان مستيقظة قرب البوابة المغلقة."},
+{"id": "ep01_s09_sh06", "scene": 9, "background": "lake_dock", "flags": {"crowd": true, "crowd_asleep": true}, "padFrames": 14, "music": "dock_calm", "values": {"ferry_load": 0, "dock_cargo": 8}, "camera": {"from": "medium", "focus": {"x": 1780, "y": 680, "h": 900}}, "cuts": [{"at": {"line": "ep01_s09_l007", "offset": 60}, "camera": {"from": "medium", "to": "medium", "move": "pan", "focus": {"x": 560, "y": 670, "h": 620}, "toFocus": {"x": 610, "y": 670, "h": 620}}}, {"at": {"line": "ep01_s09_l007", "edge": "end", "offset": -40}, "camera": {"from": "close", "to": "close", "move": "push_in", "focus": {"x": 1990, "y": 570, "h": 620}, "toFocus": {"x": 1990, "y": 550, "h": 580}}}], "characters": [{"id": "haddar", "anchor": "mid_right", "dx": -180, "vest": true, "flip": true, "emotion": "neutral", "hold": "captain_book_open", "motion": "carry", "warm": 20, "lookAt": {"x": -0.3, "y": 0.8}, "beats": [{"at": {"line": "ep01_s09_l007", "edge": "end", "offset": -8}, "asleep": true}]}, {"id": "salwan", "anchor": "gate", "dx": -370, "vest": true, "flip": true, "emotion": "neutral"}, {"id": "sunbula", "anchor": "left", "vest": true, "emotion": "neutral", "asleep": true, "motion": "idle"}], "lines": ["ep01_s09_l007"], "sfx": [{"id": "paper_flip", "at": 4}, {"id": "snore_soft", "at": {"line": "ep01_s09_l007", "offset": 64}, "gain": -4}, {"id": "snore_soft", "at": {"line": "ep01_s09_l007", "edge": "end", "offset": 0}}], "note": "البلدة نامت واقفة، والقبطان آخرهم. سلوان مستيقظة قرب البوابة المغلقة.", "props": [{"id": "crate_stack", "x": 0.774, "y": 1290, "plane": "back"}, {"id": "horn_new", "x": 0.93, "values": {"tag": 1}}]},
 
-{"id": "ep01_s09_sh07", "scene": 9, "background": "lake_dock", "flags": {"crowd": true, "crowd_asleep": true}, "padFrames": 4, "music": "playful", "values": {"ferry_load": 0, "dock_cargo": 8}, "camera": {"from": "close", "focus": {"x": 1030, "y": 1240, "h": 380}}, "cuts": [{"at": {"line": "ep01_s09_l008", "offset": 26}, "camera": {"from": "wide", "focus": {"x": 1070, "y": 1020, "h": 1200}}}, {"at": {"line": "ep01_s09_l008", "edge": "end", "offset": -32}, "camera": {"from": "close", "focus": {"x": 1030, "y": 1260, "h": 330}}}], "characters": [{"id": "salwan", "anchor": "gate", "dx": -150, "vest": true, "flip": true, "emotion": "neutral"}, {"id": "futat", "anchor": "flour_cart", "dx": -305, "vest": true, "flip": true, "emotion": "angry", "motion": "proud_speech", "params": {"intensity": 1.6, "tempo": 1.4}}], "props": [{"id": "crate", "anchor": "flour_cart", "dx": -305, "y": 1530}], "lines": ["ep01_s09_l008"], "sfx": [{"id": "snore_soft", "at": {"line": "ep01_s09_l008", "offset": 28}, "gain": -2}], "note": "فوق «كرسيه» أمام بلدة نائمة."},
+{"id": "ep01_s09_sh07", "scene": 9, "background": "lake_dock", "flags": {"crowd": true, "crowd_asleep": true}, "padFrames": 4, "music": "playful", "values": {"ferry_load": 0, "dock_cargo": 8}, "camera": {"from": "close", "focus": {"x": 1030, "y": 1240, "h": 380}}, "cuts": [{"at": {"line": "ep01_s09_l008", "offset": 26}, "camera": {"from": "wide", "focus": {"x": 1070, "y": 1020, "h": 1200}}}, {"at": {"line": "ep01_s09_l008", "edge": "end", "offset": -32}, "camera": {"from": "close", "focus": {"x": 1030, "y": 1260, "h": 330}}}], "characters": [{"id": "salwan", "anchor": "gate", "dx": -150, "vest": true, "flip": true, "emotion": "neutral"}, {"id": "futat", "anchor": "flour_cart", "dx": -305, "vest": true, "flip": true, "emotion": "angry", "motion": "proud_speech", "params": {"intensity": 1.6, "tempo": 1.4}}], "props": [{"id": "crate_stack", "x": 0.774, "y": 1290, "plane": "back"}, {"id": "crate", "anchor": "flour_cart", "dx": -305, "y": 1530}, {"id": "horn_new", "x": 0.93, "values": {"tag": 1}}], "lines": ["ep01_s09_l008"], "sfx": [{"id": "snore_soft", "at": {"line": "ep01_s09_l008", "offset": 28}, "gain": -2}], "note": "فوق «كرسيه» أمام بلدة نائمة."},
 
-{"id":"ep01_s09_sh08","scene":9,"background":"lake_dock","flags":{"crowd":true,"crowd_asleep":true},"leadFrames":6,"padFrames":6,"music":"sad_soft",
- "values":{"ferry_load":0,"dock_cargo":8},
- "camera":{"from":"medium","to":"medium","move":"push_in","focus":{"x":738,"y":915,"h":830},"toFocus":{"x":750,"y":915,"h":800}},
- "characters":[
-  {"id":"tala","anchor":"mid_left","vest":true,"emotion":"sad","motion":"sad_slump"},
-  {"id":"nuwayr","anchor":"center","dx":-30,"vest":true,"flip":true,"emotion":"sad","lookAt":"tala"},
-  {"id":"salwan","anchor":"gate","dx":-50,"vest":true,"flip":true,"emotion":"neutral","lookAt":"tala"},
-  {"id":"futat","anchor":"flour_cart","dx":-280,"vest":true,"emotion":"sad","motion":"sit"}
- ],
- "props":[{"id":"captain_book","anchor":"flour_cart","dx":-280,"y":1462}],
- "lines":["ep01_s09_l009"],
- "sfx":[{"id":"book_thud","at":0,"gain":-8}],
- "note":"فُتات أخذ كتاب القبطان مقعداً."},
+{"id": "ep01_s09_sh08", "scene": 9, "background": "lake_dock", "flags": {"crowd": true, "crowd_asleep": true}, "leadFrames": 6, "padFrames": 6, "music": "sad_soft", "values": {"ferry_load": 0, "dock_cargo": 8}, "camera": {"from": "medium", "to": "medium", "move": "push_in", "focus": {"x": 738, "y": 915, "h": 830}, "toFocus": {"x": 750, "y": 915, "h": 800}}, "characters": [{"id": "tala", "anchor": "mid_left", "vest": true, "emotion": "sad", "motion": "sad_slump"}, {"id": "nuwayr", "anchor": "center", "dx": -30, "vest": true, "flip": true, "emotion": "sad", "lookAt": "tala"}, {"id": "salwan", "anchor": "gate", "dx": -50, "vest": true, "flip": true, "emotion": "neutral", "lookAt": "tala"}, {"id": "futat", "anchor": "flour_cart", "dx": -280, "vest": true, "emotion": "sad", "motion": "sit"}], "props": [{"id": "crate_stack", "x": 0.774, "y": 1290, "plane": "back"}, {"id": "captain_book", "anchor": "flour_cart", "dx": -280, "y": 1462}, {"id": "horn_new", "x": 0.93, "values": {"tag": 1}}], "lines": ["ep01_s09_l009"], "sfx": [{"id": "book_thud", "at": 0, "gain": -8}], "note": "فُتات أخذ كتاب القبطان مقعداً."},
 
-{"id":"ep01_s09_sh09","scene":9,"background":"lake_dock","padFrames":24,"music":"sad_soft",
- "values":{"ferry_load":0,"dock_cargo":8},
- "camera":{"from":"medium","to":"close","move":"push_in","focus":{"x":890,"y":760,"h":640},"toFocus":{"x":1015,"y":705,"h":500}},
- "characters":[
-  {"id":"tala","anchor":"mid_left","vest":true,"emotion":"sad","lookAt":"nuwayr","beats":[{"at":{"line":"ep01_s09_l010","offset":58},"emotion":"surprised"}]},
-  {"id":"nuwayr","anchor":"center","dx":-30,"vest":true,"flip":true,"emotion":"thinking","lookAt":"tala","beats":[{"at":{"line":"ep01_s09_l010","edge":"end","offset":4},"lookAt":"deck"}]},
-  {"id":"salwan","anchor":"gate","dx":-50,"vest":true,"flip":true,"emotion":"thinking","lookAt":"nuwayr"}
- ],
- "lines":["ep01_s09_l010"],
- "note":"وقفة بعد الجملة: هذا هو السؤال الصحيح."},
+{"id": "ep01_s09_sh09", "scene": 9, "background": "lake_dock", "padFrames": 24, "music": "sad_soft", "values": {"ferry_load": 0, "dock_cargo": 8}, "camera": {"from": "medium", "to": "close", "move": "push_in", "focus": {"x": 890, "y": 760, "h": 640}, "toFocus": {"x": 1015, "y": 705, "h": 500}}, "characters": [{"id": "tala", "anchor": "mid_left", "vest": true, "emotion": "sad", "lookAt": "nuwayr", "beats": [{"at": {"line": "ep01_s09_l010", "offset": 58}, "emotion": "surprised"}]}, {"id": "nuwayr", "anchor": "center", "dx": -30, "vest": true, "flip": true, "emotion": "thinking", "lookAt": "tala", "beats": [{"at": {"line": "ep01_s09_l010", "edge": "end", "offset": 4}, "lookAt": "deck"}]}, {"id": "salwan", "anchor": "gate", "dx": -50, "vest": true, "flip": true, "emotion": "thinking", "lookAt": "nuwayr"}], "lines": ["ep01_s09_l010"], "note": "وقفة بعد الجملة: هذا هو السؤال الصحيح.", "props": [{"id": "crate_stack", "x": 0.774, "y": 1290, "plane": "back"}, {"id": "horn_new", "x": 0.93, "values": {"tag": 1}}]},
 
 {"id":"ep01_s10_sh01","scene":10,"background":"mountain_path","flags":{"late":true},"padFrames":30,"transition":"dissolve","music":"sad_soft",
  "values":{"ferry_load":0,"dock_cargo":8},
@@ -955,17 +768,7 @@
  "sfx":[{"id":"splash_small","at":8},{"id":"bottom_tap","at":17,"gain":-4}],
  "note":"الكرة الثانية أصغر وتغرق أيضاً، ووجه تالة أقرب إلى الوعاء."},
 
-{"id":"ep01_s11_sh06","scene":11,"background":"workshop","padFrames":36,"music":null,"allowSilence":true,
- "camera":{"from":"close","to":"close","move":"push_in","focus":{"x":1290,"y":950,"h":460},"toFocus":{"x":1290,"y":965,"h":380}},
- "cuts":[{"at":{"line":"ep01_s11_l007","edge":"end","offset":14},"camera":{"from":"extreme_close","focus":{"x":1290,"y":1055,"h":180}}}],
- "characters":[
-  {"id":"tala","anchor":"tala_low","flip":true,"emotion":"thinking","lookAt":"water_bowl"},
-  {"id":"nuwayr","anchor":"nuwayr_low","emotion":"thinking","lookAt":"water_bowl"}
- ],
- "props":["clay_ball",{"id":"water_bowl","anchor":"water_bowl","values":{"content":[{"to":0},{"at":{"line":"ep01_s11_l007","offset":8},"to":5,"frames":0}],"drop":[{"to":0},{"at":{"line":"ep01_s11_l007","edge":"end","offset":0},"to":1,"frames":26}],"ripple":[{"to":0},{"at":{"line":"ep01_s11_l007","edge":"end","offset":14},"to":0.3,"frames":4}]}}],
- "lines":["ep01_s11_l007"],
- "sfx":[{"id":"splash_tiny","at":{"line":"ep01_s11_l007","edge":"end","offset":12}},{"id":"bottom_tap","at":{"line":"ep01_s11_l007","edge":"end","offset":26},"gain":-10}],
- "note":"كرة بحجم حبة حمّص: الصمت يُبرز لمسة القاع الخافتة."},
+{"id": "ep01_s11_sh06", "scene": 11, "background": "workshop", "padFrames": 36, "music": null, "allowSilence": true, "camera": {"from": "close", "to": "close", "move": "push_in", "focus": {"x": 1290, "y": 950, "h": 460}, "toFocus": {"x": 1290, "y": 965, "h": 380}}, "cuts": [{"at": {"line": "ep01_s11_l007", "edge": "end", "offset": 14}, "camera": {"from": "extreme_close", "focus": {"x": 1290, "y": 1055, "h": 180}}}], "characters": [{"id": "tala", "anchor": "tala_low", "flip": true, "emotion": "thinking", "lookAt": "water_bowl"}, {"id": "nuwayr", "anchor": "nuwayr_low", "emotion": "thinking", "lookAt": "water_bowl"}], "props": ["clay_ball", {"id": "water_bowl", "anchor": "water_bowl", "values": {"content": [{"to": 0}, {"at": {"line": "ep01_s11_l007", "edge": "end", "offset": 0}, "to": 5, "frames": 0}], "drop": [{"to": 0}, {"at": {"line": "ep01_s11_l007", "edge": "end", "offset": 0}, "to": 1, "frames": 26}], "ripple": [{"to": 0}, {"at": {"line": "ep01_s11_l007", "edge": "end", "offset": 14}, "to": 0.3, "frames": 4}]}}], "lines": ["ep01_s11_l007"], "sfx": [{"id": "splash_tiny", "at": {"line": "ep01_s11_l007", "edge": "end", "offset": 12}}, {"id": "bottom_tap", "at": {"line": "ep01_s11_l007", "edge": "end", "offset": 26}, "gain": -10}], "note": "كرة بحجم حبة حمّص: الصمت يُبرز لمسة القاع الخافتة."},
 
 {"id": "ep01_s11_sh07", "scene": 11, "background": "workshop", "padFrames": 4, "music": "curious", "camera": {"from": "close", "focus": {"x": 1390, "y": 965, "h": 460}}, "characters": [{"id": "tala", "anchor": "tala_low", "flip": true, "emotion": "surprised", "lookAt": "water_bowl", "beats": [{"at": {"line": "ep01_s11_l008", "offset": 34}, "lookAt": "nuwayr"}]}, {"id": "nuwayr", "anchor": "nuwayr_low", "emotion": "surprised", "lookAt": "water_bowl"}], "props": ["clay_ball", {"id": "water_bowl", "anchor": "water_bowl", "values": {"content": 5, "drop": 1}}], "lines": ["ep01_s11_l008"]},
 

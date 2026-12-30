@@ -132,14 +132,14 @@
     "to": "close",
     "move": "push_in",
     "focus": {
-     "x": 390,
-     "y": 895,
-     "h": 450
+     "x": 400,
+     "y": 955,
+     "h": 520
     },
     "toFocus": {
-     "x": 390,
-     "y": 900,
-     "h": 410
+     "x": 395,
+     "y": 965,
+     "h": 480
     }
    },
    "cuts": [
@@ -1463,11 +1463,11 @@
       "edge": "start",
       "offset": 8
      },
-     "gain": -8
+     "gain": -16
     }
    ],
    "titles": [],
-   "music": "playful",
+   "music": null,
    "leadFrames": 0,
    "gapFrames": 5,
    "padFrames": 10,
@@ -7130,7 +7130,21 @@
      ]
     }
    ],
-   "props": [],
+   "props": [
+    {
+     "id": "crate_stack",
+     "x": 0.774,
+     "y": 1290,
+     "plane": "back"
+    },
+    {
+     "id": "horn_new",
+     "x": 0.93,
+     "values": {
+      "tag": 1
+     }
+    }
+   ],
    "lines": [
     {
      "id": "ep01_s07_l001",
@@ -7268,7 +7282,21 @@
      "beats": []
     }
    ],
-   "props": [],
+   "props": [
+    {
+     "id": "crate_stack",
+     "x": 0.774,
+     "y": 1290,
+     "plane": "back"
+    },
+    {
+     "id": "horn_new",
+     "x": 0.93,
+     "values": {
+      "tag": 1
+     }
+    }
+   ],
    "lines": [
     {
      "id": "ep01_s07_l002",
@@ -7359,7 +7387,21 @@
      ]
     }
    ],
-   "props": [],
+   "props": [
+    {
+     "id": "crate_stack",
+     "x": 0.774,
+     "y": 1290,
+     "plane": "back"
+    },
+    {
+     "id": "horn_new",
+     "x": 0.93,
+     "values": {
+      "tag": 1
+     }
+    }
+   ],
    "lines": [
     {
      "id": "ep01_s07_l003",
@@ -7441,7 +7483,21 @@
      "beats": []
     }
    ],
-   "props": [],
+   "props": [
+    {
+     "id": "crate_stack",
+     "x": 0.774,
+     "y": 1290,
+     "plane": "back"
+    },
+    {
+     "id": "horn_new",
+     "x": 0.93,
+     "values": {
+      "tag": 1
+     }
+    }
+   ],
    "lines": [
     {
      "id": "ep01_s07_l004",
@@ -7536,7 +7592,21 @@
      ]
     }
    ],
-   "props": [],
+   "props": [
+    {
+     "id": "crate_stack",
+     "x": 0.774,
+     "y": 1290,
+     "plane": "back"
+    },
+    {
+     "id": "horn_new",
+     "x": 0.93,
+     "values": {
+      "tag": 1
+     }
+    }
+   ],
    "lines": [
     {
      "id": "ep01_s07_l005",
@@ -7647,7 +7717,21 @@
      "beats": []
     }
    ],
-   "props": [],
+   "props": [
+    {
+     "id": "crate_stack",
+     "x": 0.774,
+     "y": 1290,
+     "plane": "back"
+    },
+    {
+     "id": "horn_new",
+     "x": 0.93,
+     "values": {
+      "tag": 1
+     }
+    }
+   ],
    "lines": [
     {
      "id": "ep01_s07_l006",
@@ -7766,7 +7850,21 @@
      "beats": []
     }
    ],
-   "props": [],
+   "props": [
+    {
+     "id": "crate_stack",
+     "x": 0.774,
+     "y": 1290,
+     "plane": "back"
+    },
+    {
+     "id": "horn_new",
+     "x": 0.93,
+     "values": {
+      "tag": 1
+     }
+    }
+   ],
    "lines": [
     {
      "id": "ep01_s07_l007",
@@ -7920,10 +8018,23 @@
    ],
    "props": [
     {
+     "id": "crate_stack",
+     "x": 0.774,
+     "y": 1290,
+     "plane": "back"
+    },
+    {
      "id": "crate",
      "anchor": "flour_cart",
      "dx": -305,
      "y": 1530
+    },
+    {
+     "id": "horn_new",
+     "x": 0.93,
+     "values": {
+      "tag": 1
+     }
     }
    ],
    "lines": [
@@ -8050,7 +8161,21 @@
      ]
     }
    ],
-   "props": [],
+   "props": [
+    {
+     "id": "crate_stack",
+     "x": 0.774,
+     "y": 1290,
+     "plane": "back"
+    },
+    {
+     "id": "horn_new",
+     "x": 0.93,
+     "values": {
+      "tag": 1
+     }
+    }
+   ],
    "lines": [
     {
      "id": "ep01_s07_l009",
@@ -8187,7 +8312,21 @@
      "beats": []
     }
    ],
-   "props": [],
+   "props": [
+    {
+     "id": "crate_stack",
+     "x": 0.774,
+     "y": 1290,
+     "plane": "back"
+    },
+    {
+     "id": "horn_new",
+     "x": 0.93,
+     "values": {
+      "tag": 1
+     }
+    }
+   ],
    "lines": [
     {
      "id": "ep01_s07_l010",
@@ -8268,7 +8407,21 @@
    "transitionFrames": 12,
    "fadeOut": 0,
    "characters": [],
-   "props": [],
+   "props": [
+    {
+     "id": "crate_stack",
+     "x": 0.774,
+     "y": 1290,
+     "plane": "back"
+    },
+    {
+     "id": "horn_new",
+     "x": 0.93,
+     "values": {
+      "tag": 1
+     }
+    }
+   ],
    "lines": [],
    "sfx": [
     {
@@ -9462,6 +9615,12 @@
    ],
    "props": [
     {
+     "id": "crate_stack",
+     "x": 0.774,
+     "y": 1290,
+     "plane": "back"
+    },
+    {
      "id": "flour_cart",
      "anchor": "flour_cart",
      "scale": 0.64,
@@ -9479,6 +9638,13 @@
         "frames": 56
        }
       ]
+     }
+    },
+    {
+     "id": "horn_new",
+     "x": 0.93,
+     "values": {
+      "tag": 1
      }
     }
    ],
@@ -9631,9 +9797,22 @@
    ],
    "props": [
     {
+     "id": "crate_stack",
+     "x": 0.774,
+     "y": 1290,
+     "plane": "back"
+    },
+    {
      "id": "flour_cart",
      "anchor": "flour_cart",
      "scale": 0.64
+    },
+    {
+     "id": "horn_new",
+     "x": 0.93,
+     "values": {
+      "tag": 1
+     }
     }
    ],
    "lines": [
@@ -9736,9 +9915,22 @@
    ],
    "props": [
     {
+     "id": "crate_stack",
+     "x": 0.774,
+     "y": 1290,
+     "plane": "back"
+    },
+    {
      "id": "flour_cart",
      "anchor": "flour_cart",
      "scale": 0.64
+    },
+    {
+     "id": "horn_new",
+     "x": 0.93,
+     "values": {
+      "tag": 1
+     }
     }
    ],
    "lines": [
@@ -9862,9 +10054,22 @@
    ],
    "props": [
     {
+     "id": "crate_stack",
+     "x": 0.774,
+     "y": 1290,
+     "plane": "back"
+    },
+    {
      "id": "flour_cart",
      "anchor": "flour_cart",
      "scale": 0.64
+    },
+    {
+     "id": "horn_new",
+     "x": 0.93,
+     "values": {
+      "tag": 1
+     }
     }
    ],
    "lines": [
@@ -10036,7 +10241,21 @@
      ]
     }
    ],
-   "props": [],
+   "props": [
+    {
+     "id": "crate_stack",
+     "x": 0.774,
+     "y": 1290,
+     "plane": "back"
+    },
+    {
+     "id": "horn_new",
+     "x": 0.93,
+     "values": {
+      "tag": 1
+     }
+    }
+   ],
    "lines": [
     {
      "id": "ep01_s09_l006",
@@ -10188,7 +10407,21 @@
      "beats": []
     }
    ],
-   "props": [],
+   "props": [
+    {
+     "id": "crate_stack",
+     "x": 0.774,
+     "y": 1290,
+     "plane": "back"
+    },
+    {
+     "id": "horn_new",
+     "x": 0.93,
+     "values": {
+      "tag": 1
+     }
+    }
+   ],
    "lines": [
     {
      "id": "ep01_s09_l007",
@@ -10328,10 +10561,23 @@
    ],
    "props": [
     {
+     "id": "crate_stack",
+     "x": 0.774,
+     "y": 1290,
+     "plane": "back"
+    },
+    {
      "id": "crate",
      "anchor": "flour_cart",
      "dx": -305,
      "y": 1530
+    },
+    {
+     "id": "horn_new",
+     "x": 0.93,
+     "values": {
+      "tag": 1
+     }
     }
    ],
    "lines": [
@@ -10449,10 +10695,23 @@
    ],
    "props": [
     {
+     "id": "crate_stack",
+     "x": 0.774,
+     "y": 1290,
+     "plane": "back"
+    },
+    {
      "id": "captain_book",
      "anchor": "flour_cart",
      "dx": -280,
      "y": 1462
+    },
+    {
+     "id": "horn_new",
+     "x": 0.93,
+     "values": {
+      "tag": 1
+     }
     }
    ],
    "lines": [
@@ -10570,7 +10829,21 @@
      "beats": []
     }
    ],
-   "props": [],
+   "props": [
+    {
+     "id": "crate_stack",
+     "x": 0.774,
+     "y": 1290,
+     "plane": "back"
+    },
+    {
+     "id": "horn_new",
+     "x": 0.93,
+     "values": {
+      "tag": 1
+     }
+    }
+   ],
    "lines": [
     {
      "id": "ep01_s09_l010",
@@ -13025,8 +13298,8 @@
        {
         "at": {
          "line": "ep01_s11_l007",
-         "edge": "start",
-         "offset": 8
+         "edge": "end",
+         "offset": 0
         },
         "to": 5,
         "frames": 0
@@ -16169,7 +16442,7 @@
     {
      "id": "book_thud",
      "at": 2,
-     "gain": 0
+     "gain": -8
     },
     {
      "id": "boing",
@@ -16182,7 +16455,7 @@
     }
    ],
    "titles": [],
-   "music": "playful",
+   "music": null,
    "leadFrames": 0,
    "gapFrames": 5,
    "padFrames": 6,
@@ -26200,7 +26473,14 @@
      ]
     }
    ],
-   "props": [],
+   "props": [
+    {
+     "id": "horn_new",
+     "values": {
+      "tag": 1
+     }
+    }
+   ],
    "lines": [
     {
      "id": "ep01_s18_l013",
@@ -29769,6 +30049,11 @@
    ],
    "props": [
     {
+     "id": "pebble_boat",
+     "x": 0.866,
+     "y": 738
+    },
+    {
      "id": "papers"
     },
     {
@@ -29815,47 +30100,20 @@
    "values": {},
    "camera": {
     "from": "close",
-    "move": "static",
+    "to": "close",
+    "move": "push_in",
     "focus": {
-     "x": 1340,
-     "y": 840,
-     "h": 560
+     "x": 1600,
+     "y": 1000,
+     "h": 460
+    },
+    "toFocus": {
+     "x": 1620,
+     "y": 1005,
+     "h": 390
     }
    },
-   "cuts": [
-    {
-     "at": {
-      "line": "ep01_s22_l003",
-      "edge": "start",
-      "offset": 32
-     },
-     "camera": {
-      "from": "medium",
-      "move": "static",
-      "focus": {
-       "x": 1570,
-       "y": 790,
-       "h": 900
-      }
-     }
-    },
-    {
-     "at": {
-      "line": "ep01_s22_l003",
-      "edge": "start",
-      "offset": 80
-     },
-     "camera": {
-      "from": "close",
-      "move": "static",
-      "focus": {
-       "x": 1620,
-       "y": 1000,
-       "h": 400
-      }
-     }
-    }
-   ],
+   "cuts": [],
    "transition": "cut",
    "transitionFrames": 12,
    "fadeOut": 0,
@@ -29897,6 +30155,11 @@
     }
    ],
    "props": [
+    {
+     "id": "pebble_boat",
+     "x": 0.866,
+     "y": 738
+    },
     {
      "id": "chair_blanket"
     },
@@ -30015,6 +30278,11 @@
     }
    ],
    "props": [
+    {
+     "id": "pebble_boat",
+     "x": 0.866,
+     "y": 738
+    },
     {
      "id": "chair_blanket"
     },
@@ -30172,6 +30440,11 @@
    ],
    "props": [
     {
+     "id": "pebble_boat",
+     "x": 0.866,
+     "y": 738
+    },
+    {
      "id": "chair_blanket"
     },
     {
@@ -30309,9 +30582,25 @@
    ],
    "props": [
     {
+     "id": "chair_blanket"
+    },
+    {
+     "id": "pebble_boat",
+     "x": 0.866,
+     "y": 738
+    },
+    {
+     "id": "flower_pot",
+     "anchor": "tea_glass_desk",
+     "dx": -120,
+     "values": {
+      "flowers": 5
+     }
+    },
+    {
      "id": "bread_prints",
      "anchor": "tea_glass_desk",
-     "dx": -100
+     "dx": -70
     },
     {
      "id": "hand_prints",
@@ -30469,6 +30758,22 @@
    ],
    "props": [
     {
+     "id": "chair_blanket"
+    },
+    {
+     "id": "pebble_boat",
+     "x": 0.866,
+     "y": 738
+    },
+    {
+     "id": "flower_pot",
+     "anchor": "tea_glass_desk",
+     "dx": -120,
+     "values": {
+      "flowers": 5
+     }
+    },
+    {
      "id": "papers"
     },
     {
@@ -30482,7 +30787,7 @@
     {
      "id": "bread_prints",
      "anchor": "tea_glass_desk",
-     "dx": -100
+     "dx": -70
     },
     {
      "id": "hand_prints",

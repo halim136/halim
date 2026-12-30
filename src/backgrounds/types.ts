@@ -41,4 +41,6 @@ export type PropDef = {
   id: string;
   /** يُرسم والأصل (0,0) عند نقطة الارتكاز أو التعليق، بوحدات العالم. */
   Component: FC<{frame: number; secondary?: number; values?: Record<string, number>}>;
+  /** فيه كتابة أو أرقام: لا يُعكس حين تمسكه شخصية معكوسة. */
+  readable?: boolean;
 };

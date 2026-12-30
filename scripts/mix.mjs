@@ -41,7 +41,13 @@ main(async () => {
   };
   try {
     const voice = new Float32Array(len);
-    for (const s of tl.shots) for (const l of s.lines) add(voice, decode(path.join(pub, ...l.audio.split("/"))), l.from, tl.fps, 1);
+    const scriptFile = path.join(path.resolve(ROOT, o.dir ?? path.join("episodes", ep)), "script.json");
+    const gains = new Map(existsSync(scriptFile) ? E.parseWith(E.scriptSchema, readJson(scriptFile), "script.json").map((l) => [l.id, l.gain ?? 0]) : []);
+    for (const s of tl.shots) for (const l of s.lines) {
+      const gain = gains.get(l.id) ?? 0;
+      const post = gain ? ["-af", `volume=${gain}dB,alimiter=limit=0.84:level=disabled`] : [];
+      add(voice, decode(path.join(pub, ...l.audio.split("/")), [], post), l.from, tl.fps, 1);
+    }
     const inputs = [save("voice.f32", voice)];
 
     // المؤثرات
