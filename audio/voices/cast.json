@@ -17,7 +17,12 @@
         31,
         47
       ],
-      "chosen": 47
+      "chosen": 47,
+      "pace": {
+        "target": 7.8,
+        "power": 0.75,
+        "max": 1.42
+      }
     },
     "salwan": {
       "design": "A 60-year-old woman, warm deep mature voice, dignified veteran radio announcer, gentle humor, measured pace, clear Modern Standard Arabic",
@@ -45,7 +50,12 @@
         113,
         127
       ],
-      "chosen": 127
+      "chosen": 127,
+      "pace": {
+        "target": 7.8,
+        "power": 0.75,
+        "max": 1.42
+      }
     },
     "haddar": {
       "design": "A cheerful 50-year-old ferry captain, hearty warm baritone male voice, jolly and courteous, proud of his ship, clear Modern Standard Arabic",
@@ -55,7 +65,12 @@
         149,
         157
       ],
-      "chosen": 149
+      "chosen": 149,
+      "pace": {
+        "target": 7.8,
+        "power": 0.75,
+        "max": 1.42
+      }
     },
     "sunbula": {
       "design": "A lively 45-year-old woman baker at a busy market, loud cheerful expressive voice, talkative and excitable, clear Modern Standard Arabic",

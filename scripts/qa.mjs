@@ -4,7 +4,7 @@ import path from "node:path";
 import { loadEngine, ROOT } from "./lib/engine.mjs";
 import { args, episodeArg, findAudio, loudness, main, readJson, run } from "./lib/util.mjs";
 
-const USAGE = `node scripts/qa.mjs --episode <ep> [--target 1200] [--tolerance 30] [--file out/<ep>/final.mp4] [--public audio] [--dir episodes/<ep>]
+const USAGE = `node scripts/qa.mjs --episode <ep> [--target 600] [--tolerance 30] [--file out/<ep>/final.mp4] [--public audio] [--dir episodes/<ep>]
   --target 0  يتخطى فحص المدة المستهدفة ويكتفي بمطابقة timeline`;
 
 /** قراءة CSV بحقول بين علامتي اقتباس. */
@@ -33,7 +33,9 @@ main(async () => {
     public: { type: "string" }, dir: { type: "string" },
   }, USAGE);
   const ep = episodeArg(o.episode, USAGE);
-  const target = Number(o.target ?? 1200);
+  // الهدف 600 ث، إلا إن حدّد state/<ep>.json قيمة target_seconds (0 يتخطى الفحص).
+  const stateFile = path.join(ROOT, "state", `${ep}.json`);
+  const target = Number(o.target ?? (existsSync(stateFile) ? readJson(stateFile).target_seconds : undefined) ?? 600);
   const tol = Number(o.tolerance ?? 30);
   const pub = path.resolve(ROOT, o.public ?? "audio");
   const dir = path.resolve(ROOT, o.dir ?? path.join("episodes", ep));

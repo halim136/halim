@@ -7,7 +7,7 @@ npm run timeline -- --episode <ep>     يقرأ audio/clean/<ep>/<line_id>.wav �
 npm run lipsync  -- --episode <ep>     يحتاج RHUBARB_PATH
 npm run render   -- --episode <ep> [--scene 2] [--preview] [--browser <path>]
 npm run mix      -- --episode <ep> [--preview]
-npm run qa       -- --episode <ep> [--target 1200] [--tolerance 30]
+npm run qa       -- --episode <ep> [--target 600] [--tolerance 30]
 npm run studio                          تركيبة لكل حلقة، وMotionTest لكل الحركات
 ```
 

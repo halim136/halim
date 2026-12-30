@@ -1,9 +1,10 @@
 // ينظّف الحوار: audio/raw/<ep>/*.wav إلى audio/clean/<ep>/. قص أطراف صامتة، اختصار الوقفات الطويلة، ومستوى موحّد.
+// التسريع بلا تغيير طبقة الصوت: pace لكل شخصية في audio/voices/cast.json {target: حرف/ث، power، max}، والجملة الأبطأ تُسرَّع أكثر.
 // القص على العينات مباشرة: مرشح silenceremove في ffmpeg يتجمد أحياناً مع areverse.
 import { spawnSync } from "node:child_process";
 import { mkdirSync, readdirSync } from "node:fs";
 import path from "node:path";
-import { args, episodeArg, fail, main } from "./lib/util.mjs";
+import { args, episodeArg, fail, main, readJson } from "./lib/util.mjs";
 
 const USAGE = "node scripts/clean-voice.mjs --episode <ep> [--max-pause 0.45]";
 const SR = 48000;
@@ -44,11 +45,20 @@ export const keepRanges = (pcm, maxPause) => {
   return out;
 };
 
+/** معامل تسريع جملة من سرعتها الفعلية بالحروف في الثانية. */
+export const paceOf = (text, seconds, pace) => {
+  if (!pace) return 1;
+  const rate = Math.max(3.8, (text.match(/[\u0621-\u064A]/g)?.length ?? 0) / seconds);
+  return Math.min(pace.max, Math.max(1.04, (pace.target / rate) ** pace.power));
+};
+
 main(async () => {
   const o = args({ episode: { type: "string" }, "max-pause": { type: "string" } }, USAGE);
   const ep = episodeArg(o.episode, USAGE);
   const src = path.join("audio", "raw", ep), out = path.join("audio", "clean", ep);
   mkdirSync(out, { recursive: true });
+  const cast = readJson(path.join("audio", "voices", "cast.json")).characters;
+  const lines = new Map(readJson(path.join("episodes", ep, "script.json")).map((l) => [l.id, l]));
   let total = 0;
   for (const f of readdirSync(src).filter((n) => n.endsWith(".wav")).sort()) {
     const raw = ff(["-i", path.join(src, f), "-af", "highpass=f=70", "-ac", "1", "-ar", String(SR), "-f", "f32le", "-"]);
@@ -60,8 +70,11 @@ main(async () => {
       return Buffer.from(p.buffer);
     });
     const body = Buffer.concat(parts);
-    ff(["-f", "f32le", "-ar", String(SR), "-ac", "1", "-i", "-", "-af", "loudnorm=I=-18:TP=-2:LRA=9,aresample=48000", "-c:a", "pcm_s16le", path.join(out, f)], body);
-    const d = body.length / 4 / SR;
+    const line = lines.get(path.basename(f, ".wav"));
+    const speed = line ? paceOf(line.text, body.length / 4 / SR, cast[line.character]?.pace) : 1;
+    const stretch = speed > 1 ? `rubberband=tempo=${speed.toFixed(3)}:formant=preserved:pitchq=quality:transients=smooth,` : "";
+    ff(["-f", "f32le", "-ar", String(SR), "-ac", "1", "-i", "-", "-af", stretch + "loudnorm=I=-18:TP=-2:LRA=9,aresample=48000", "-c:a", "pcm_s16le", path.join(out, f)], body);
+    const d = body.length / 4 / SR / speed;
     total += d;
     console.log(f, `${(pcm.length / SR).toFixed(2)} → ${d.toFixed(2)} ث`);
   }
