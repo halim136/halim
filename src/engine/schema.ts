@@ -175,6 +175,21 @@ export const shotSfx = z.union([
   z.strictObject({id, at: atSchema.default(0), /** ديسيبل */ gain: z.number().min(-40).max(12).default(0)}),
 ]);
 
+/** كتابة على الشاشة. أرقام غربية. لا تكشف جواباً قبل نطقه. */
+const shotTitle = z.strictObject({
+  kind: z.enum(['title', 'note', 'step', 'summary']),
+  text: z.string().trim().min(1).max(90),
+  /** سطر ثانٍ لبطاقة العنوان. */
+  sub: z.string().optional(),
+  /** رقم الخطوة، ويحدد موضعها. */
+  n: z.number().int().min(1).max(5).optional(),
+  at: atSchema.default(0),
+  until: atSchema.optional(),
+  /** ظاهرة من اللقطة السابقة، فلا تُعاد حركة دخولها. */
+  held: z.boolean().default(false),
+}).refine((t) => t.kind !== 'step' || t.n !== undefined, {message: 'الخطوة تحتاج n'});
+export type ShotTitle = z.infer<typeof shotTitle>;
+
 export const shotSchema = z.strictObject({
   id,
   scene: z.number().int().positive(),
@@ -194,6 +209,7 @@ export const shotSchema = z.strictObject({
   props: z.array(shotProp).default([]),
   lines: z.array(id).default([]),
   sfx: z.array(shotSfx).default([]),
+  titles: z.array(shotTitle).default([]),
   /** معرّف ملف في audio/music. اللقطات المتجاورة بالمعرّف نفسه تتصل. */
   music: id.nullable().default(null),
   /** صمت الصورة قبل الجملة الأولى، وبين الجمل، وبعد الأخيرة. */

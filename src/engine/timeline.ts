@@ -74,6 +74,7 @@ const checkTimes = (s: TimelineShot): void => {
   const all: [string, At | undefined][] = [
     ...s.cuts.map((c) => ['cuts', c.at] as [string, At]),
     ...s.sfx.map((c) => ['sfx', c.at] as [string, At]),
+    ...s.titles.map((c) => ['titles', c.at] as [string, At]),
     ...s.props.flatMap((p) => [['props', p.from], ['props', p.until]] as [string, At | undefined][]),
     ...s.characters.flatMap((c) => [...c.beats.map((b) => [`${c.id}.beats`, b.at] as [string, At]), [`${c.id}.enter`, c.enter?.at], [`${c.id}.exit`, c.exit?.at]] as [string, At | undefined][]),
   ];

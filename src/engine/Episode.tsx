@@ -8,6 +8,7 @@ import {FontGate} from './font';
 import {backgroundOf, Scene} from './Scene';
 import {FPS, HEIGHT, lipsyncSchema, parseWith, timelineSchema, WIDTH} from './schema';
 import type {Lipsync, Timeline, TimelineShot} from './schema';
+import {Titles} from './Titles';
 
 export type EpisodeProps = {
   episode: string;
@@ -95,6 +96,7 @@ export const Episode: FC<EpisodeProps> = ({timeline, lipsync = {}, scene, captio
     <FontGate>
       <AbsoluteFill style={{background: '#000'}}>
         <Shot shot={shot} prev={shots[i - 1]} f={abs - shot.from} sceneFrom={sceneFrom} lipsync={lipsync} />
+        <Titles shot={shot} frame={abs - shot.from} />
         {captions ? <Captions shot={shot} frame={abs - shot.from} showNames={names} /> : null}
         <AudioTracks shots={shots} offset={offset} />
       </AbsoluteFill>
