@@ -1,0 +1,202 @@
+{
+  "episode": "ep01",
+  "series": "وادي الوهاميش",
+  "privacyStatus": "private",
+  "madeForKids": true,
+  "defaultLanguage": "ar",
+  "defaultAudioLanguage": "ar",
+  "categoryId": "27",
+  "video": "out/ep01/final.mp4",
+  "durationSeconds": 1112.08,
+  "title": "العبّارة العنيدة | وادي الوهاميش، الحلقة 1",
+  "titles": [
+    "العبّارة العنيدة | وادي الوهاميش، الحلقة 1",
+    "لماذا لا تغرق العبّارة الثقيلة؟ | وادي الوهاميش",
+    "هل كل ثقيل يغرق؟ تالة ونوير يجرّبان | وادي الوهاميش",
+    "كرة تغرق وقارب يطفو من القطعة نفسها | كرتون علمي للأطفال",
+    "كيف تطفو عبّارة ثقيلة؟ قصة وتجربة للأطفال | وادي الوهاميش"
+  ],
+  "description": "أعلنت تالة على الهواء: «كل ثقيل يغرق!» فتوقفت العبّارة، وتأخر الخبز، وكبر وهموش قلق اسمه بَقْباق. فهل كان الخبر صحيحاً؟ تالة ونوير يجرّبان ليعرفا.\n\nكرتون تعليمي بالعربية الفصحى المبسطة، لأعمار 7 إلى 12.\n\nماذا نتعلم؟\nبعد الحلقة يستطيع الطفل أن يشرح لماذا يطفو جسم ثقيل، وأن يجرّب ذلك بقطعة صلصال زيتي واحدة: مرة كرة، ومرة قارباً مجوّفاً.\n\nالتجربة في البيت: مع بالغ من البداية إلى النهاية\n• البالغ يملأ وعاءً بلاستيكياً، ويبقى بجانبه، ثم يفرغه فوراً.\n• الصلصال ليس للأكل.\n• القطع الصغيرة بعيدة عن الإخوة الصغار.\n• التجربة في الوعاء فقط، ولا نصنع أبداً قارباً نركبه.\n\nالفصول\n0:00 المفتاح الذي لا يسبح\n1:05 خبر ينتشر في السوق\n1:42 وهموش قلق يولد\n2:14 العبّارة تتوقف\n3:09 بوق على الرصيف\n4:20 خطة البصلة\n5:48 تالة ترفع صوتها\n6:33 سؤال نوير\n7:32 كرات الصلصال\n8:26 خوذة القبطان فُتات\n9:21 علامات على الوعاء\n10:42 نموذج وصناديق\n11:20 كم صندوقاً يحمل؟\n12:24 حفل وداع العبّارة\n13:25 الخالة سُنبلة تجرّب\n14:37 العبّارة والخط الأحمر\n16:20 برنامج تالة الليلة\n16:53 جرّبوا مع بالغ\n17:50 حصاة على الرف\n\nالمصادر\nNOAA، Build a boat: https://www.noaa.gov/office-education/outreach-communication/hands-on-science-activities/build-a-boat\nNOAA، Boat Building Challenge: https://cdn.oceanservice.noaa.gov/oceanserviceprod/education/for_fun/BoatBuildingChallenge.pdf\nNASA JPL: https://sealevel.jpl.nasa.gov/files/archive/activities/ts2ssac1.pdf\nNASA Glenn: https://www.grc.nasa.gov/www/k-12/WindTunnel/Activities/buoy_Archimedes.html\nTeachEngineering، الدرس: https://www.teachengineering.org/lessons/view/duk_float_mary_less\nTeachEngineering، النشاط: https://www.teachengineering.org/activities/view/duk_float_mary_act\nScience Foundation Ireland: https://www.sfi.ie/site-files/primary-science/media/pdfs/col/design_a_boat.pdf\nTransport for NSW، حمولة المراكب: https://www.nsw.gov.au/driving-boating-and-transport/waterways-safety-and-rules/before-you-go-boating/loading-your-vessel\nالأكاديمية الأمريكية لطب الأطفال، سلامة الماء: https://www.healthychildren.org/English/safety-prevention/at-play/Pages/Water-Safety-And-Young-Children.aspx\nالأكاديمية الأمريكية لطب الأطفال، سترات النجاة: https://www.healthychildren.org/English/safety-prevention/at-play/Pages/Life-Jackets-and-Life-Preservers.aspx\nCPSC، سلامة الأطفال قرب الماء: https://www.cpsc.gov/node/19830\nمستشفى سياتل للأطفال، سترات النجاة: https://www.seattlechildrens.org/health-safety/injury-prevention/life-jackets-for-children-and-teens/\n\nالنسب والتراخيص\n• الأصوات مولّدة بالذكاء الاصطناعي، من أوصاف مكتوبة لا من صوت شخص. Speech generated with VoxCPM2 by OpenBMB; AI-generated voice (Apache-2.0): https://huggingface.co/openbmb/VoxCPM2\n• الخط: Baloo Bhaijaan 2, Copyright 2019 The Baloo 2 Project Authors (https://github.com/EkType/Baloo2), SIL Open Font License 1.1\n• التصميم الأصلي لشخصية تالة صُنع بأداة Muse، ثم أُعيد رسمه للتحريك.\n• بقية الرسوم والموسيقى والمؤثرات عمل أصلي لهذه السلسلة.",
+  "chapters": [
+    {
+      "time": "0:00",
+      "seconds": 0,
+      "scene": 1,
+      "title": "المفتاح الذي لا يسبح"
+    },
+    {
+      "time": "1:05",
+      "seconds": 65,
+      "scene": 3,
+      "title": "خبر ينتشر في السوق"
+    },
+    {
+      "time": "1:42",
+      "seconds": 102,
+      "scene": 4,
+      "title": "وهموش قلق يولد"
+    },
+    {
+      "time": "2:14",
+      "seconds": 134,
+      "scene": 5,
+      "title": "العبّارة تتوقف"
+    },
+    {
+      "time": "3:09",
+      "seconds": 189,
+      "scene": 6,
+      "title": "بوق على الرصيف"
+    },
+    {
+      "time": "4:20",
+      "seconds": 260,
+      "scene": 7,
+      "title": "خطة البصلة"
+    },
+    {
+      "time": "5:48",
+      "seconds": 348,
+      "scene": 9,
+      "title": "تالة ترفع صوتها"
+    },
+    {
+      "time": "6:33",
+      "seconds": 393,
+      "scene": 10,
+      "title": "سؤال نوير"
+    },
+    {
+      "time": "7:32",
+      "seconds": 452,
+      "scene": 11,
+      "title": "كرات الصلصال"
+    },
+    {
+      "time": "8:26",
+      "seconds": 506,
+      "scene": 12,
+      "title": "خوذة القبطان فُتات"
+    },
+    {
+      "time": "9:21",
+      "seconds": 561,
+      "scene": 13,
+      "title": "علامات على الوعاء"
+    },
+    {
+      "time": "10:42",
+      "seconds": 642,
+      "scene": 14,
+      "title": "نموذج وصناديق"
+    },
+    {
+      "time": "11:20",
+      "seconds": 680,
+      "scene": 15,
+      "title": "كم صندوقاً يحمل؟"
+    },
+    {
+      "time": "12:24",
+      "seconds": 744,
+      "scene": 16,
+      "title": "حفل وداع العبّارة"
+    },
+    {
+      "time": "13:25",
+      "seconds": 805,
+      "scene": 17,
+      "title": "الخالة سُنبلة تجرّب"
+    },
+    {
+      "time": "14:37",
+      "seconds": 877,
+      "scene": 18,
+      "title": "العبّارة والخط الأحمر"
+    },
+    {
+      "time": "16:20",
+      "seconds": 980,
+      "scene": 20,
+      "title": "برنامج تالة الليلة"
+    },
+    {
+      "time": "16:53",
+      "seconds": 1013,
+      "scene": 21,
+      "title": "جرّبوا مع بالغ"
+    },
+    {
+      "time": "17:50",
+      "seconds": 1070,
+      "scene": 22,
+      "title": "حصاة على الرف"
+    }
+  ],
+  "tags": [
+    "وادي الوهاميش",
+    "العبّارة العنيدة",
+    "كرتون تعليمي",
+    "كرتون عربي",
+    "كرتون بالفصحى",
+    "علوم للأطفال",
+    "الطفو والغرق",
+    "لماذا تطفو السفن",
+    "تجربة الصلصال",
+    "تجارب علمية للأطفال",
+    "تجربة منزلية مع بالغ",
+    "تعليم الأطفال",
+    "قصص أطفال"
+  ],
+  "playlist": {
+    "title": "وادي الوهاميش | الحلقات الكاملة",
+    "description": "كرتون تعليمي بالعربية الفصحى المبسطة لأعمار 7 إلى 12. كل حلقة تعلّم شيئاً واحداً.",
+    "privacyStatus": "private"
+  },
+  "captions": [
+    {
+      "language": "ar",
+      "file": "out/ep01/publish/ar.srt"
+    }
+  ],
+  "thumbnails": [
+    "out/ep01/publish/thumb-1.png",
+    "out/ep01/publish/thumb-2.png",
+    "out/ep01/publish/thumb-3.png"
+  ],
+  "worksheet": "out/ep01/publish/worksheet.pdf",
+  "shorts": [
+    {
+      "file": "out/ep01/publish/short-1.mp4",
+      "title": "القطعة نفسها: تغرق أم تطفو؟",
+      "description": "التجربة مع بالغ دائماً، والصلصال ليس للأكل.\nمن الحلقة 1 «العبّارة العنيدة»، وادي الوهاميش.\nالأصوات مولّدة بالذكاء الاصطناعي (VoxCPM2 من OpenBMB). الخط: Baloo Bhaijaan 2 (OFL 1.1).",
+      "privacyStatus": "private",
+      "madeForKids": true
+    },
+    {
+      "file": "out/ep01/publish/short-2.mp4",
+      "title": "وُلد الآن... وهو قلق جداً!",
+      "description": "بَقْباق وهموش جديد، وفُتات يظن أنه وجد من هو أصغر منه.\nمن الحلقة 1 «العبّارة العنيدة»، وادي الوهاميش.\nالأصوات مولّدة بالذكاء الاصطناعي (VoxCPM2 من OpenBMB). الخط: Baloo Bhaijaan 2 (OFL 1.1).",
+      "privacyStatus": "private",
+      "madeForKids": true
+    },
+    {
+      "file": "out/ep01/publish/short-3.mp4",
+      "title": "لماذا طفا القارب، ووزنه لم يتغير؟",
+      "description": "التجربة مع بالغ دائماً، والصلصال ليس للأكل.\nمن الحلقة 1 «العبّارة العنيدة»، وادي الوهاميش.\nالأصوات مولّدة بالذكاء الاصطناعي (VoxCPM2 من OpenBMB). الخط: Baloo Bhaijaan 2 (OFL 1.1).",
+      "privacyStatus": "private",
+      "madeForKids": true
+    }
+  ],
+  "aiDisclosure": {
+    "inDescription": true,
+    "studioSetting": "يقرره المستخدم بعد قراءة نص السؤال في YouTube Studio",
+    "note": "صفحة السياسة الرسمية حُجبت في بيئة الإعداد. انظر checklist.md"
+  },
+  "policyReview": {
+    "date": "2026-12-30",
+    "officialPagesOpened": false,
+    "reason": "getaddrinfo ENOTFOUND support.google.com",
+    "basis": "نتائج WebSearch، مصدر ثانوي"
+  }
+}

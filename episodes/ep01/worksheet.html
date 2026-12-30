@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>ورقة نشاط: كرة أم قارب؟</title>
+<style>
+/*FONTS*/
+@page { size: A4; margin: 0; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: "Baloo Bhaijaan 2"; font-weight: 600; color: #000; background: #fff; font-size: 15px; line-height: 1.5; }
+.sheet { width: 210mm; height: 296.5mm; padding: 9mm 12mm 7mm; display: flex; flex-direction: column; gap: 9px; overflow: hidden; }
+h1 { font-weight: 800; font-size: 34px; line-height: 1.2; }
+h2 { font-weight: 800; font-size: 18.5px; line-height: 1.35; }
+.top { display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 3px solid #000; padding-bottom: 6px; }
+.name { font-size: 15px; line-height: 2; white-space: nowrap; }
+.dots { display: inline-block; width: 150px; border-bottom: 1.5px dotted #000; }
+.safe { border: 4px solid #000; border-radius: 12px; padding: 6px 14px 8px; }
+.safe h2 { display: flex; align-items: center; gap: 8px; }
+.safe ul { columns: 2; column-gap: 24px; list-style: none; }
+.safe li { break-inside: avoid; padding-right: 18px; position: relative; }
+.safe li::before { content: ""; position: absolute; right: 0; top: 6px; width: 10px; height: 10px; border: 2px solid #000; border-radius: 2px; }
+.row { display: flex; gap: 14px; }
+.box { border: 2px solid #000; border-radius: 12px; padding: 6px 14px 8px; }
+.tools { width: 38%; } .guess { flex: 1; }
+.tools ul { padding-right: 18px; }
+.opt { display: flex; align-items: center; gap: 10px; margin-top: 6px; }
+.opt b { width: 128px; font-weight: 800; }
+.tick { display: inline-block; width: 16px; height: 16px; border: 2px solid #000; border-radius: 3px; vertical-align: -3px; margin-left: 5px; }
+ol { list-style: none; counter-reset: n; display: grid; grid-template-columns: 1fr 1fr; gap: 8px 22px; margin-top: 5px; }
+ol li { counter-increment: n; position: relative; padding-right: 32px; }
+ol li::before { content: counter(n); position: absolute; right: 0; top: 0; box-sizing: border-box; width: 23px; height: 23px; line-height: 22px; border: 2px solid #000; border-radius: 50%; text-align: center; font-weight: 800; font-size: 14px; }
+table { width: 100%; border-collapse: collapse; margin-top: 5px; table-layout: fixed; }
+th, td { border: 2px solid #000; text-align: center; height: 40px; padding: 2px 6px; }
+th { font-weight: 800; border-bottom-width: 3px; height: 32px; }
+td svg { vertical-align: middle; margin-left: 8px; }
+.lines div { border-bottom: 1.5px dotted #000; height: 27px; }
+.draw { flex: 1; display: flex; flex-direction: column; }
+.foot { margin-top: auto; border-top: 1.5px solid #000; padding-top: 4px; font-size: 12px; display: flex; justify-content: space-between; }
+</style>
+</head>
+<body>
+<div class="sheet">
+  <div class="top">
+    <div><h1>كرة أم قارب؟</h1><div>ورقة نشاط من «وادي الوهاميش»، الحلقة 1: العبّارة العنيدة</div></div>
+    <div class="name">الاسم: <span class="dots"></span><br>التاريخ: <span class="dots" style="width:140px"></span></div>
+  </div>
+
+  <div class="safe">
+    <h2><svg width="26" height="24" viewBox="0 0 26 24"><path d="M13 2 24.5 22H1.5Z" fill="none" stroke="#000" stroke-width="2.6" stroke-linejoin="round"/><path d="M13 9v6" stroke="#000" stroke-width="2.8" stroke-linecap="round"/><circle cx="13" cy="18.6" r="1.6"/></svg>الأمان أولاً: لا نبدأ إلا مع بالغ</h2>
+    <ul>
+      <li>البالغ يملأ الوعاء، ويبقى بجانبه، ثم يفرغه فوراً.</li>
+      <li>لا نترك وعاء فيه ماء لحظة واحدة وحده.</li>
+      <li>الصلصال ليس للأكل، ولا نشرب الماء.</li>
+      <li>القطع الصغيرة بعيدة عن إخوتنا الصغار.</li>
+      <li>التجربة في وعاء فقط، ولا نصنع أبداً قارباً نركبه.</li>
+      <li>نمسح الماء المنسكب، ونغسل أيدينا في النهاية.</li>
+    </ul>
+  </div>
+
+  <div class="row">
+    <div class="box tools">
+      <h2>الأدوات</h2>
+      <ul>
+        <li>صلصال زيتي لا يتصلب، 50 إلى 60 غراماً</li>
+        <li>وعاء بلاستيكي أوسع من القارب</li>
+        <li>مناشف ورقية</li>
+        <li>قطع نقدية متشابهة</li>
+      </ul>
+    </div>
+    <div class="box guess">
+      <h2>توقّع ثم جرّب</h2>
+      <div>ضع علامة قبل أن تلمس الماء. التوقع الخاطئ مفيد أيضاً!</div>
+      <div class="opt"><b>كرة الصلصال</b><span><i class="tick"></i>ستطفو</span><span><i class="tick"></i>ستغرق</span></div>
+      <div class="opt"><b>قارب الصلصال</b><span><i class="tick"></i>سيطفو</span><span><i class="tick"></i>سيغرق</span></div>
+      <div class="opt" style="gap:4px">أتوقع هذا لأن<span class="dots" style="flex:1;height:18px"></span></div>
+    </div>
+  </div>
+
+  <div class="box">
+    <h2>الخطوات</h2>
+    <ol>
+      <li>يملأ البالغ الوعاء ويضعه على سطح ثابت.</li>
+      <li>كوّر قطعة الصلصال كلها، وأنزلها في الماء برفق.</li>
+      <li>أخرجها وجففها جيداً، واكتب ما رأيت.</li>
+      <li>اصنع من القطعة <b>نفسها</b> قارباً مجوّفاً رقيقاً، بجوانب عالية وبلا ثقوب.</li>
+      <li>ضع القارب على الماء برفق، واكتب ما رأيت.</li>
+      <li>أضف القطع النقدية واحدة واحدة، بالتساوي، وراقب القارب ينزل.</li>
+    </ol>
+    <div style="margin-top:5px">غرق القارب فوراً؟ ارفع جوانبه وسُدّ الثقوب، ثم جرّب من جديد.</div>
+  </div>
+
+  <div>
+    <h2>ماذا رأيت؟</h2>
+    <table>
+      <tr><th style="width:31%">الشكل</th><th>توقعي</th><th>ما حدث</th><th>هل تغيّر وزن القطعة؟</th></tr>
+      <tr><td><svg width="26" height="26"><circle cx="13" cy="13" r="10.5" fill="none" stroke="#000" stroke-width="2.2"/></svg>كرة</td><td></td><td></td><td></td></tr>
+      <tr><td><svg width="42" height="24"><path d="M3 4H39L32 20H10Z" fill="none" stroke="#000" stroke-width="2.2" stroke-linejoin="round"/></svg>قارب فارغ</td><td></td><td></td><td></td></tr>
+      <tr><td><svg width="42" height="28"><path d="M3 8H39L32 24H10Z" fill="none" stroke="#000" stroke-width="2.2" stroke-linejoin="round"/><circle cx="16" cy="5" r="3.4" fill="none" stroke="#000" stroke-width="1.8"/><circle cx="26" cy="5" r="3.4" fill="none" stroke="#000" stroke-width="1.8"/></svg>قارب مع قطع نقدية</td><td></td><td></td><td>عدد القطع: ........</td></tr>
+    </table>
+  </div>
+
+  <div class="lines">
+    <h2>سؤال للتفكير: لماذا طفا القارب، ووزنه لم يتغير؟</h2>
+    <div>تلميح: ماذا فعل القارب بالماء؟</div><div></div><div></div>
+  </div>
+
+  <div class="box draw"><h2>ارسم قاربك في الوعاء، وارسم خط الماء</h2></div>
+
+  <div class="foot"><span>للبالغ، بعد أن يجيب الطفل: الثقيل يطفو إذا أزاح ماءً وزنه يساوي وزنه قبل أن يغمره الماء.</span><span>وادي الوهاميش</span></div>
+</div>
+</body>
+</html>
