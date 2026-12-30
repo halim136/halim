@@ -10,20 +10,43 @@
     "padFrames": 34,
     "music": "playful",
     "camera": {
-      "from": "medium",
-      "to": "medium",
+      "from": "close",
+      "to": "close",
       "move": "push_in",
       "focus": {
-        "x": 800,
-        "y": 800,
-        "h": 900
+        "x": 390,
+        "y": 895,
+        "h": 450
       },
       "toFocus": {
-        "x": 711,
-        "y": 750,
-        "h": 800
+        "x": 390,
+        "y": 900,
+        "h": 410
       }
     },
+    "cuts": [
+      {
+        "at": {
+          "line": "ep01_s01_l001",
+          "offset": 56
+        },
+        "camera": {
+          "from": "medium",
+          "to": "medium",
+          "move": "push_in",
+          "focus": {
+            "x": 800,
+            "y": 800,
+            "h": 900
+          },
+          "toFocus": {
+            "x": 711,
+            "y": 750,
+            "h": 800
+          }
+        }
+      }
+    ],
     "characters": [
       {
         "id": "tala",
@@ -31,7 +54,7 @@
         "plane": "back",
         "motion": "point",
         "params": {
-          "aim": 10,
+          "aim": 26,
           "hand": "R"
         },
         "warm": 20,
@@ -59,14 +82,44 @@
         "plane": "back",
         "flip": true,
         "emotion": "neutral",
-        "lookAt": "futat"
+        "lookAt": "futat",
+        "beats": [
+          {
+            "at": {
+              "line": "ep01_s01_l001",
+              "offset": 98
+            },
+            "lookAt": {
+              "x": -0.7,
+              "y": 0.5
+            }
+          }
+        ]
       },
       {
         "id": "nuwayr",
         "anchor": "nuwayr_desk",
         "flip": true,
         "emotion": "neutral",
-        "lookAt": "futat"
+        "lookAt": "futat",
+        "beats": [
+          {
+            "at": {
+              "line": "ep01_s01_l001",
+              "offset": 90
+            },
+            "emotion": "thinking",
+            "lookAt": "tala"
+          },
+          {
+            "at": {
+              "line": "ep01_s01_l001",
+              "edge": "end",
+              "offset": 14
+            },
+            "emotion": "surprised"
+          }
+        ]
       },
       {
         "id": "futat",
@@ -342,7 +395,26 @@
         "x": 0.235,
         "plane": "back",
         "flip": true,
-        "emotion": "neutral"
+        "emotion": "neutral",
+        "beats": [
+          {
+            "at": {
+              "line": "ep01_s01_l003",
+              "offset": 58
+            },
+            "lookAt": {
+              "x": 0.6,
+              "y": -0.5
+            }
+          },
+          {
+            "at": {
+              "line": "ep01_s01_l003",
+              "offset": 112
+            },
+            "lookAt": "tala"
+          }
+        ]
       },
       {
         "id": "futat",
@@ -558,7 +630,26 @@
         "lookAt": {
           "x": 0.7,
           "y": -0.7
-        }
+        },
+        "beats": [
+          {
+            "at": {
+              "line": "ep01_s01_l005",
+              "offset": 96
+            },
+            "lookAt": "tala"
+          },
+          {
+            "at": {
+              "line": "ep01_s01_l005",
+              "offset": 128
+            },
+            "lookAt": {
+              "x": 0.7,
+              "y": -0.7
+            }
+          }
+        ]
       },
       {
         "id": "tala",
@@ -723,17 +814,34 @@
       {
         "id": "nuwayr",
         "anchor": "nuwayr_desk",
-        "emotion": "thinking"
+        "emotion": "thinking",
+        "beats": [
+          {
+            "at": {
+              "line": "ep01_s01_l007",
+              "offset": 70
+            },
+            "lookAt": "futat"
+          },
+          {
+            "at": {
+              "line": "ep01_s01_l007",
+              "offset": 104
+            },
+            "lookAt": "tala"
+          }
+        ]
       },
       {
         "id": "tala",
         "anchor": "tala_mic",
+        "view": "front",
         "flip": true,
         "emotion": "happy",
         "hold": "brass_key",
         "motion": "point",
         "params": {
-          "aim": 45,
+          "aim": 32,
           "hand": "R"
         },
         "lookAt": {
@@ -788,11 +896,22 @@
         "id": "nuwayr",
         "anchor": "nuwayr_desk",
         "emotion": "thinking",
-        "motion": "point",
-        "params": {
-          "aim": 60
-        },
+        "motion": "think",
         "beats": [
+          {
+            "at": {
+              "line": "ep01_s01_l008",
+              "offset": 30
+            },
+            "motion": "explain",
+            "params": {
+              "intensity": 0.7
+            },
+            "lookAt": {
+              "x": -0.8,
+              "y": -0.1
+            }
+          },
           {
             "at": {
               "line": "ep01_s01_l008",
@@ -809,7 +928,16 @@
         "anchor": "tala_mic",
         "flip": true,
         "emotion": "neutral",
-        "hold": "brass_key"
+        "hold": "brass_key",
+        "beats": [
+          {
+            "at": {
+              "line": "ep01_s01_l008",
+              "offset": 44
+            },
+            "emotion": "thinking"
+          }
+        ]
       },
       {
         "id": "futat",
@@ -847,17 +975,30 @@
               "line": "ep01_s01_l010"
             },
             "motion": "sad_slump",
-            "emotion": "sad"
+            "emotion": "sad",
+            "lookAt": {
+              "x": -0.3,
+              "y": 0.8
+            }
           }
         ]
       },
       {
         "id": "tala",
         "anchor": "tala_mic",
+        "dx": 80,
         "flip": true,
         "emotion": "neutral",
-        "motion": "lean_in",
-        "lookAt": "nuwayr"
+        "lookAt": "nuwayr",
+        "beats": [
+          {
+            "at": {
+              "line": "ep01_s01_l010",
+              "offset": 18
+            },
+            "emotion": "thinking"
+          }
+        ]
       },
       {
         "id": "futat",
@@ -1356,7 +1497,27 @@
         "id": "nuwayr",
         "anchor": "bakery_front_back",
         "flip": true,
-        "emotion": "neutral"
+        "emotion": "neutral",
+        "beats": [
+          {
+            "at": {
+              "line": "ep01_s03_l001",
+              "offset": 66
+            },
+            "emotion": "surprised"
+          },
+          {
+            "at": {
+              "line": "ep01_s03_l001",
+              "offset": 112
+            },
+            "emotion": "thinking",
+            "lookAt": {
+              "x": 0.8,
+              "y": 0
+            }
+          }
+        ]
       }
     ],
     "lines": [
@@ -1544,7 +1705,19 @@
         "lookAt": {
           "x": -0.8,
           "y": -0.2
-        }
+        },
+        "beats": [
+          {
+            "at": {
+              "line": "ep01_s03_l004",
+              "offset": 42
+            },
+            "lookAt": {
+              "x": 0.7,
+              "y": -0.1
+            }
+          }
+        ]
       }
     ],
     "props": [
@@ -1688,7 +1861,23 @@
       {
         "id": "sunbula",
         "anchor": "bakery_counter",
-        "emotion": "happy"
+        "emotion": "happy",
+        "beats": [
+          {
+            "at": {
+              "line": "ep01_s03_l006",
+              "offset": 16
+            },
+            "motion": "explain"
+          },
+          {
+            "at": {
+              "line": "ep01_s03_l006",
+              "offset": 50
+            },
+            "motion": "idle"
+          }
+        ]
       },
       {
         "id": "nuwayr",
@@ -1937,7 +2126,19 @@
         "motion": "proud_speech",
         "params": {
           "intensity": 1.3
-        }
+        },
+        "beats": [
+          {
+            "at": {
+              "line": "ep01_s03_l009",
+              "offset": 32
+            },
+            "motion": "idle",
+            "params": {
+              "intensity": 0.3
+            }
+          }
+        ]
       }
     ],
     "lines": [
@@ -2201,7 +2402,21 @@
         "size": 0.2,
         "flip": true,
         "emotion": "sad",
-        "lookAt": "futat"
+        "lookAt": "futat",
+        "beats": [
+          {
+            "at": {
+              "line": "ep01_s04_l002",
+              "offset": 56
+            },
+            "emotion": "scared",
+            "motion": "explain",
+            "params": {
+              "tempo": 0.6,
+              "intensity": 0.8
+            }
+          }
+        ]
       }
     ],
     "lines": [
@@ -2393,6 +2608,22 @@
         "h": 320
       }
     },
+    "cuts": [
+      {
+        "at": {
+          "line": "ep01_s04_l007",
+          "offset": 84
+        },
+        "camera": {
+          "from": "two_shot",
+          "focus": {
+            "x": 1600,
+            "y": 1330,
+            "h": 470
+          }
+        }
+      }
+    ],
     "characters": [
       {
         "id": "futat",
@@ -2420,7 +2651,24 @@
         "size": 0.2,
         "flip": true,
         "emotion": "sad",
-        "lookAt": "futat"
+        "lookAt": "futat",
+        "beats": [
+          {
+            "at": {
+              "line": "ep01_s04_l007",
+              "offset": 90
+            },
+            "emotion": "surprised"
+          },
+          {
+            "at": {
+              "line": "ep01_s04_l007",
+              "offset": 118
+            },
+            "motion": "lean_in",
+            "emotion": "sad"
+          }
+        ]
       }
     ],
     "lines": [
@@ -2535,7 +2783,8 @@
     "scene": 5,
     "background": "lake_dock",
     "flags": {
-      "crowd": true
+      "crowd": true,
+      "horn_cargo": true
     },
     "leadFrames": 4,
     "padFrames": 4,
@@ -2560,10 +2809,55 @@
       },
       "frames": 110
     },
+    "cuts": [
+      {
+        "at": {
+          "line": "ep01_s05_l001",
+          "offset": 104
+        },
+        "camera": {
+          "from": "close",
+          "to": "close",
+          "move": "push_in",
+          "focus": {
+            "x": 1860,
+            "y": 680,
+            "h": 520
+          },
+          "toFocus": {
+            "x": 1880,
+            "y": 680,
+            "h": 470
+          }
+        }
+      },
+      {
+        "at": {
+          "line": "ep01_s05_l001",
+          "offset": 205
+        },
+        "camera": {
+          "from": "medium",
+          "to": "medium",
+          "move": "push_in",
+          "focus": {
+            "x": 1440,
+            "y": 740,
+            "h": 1040
+          },
+          "toFocus": {
+            "x": 1420,
+            "y": 730,
+            "h": 960
+          }
+        }
+      }
+    ],
     "characters": [
       {
         "id": "haddar",
         "anchor": "center",
+        "dx": -180,
         "vest": true,
         "emotion": "happy",
         "motion": "wave",
@@ -2573,6 +2867,23 @@
             "at": {
               "line": "ep01_s05_l001",
               "offset": 60
+            },
+            "motion": "proud_speech"
+          },
+          {
+            "at": {
+              "line": "ep01_s05_l001",
+              "offset": 100
+            },
+            "motion": "idle",
+            "params": {
+              "intensity": 0.3
+            }
+          },
+          {
+            "at": {
+              "line": "ep01_s05_l001",
+              "offset": 203
             },
             "motion": "proud_speech"
           }
@@ -2601,7 +2912,8 @@
     "scene": 5,
     "background": "lake_dock",
     "flags": {
-      "crowd": true
+      "crowd": true,
+      "horn_cargo": true
     },
     "padFrames": 4,
     "music": "dock_calm",
@@ -2612,8 +2924,8 @@
       "from": "two_shot",
       "focus": {
         "x": 1640,
-        "y": 870,
-        "h": 1250
+        "y": 930,
+        "h": 1380
       }
     },
     "cuts": [
@@ -2638,7 +2950,16 @@
         "anchor": "center",
         "vest": true,
         "emotion": "surprised",
-        "lookAt": "baqbaq"
+        "lookAt": "baqbaq",
+        "beats": [
+          {
+            "at": {
+              "line": "ep01_s05_l002",
+              "offset": 30
+            },
+            "motion": "lean_in"
+          }
+        ]
       },
       {
         "id": "baqbaq",
@@ -2679,7 +3000,8 @@
     "scene": 5,
     "background": "lake_dock",
     "flags": {
-      "crowd": true
+      "crowd": true,
+      "horn_cargo": true
     },
     "padFrames": 4,
     "music": "dock_calm",
@@ -2690,8 +3012,8 @@
       "from": "medium",
       "focus": {
         "x": 1380,
-        "y": 800,
-        "h": 1080
+        "y": 860,
+        "h": 1200
       }
     },
     "cuts": [
@@ -2769,6 +3091,29 @@
       "move": "push_in",
       "focus": "baqbaq"
     },
+    "cuts": [
+      {
+        "at": {
+          "line": "ep01_s05_l005",
+          "offset": 74
+        },
+        "camera": {
+          "from": "close",
+          "to": "close",
+          "move": "push_in",
+          "focus": {
+            "x": 1960,
+            "y": 1130,
+            "h": 560
+          },
+          "toFocus": {
+            "x": 1960,
+            "y": 1130,
+            "h": 500
+          }
+        }
+      }
+    ],
     "characters": [
       {
         "id": "baqbaq",
@@ -2785,19 +3130,33 @@
         "lookAt": {
           "x": -0.7,
           "y": 0
-        }
+        },
+        "beats": [
+          {
+            "at": {
+              "line": "ep01_s05_l005",
+              "offset": 80
+            },
+            "motion": "sad_slump",
+            "lookAt": "camera"
+          }
+        ]
       }
     ],
     "lines": [
       "ep01_s05_l005"
-    ]
+    ],
+    "flags": {
+      "horn_cargo": true
+    }
   },
   {
     "id": "ep01_s05_sh05",
     "scene": 5,
     "background": "lake_dock",
     "flags": {
-      "crowd": true
+      "crowd": true,
+      "horn_cargo": true
     },
     "padFrames": 4,
     "music": "tension_light",
@@ -2855,7 +3214,8 @@
     "scene": 5,
     "background": "lake_dock",
     "flags": {
-      "crowd": true
+      "crowd": true,
+      "horn_cargo": true
     },
     "padFrames": 4,
     "music": "dock_calm",
@@ -2865,9 +3225,9 @@
     "camera": {
       "from": "medium",
       "focus": {
-        "x": 1470,
-        "y": 740,
-        "h": 1040
+        "x": 1500,
+        "y": 890,
+        "h": 1300
       }
     },
     "characters": [
@@ -2884,11 +3244,7 @@
               "line": "ep01_s05_l007",
               "offset": 14
             },
-            "motion": "point",
-            "params": {
-              "aim": 30,
-              "hand": "L"
-            }
+            "motion": "cover_mouth"
           },
           {
             "at": {
@@ -2988,7 +3344,10 @@
         "gain": -4
       }
     ],
-    "note": "نرى خط الماء والخط الأحمر فوقه: الملاحظة صحيحة والتفسير خاطئ."
+    "note": "نرى خط الماء والخط الأحمر فوقه: الملاحظة صحيحة والتفسير خاطئ.",
+    "flags": {
+      "horn_cargo": true
+    }
   },
   {
     "id": "ep01_s05_sh08",
@@ -3025,6 +3384,19 @@
           },
           "to": 3,
           "frames": 48
+        }
+      ],
+      "horn_cargo": [
+        {
+          "to": 1
+        },
+        {
+          "at": {
+            "line": "ep01_s05_l009",
+            "offset": 46
+          },
+          "to": 0,
+          "frames": 0
         }
       ]
     },
@@ -3095,9 +3467,29 @@
           "line": "ep01_s05_l009",
           "offset": 60
         }
+      },
+      {
+        "id": "pop",
+        "at": {
+          "line": "ep01_s05_l009",
+          "offset": 46
+        },
+        "gain": -8
       }
     ],
-    "note": "كل حمل ينتقل إلى الرصيف ترتفع العبّارة معه بنعومة. لا نرى أحداً يعبر البوابة."
+    "note": "كل حمل ينتقل إلى الرصيف ترتفع العبّارة معه بنعومة. لا نرى أحداً يعبر البوابة.",
+    "props": [
+      {
+        "id": "horn_new",
+        "values": {
+          "tag": 1
+        },
+        "from": {
+          "line": "ep01_s05_l009",
+          "offset": 46
+        }
+      }
+    ]
   },
   {
     "id": "ep01_s05_sh09",
@@ -3181,6 +3573,14 @@
           "line": "ep01_s05_l010",
           "edge": "end",
           "offset": -6
+        }
+      }
+    ],
+    "props": [
+      {
+        "id": "horn_new",
+        "values": {
+          "tag": 1
         }
       }
     ]
@@ -3279,7 +3679,15 @@
         }
       }
     ],
-    "note": "العبّارة تصعد آخر درجة وسطح البحيرة ثابت، ثم تأثر سُنبلة."
+    "note": "العبّارة تصعد آخر درجة وسطح البحيرة ثابت، ثم تأثر سُنبلة.",
+    "props": [
+      {
+        "id": "horn_new",
+        "values": {
+          "tag": 1
+        }
+      }
+    ]
   },
   {
     "id": "ep01_s05_sh11",
@@ -3322,11 +3730,36 @@
         "lookAt": {
           "x": -0.8,
           "y": 0
-        }
+        },
+        "beats": [
+          {
+            "at": {
+              "line": "ep01_s05_l012",
+              "offset": 30
+            },
+            "motion": "explain",
+            "params": {
+              "tempo": 0.6
+            }
+          },
+          {
+            "at": {
+              "line": "ep01_s05_l012",
+              "offset": 74
+            },
+            "motion": "lean_in",
+            "lookAt": "camera"
+          }
+        ]
       }
     ],
     "props": [
-      "horn_new"
+      {
+        "id": "horn_new",
+        "values": {
+          "tag": 1
+        }
+      }
     ],
     "lines": [
       "ep01_s05_l012"
@@ -3395,7 +3828,12 @@
       }
     ],
     "props": [
-      "horn_new"
+      {
+        "id": "horn_new",
+        "values": {
+          "tag": 1
+        }
+      }
     ],
     "lines": [],
     "sfx": [
@@ -3450,6 +3888,7 @@
       {
         "id": "tala",
         "anchor": "center",
+        "dx": -290,
         "emotion": "happy",
         "motion": "proud_speech",
         "params": {
@@ -3557,8 +3996,7 @@
             "at": {
               "line": "ep01_s06_l003"
             },
-            "emotion": "surprised",
-            "motion": "lean_in"
+            "emotion": "surprised"
           }
         ]
       }
@@ -3611,7 +4049,15 @@
       }
     },
     "props": [
-      "horn_new"
+      {
+        "id": "crate_stack"
+      },
+      {
+        "id": "horn_new",
+        "values": {
+          "tag": 1
+        }
+      }
     ],
     "lines": [],
     "sfx": [
@@ -3690,7 +4136,27 @@
         "dx": 190,
         "flip": true,
         "emotion": "surprised",
+        "lookAt": {
+          "x": -0.3,
+          "y": -0.7
+        },
         "beats": [
+          {
+            "at": {
+              "line": "ep01_s06_l004",
+              "offset": 44
+            },
+            "lookAt": "nuwayr"
+          },
+          {
+            "at": {
+              "line": "ep01_s06_l004",
+              "edge": "end",
+              "offset": -6
+            },
+            "emotion": "happy",
+            "lookAt": "camera"
+          },
           {
             "at": {
               "line": "ep01_s06_l005"
@@ -3845,14 +4311,14 @@
       "to": "medium",
       "move": "push_in",
       "focus": {
-        "x": 720,
+        "x": 740,
         "y": 800,
-        "h": 800
+        "h": 820
       },
       "toFocus": {
-        "x": 710,
+        "x": 730,
         "y": 760,
-        "h": 660
+        "h": 700
       }
     },
     "characters": [
@@ -3860,12 +4326,24 @@
         "id": "nuwayr",
         "anchor": "window",
         "dx": -150,
-        "emotion": "sad"
+        "emotion": "sad",
+        "beats": [
+          {
+            "at": {
+              "line": "ep01_s06_l008",
+              "offset": 34
+            },
+            "lookAt": {
+              "x": 0.3,
+              "y": -0.8
+            }
+          }
+        ]
       },
       {
         "id": "tala",
         "anchor": "window",
-        "dx": 190,
+        "dx": 310,
         "flip": true,
         "emotion": "sad",
         "motion": "point",
@@ -3938,7 +4416,26 @@
         "id": "nuwayr",
         "anchor": "window",
         "dx": -150,
-        "emotion": "sad"
+        "emotion": "sad",
+        "beats": [
+          {
+            "at": {
+              "line": "ep01_s06_l009",
+              "offset": 58
+            },
+            "lookAt": {
+              "x": 0.3,
+              "y": -0.7
+            }
+          },
+          {
+            "at": {
+              "line": "ep01_s06_l009",
+              "offset": 104
+            },
+            "lookAt": "tala"
+          }
+        ]
       },
       {
         "id": "tala",
@@ -4007,7 +4504,32 @@
     "lines": [
       "ep01_s06_l010"
     ],
-    "note": "نكتة الحمار العالق مؤجلة: لا رسم له بعد."
+    "note": "القطع إلى النافذة: حمار عالق في الطريق الضيق.",
+    "cuts": [
+      {
+        "at": {
+          "line": "ep01_s06_l010",
+          "offset": 34
+        },
+        "camera": {
+          "from": "medium",
+          "focus": {
+            "x": 530,
+            "y": 545,
+            "h": 745
+          }
+        }
+      }
+    ],
+    "props": [
+      {
+        "id": "donkey_stuck",
+        "x": 0.2222,
+        "y": 735,
+        "plane": "back",
+        "scale": 0.8
+      }
+    ]
   },
   {
     "id": "ep01_s06_sh11",
@@ -4023,14 +4545,14 @@
       "to": "close",
       "move": "push_in",
       "focus": {
-        "x": 680,
+        "x": 690,
         "y": 790,
-        "h": 760
+        "h": 780
       },
       "toFocus": {
-        "x": 470,
-        "y": 720,
-        "h": 480
+        "x": 620,
+        "y": 740,
+        "h": 600
       }
     },
     "characters": [
@@ -4041,8 +4563,9 @@
         "emotion": "thinking",
         "motion": "point",
         "params": {
-          "aim": 40
+          "aim": -4
         },
+        "warm": 14,
         "attachments": [
           {
             "slot": "handR",
@@ -4070,13 +4593,33 @@
       {
         "id": "tala",
         "anchor": "window",
-        "dx": 190,
+        "dx": 300,
         "flip": true,
         "emotion": "surprised",
         "lookAt": {
           "x": -0.3,
           "y": -0.7
-        }
+        },
+        "beats": [
+          {
+            "at": {
+              "line": "ep01_s06_l011",
+              "offset": 56
+            },
+            "lookAt": "nuwayr"
+          },
+          {
+            "at": {
+              "line": "ep01_s06_l011",
+              "offset": 114
+            },
+            "emotion": "scared",
+            "lookAt": {
+              "x": -0.3,
+              "y": -0.7
+            }
+          }
+        ]
       }
     ],
     "lines": [
@@ -4126,7 +4669,7 @@
       {
         "id": "baqbaq",
         "anchor": "center",
-        "dx": 620,
+        "dx": 330,
         "size": 1.1,
         "vest": true,
         "flip": true,
@@ -4141,7 +4684,15 @@
       }
     ],
     "props": [
-      "horn_new"
+      {
+        "id": "crate_stack"
+      },
+      {
+        "id": "horn_new",
+        "values": {
+          "tag": 1
+        }
+      }
     ],
     "lines": [],
     "sfx": [
@@ -4445,7 +4996,24 @@
         "id": "salwan",
         "anchor": "salwan_desk",
         "emotion": "thinking",
-        "lookAt": "door"
+        "lookAt": "door",
+        "beats": [
+          {
+            "at": {
+              "line": "ep01_s06_l015",
+              "offset": 46
+            },
+            "motion": "lean_in"
+          },
+          {
+            "at": {
+              "line": "ep01_s06_l015",
+              "edge": "end",
+              "offset": -4
+            },
+            "lookAt": "camera"
+          }
+        ]
       }
     ],
     "lines": [
@@ -4486,7 +5054,7 @@
       },
       "toFocus": {
         "x": 1140,
-        "y": 820,
+        "y": 785,
         "h": 1220
       }
     },
@@ -4501,14 +5069,42 @@
         "id": "tala",
         "anchor": "mid_left",
         "vest": true,
-        "emotion": "happy"
+        "emotion": "happy",
+        "beats": [
+          {
+            "at": {
+              "line": "ep01_s07_l001",
+              "offset": 40
+            },
+            "lookAt": {
+              "x": 0.2,
+              "y": 0.9
+            }
+          },
+          {
+            "at": {
+              "line": "ep01_s07_l001",
+              "offset": 72
+            },
+            "lookAt": "haddar"
+          }
+        ]
       },
       {
         "id": "salwan",
         "anchor": "center",
         "dx": -60,
         "vest": true,
-        "emotion": "neutral"
+        "emotion": "neutral",
+        "beats": [
+          {
+            "at": {
+              "line": "ep01_s07_l001",
+              "offset": 50
+            },
+            "lookAt": "tala"
+          }
+        ]
       },
       {
         "id": "haddar",
@@ -4525,9 +5121,17 @@
             },
             "motion": "point",
             "params": {
-              "aim": -5
+              "aim": -32
             },
             "lookAt": "tala"
+          },
+          {
+            "at": {
+              "line": "ep01_s07_l001",
+              "offset": 108
+            },
+            "motion": "idle",
+            "lookAt": "camera"
           }
         ]
       }
@@ -4833,8 +5437,8 @@
       "from": "two_shot",
       "focus": {
         "x": 800,
-        "y": 880,
-        "h": 860
+        "y": 800,
+        "h": 900
       }
     },
     "characters": [
@@ -4843,7 +5447,26 @@
         "anchor": "left",
         "vest": true,
         "emotion": "thinking",
-        "hold": "onion"
+        "hold": "onion",
+        "beats": [
+          {
+            "at": {
+              "line": "ep01_s07_l006",
+              "offset": 52
+            },
+            "lookAt": {
+              "x": 0.4,
+              "y": 0.7
+            }
+          },
+          {
+            "at": {
+              "line": "ep01_s07_l006",
+              "offset": 84
+            },
+            "lookAt": "salwan"
+          }
+        ]
       },
       {
         "id": "tala",
@@ -5125,9 +5748,9 @@
         "h": 1300
       },
       "toFocus": {
-        "x": 1360,
-        "y": 800,
-        "h": 1130
+        "x": 1330,
+        "y": 745,
+        "h": 1150
       }
     },
     "characters": [
@@ -5142,6 +5765,7 @@
       {
         "id": "tala",
         "anchor": "mid_left",
+        "dx": -50,
         "vest": true,
         "emotion": "happy",
         "motion": "wave",
@@ -5150,7 +5774,7 @@
       {
         "id": "salwan",
         "anchor": "center",
-        "dx": -60,
+        "dx": -150,
         "vest": true,
         "emotion": "neutral",
         "lookAt": "haddar"
@@ -5158,6 +5782,7 @@
       {
         "id": "haddar",
         "anchor": "gate",
+        "dx": 110,
         "vest": true,
         "flip": true,
         "emotion": "sad",
@@ -5411,8 +6036,8 @@
       "from": "close",
       "focus": {
         "x": 1560,
-        "y": 1360,
-        "h": 400
+        "y": 1350,
+        "h": 440
       }
     },
     "characters": [
@@ -5423,9 +6048,10 @@
         "emotion": "angry",
         "attachments": [
           {
-            "slot": "handR",
+            "slot": "horn",
             "prop": "cushion_onion",
-            "scale": 0.5
+            "scale": 0.6,
+            "tilt": 0
           }
         ],
         "beats": [
@@ -5469,8 +6095,8 @@
       "from": "medium",
       "focus": {
         "x": 900,
-        "y": 780,
-        "h": 880
+        "y": 755,
+        "h": 900
       }
     },
     "cuts": [
@@ -5643,14 +6269,37 @@
         "lookAt": {
           "x": -0.9,
           "y": -0.2
-        }
+        },
+        "beats": [
+          {
+            "at": {
+              "line": "ep01_s08_l005",
+              "offset": 42
+            },
+            "motion": "explain",
+            "emotion": "happy",
+            "params": {
+              "intensity": 0.8
+            }
+          }
+        ]
       },
       {
         "id": "nuwayr",
         "anchor": "center",
         "dx": 130,
         "flip": true,
-        "emotion": "neutral"
+        "emotion": "neutral",
+        "beats": [
+          {
+            "at": {
+              "line": "ep01_s08_l005",
+              "offset": 50
+            },
+            "emotion": "surprised",
+            "lookAt": "tala"
+          }
+        ]
       }
     ],
     "lines": [
@@ -5874,7 +6523,7 @@
         "emotion": "sad",
         "motion": "point",
         "params": {
-          "aim": 25,
+          "aim": 8,
           "intensity": 1.3
         },
         "lookAt": "sign",
@@ -5937,9 +6586,9 @@
         "h": 780
       },
       "toFocus": {
-        "x": 1390,
-        "y": 740,
-        "h": 500
+        "x": 1460,
+        "y": 750,
+        "h": 560
       }
     },
     "characters": [
@@ -6083,18 +6732,35 @@
     },
     "camera": {
       "from": "wide",
+      "to": "wide",
+      "move": "push_in",
       "focus": {
-        "x": 1480,
+        "x": 1440,
         "y": 810,
-        "h": 1560
-      }
+        "h": 1600
+      },
+      "toFocus": {
+        "x": 1400,
+        "y": 815,
+        "h": 1460
+      },
+      "delay": 30
     },
     "characters": [
       {
         "id": "sunbula",
         "anchor": "left",
         "vest": true,
-        "emotion": "surprised"
+        "emotion": "surprised",
+        "beats": [
+          {
+            "at": {
+              "line": "ep01_s09_l001",
+              "offset": 46
+            },
+            "emotion": "thinking"
+          }
+        ]
       },
       {
         "id": "tala",
@@ -6123,7 +6789,16 @@
         "dx": -150,
         "vest": true,
         "flip": true,
-        "emotion": "neutral"
+        "emotion": "neutral",
+        "beats": [
+          {
+            "at": {
+              "line": "ep01_s09_l001",
+              "offset": 88
+            },
+            "lookAt": "nuwayr"
+          }
+        ]
       },
       {
         "id": "baqbaq",
@@ -6132,7 +6807,16 @@
         "size": 1.6,
         "vest": true,
         "flip": true,
-        "emotion": "sad"
+        "emotion": "sad",
+        "beats": [
+          {
+            "at": {
+              "line": "ep01_s09_l001",
+              "offset": 50
+            },
+            "motion": "sad_slump"
+          }
+        ]
       }
     ],
     "props": [
@@ -6374,13 +7058,14 @@
       {
         "id": "nuwayr",
         "anchor": "center",
-        "dx": -100,
+        "dx": -200,
         "vest": true,
         "emotion": "surprised",
         "motion": "point",
         "params": {
-          "aim": 36
+          "aim": -4
         },
+        "warm": 14,
         "attachments": [
           {
             "slot": "handR",
@@ -6461,23 +7146,90 @@
         "h": 1080
       },
       "toFocus": {
-        "x": 1720,
-        "y": 660,
-        "h": 860
+        "x": 1690,
+        "y": 740,
+        "h": 1000
       }
     },
+    "cuts": [
+      {
+        "at": {
+          "line": "ep01_s09_l006",
+          "offset": 101
+        },
+        "camera": {
+          "from": "close",
+          "to": "close",
+          "move": "push_in",
+          "focus": {
+            "x": 1770,
+            "y": 900,
+            "h": 440
+          },
+          "toFocus": {
+            "x": 1770,
+            "y": 900,
+            "h": 390
+          }
+        }
+      },
+      {
+        "at": {
+          "line": "ep01_s09_l006",
+          "offset": 170
+        },
+        "camera": {
+          "from": "medium",
+          "focus": {
+            "x": 560,
+            "y": 790,
+            "h": 640
+          }
+        }
+      },
+      {
+        "at": {
+          "line": "ep01_s09_l006",
+          "offset": 214
+        },
+        "camera": {
+          "from": "close",
+          "to": "close",
+          "move": "push_in",
+          "focus": {
+            "x": 1990,
+            "y": 580,
+            "h": 620
+          },
+          "toFocus": {
+            "x": 1980,
+            "y": 570,
+            "h": 580
+          }
+        }
+      }
+    ],
     "characters": [
       {
         "id": "salwan",
         "anchor": "gate",
-        "dx": -250,
+        "dx": -370,
         "vest": true,
-        "emotion": "neutral"
+        "emotion": "neutral",
+        "beats": [
+          {
+            "at": {
+              "line": "ep01_s09_l006",
+              "offset": 30
+            },
+            "lookAt": "haddar"
+          }
+        ]
       },
       {
         "id": "haddar",
         "anchor": "mid_right",
-        "dx": -270,
+        "dx": -180,
         "vest": true,
         "flip": true,
         "emotion": "happy",
@@ -6527,9 +7279,9 @@
     "camera": {
       "from": "medium",
       "focus": {
-        "x": 1800,
-        "y": 660,
-        "h": 860
+        "x": 1780,
+        "y": 680,
+        "h": 900
       }
     },
     "cuts": [
@@ -6548,7 +7300,7 @@
             "h": 620
           },
           "toFocus": {
-            "x": 730,
+            "x": 610,
             "y": 670,
             "h": 620
           }
@@ -6565,14 +7317,14 @@
           "to": "close",
           "move": "push_in",
           "focus": {
-            "x": 1810,
-            "y": 560,
-            "h": 660
+            "x": 1990,
+            "y": 570,
+            "h": 620
           },
           "toFocus": {
-            "x": 1810,
-            "y": 540,
-            "h": 560
+            "x": 1990,
+            "y": 550,
+            "h": 580
           }
         }
       }
@@ -6581,7 +7333,7 @@
       {
         "id": "haddar",
         "anchor": "mid_right",
-        "dx": -270,
+        "dx": -180,
         "vest": true,
         "flip": true,
         "emotion": "neutral",
@@ -6606,7 +7358,7 @@
       {
         "id": "salwan",
         "anchor": "gate",
-        "dx": -250,
+        "dx": -370,
         "vest": true,
         "flip": true,
         "emotion": "neutral"
@@ -6862,7 +7614,16 @@
         "anchor": "mid_left",
         "vest": true,
         "emotion": "sad",
-        "lookAt": "nuwayr"
+        "lookAt": "nuwayr",
+        "beats": [
+          {
+            "at": {
+              "line": "ep01_s09_l010",
+              "offset": 58
+            },
+            "emotion": "surprised"
+          }
+        ]
       },
       {
         "id": "nuwayr",
@@ -6984,7 +7745,16 @@
         "lookAt": {
           "x": -0.2,
           "y": 0.7
-        }
+        },
+        "beats": [
+          {
+            "at": {
+              "line": "ep01_s10_l001",
+              "offset": 84
+            },
+            "lookAt": "tala"
+          }
+        ]
       }
     ],
     "lines": [
@@ -7058,7 +7828,26 @@
         "lookAt": {
           "x": -0.2,
           "y": 0.8
-        }
+        },
+        "beats": [
+          {
+            "at": {
+              "line": "ep01_s10_l002",
+              "offset": 42
+            },
+            "lookAt": "ferry"
+          },
+          {
+            "at": {
+              "line": "ep01_s10_l002",
+              "offset": 88
+            },
+            "lookAt": {
+              "x": -0.3,
+              "y": 0.8
+            }
+          }
+        ]
       }
     ],
     "lines": [
@@ -7094,6 +7883,43 @@
         "h": 580
       }
     },
+    "cuts": [
+      {
+        "at": {
+          "line": "ep01_s10_l004",
+          "offset": 97
+        },
+        "camera": {
+          "from": "close",
+          "to": "close",
+          "move": "push_in",
+          "focus": {
+            "x": 1270,
+            "y": 850,
+            "h": 480
+          },
+          "toFocus": {
+            "x": 1270,
+            "y": 850,
+            "h": 450
+          }
+        }
+      },
+      {
+        "at": {
+          "line": "ep01_s10_l004",
+          "offset": 134
+        },
+        "camera": {
+          "from": "close",
+          "focus": {
+            "x": 520,
+            "y": 870,
+            "h": 500
+          }
+        }
+      }
+    ],
     "characters": [
       {
         "id": "tala",
@@ -7101,7 +7927,16 @@
         "motion": "sit",
         "warm": 30,
         "emotion": "surprised",
-        "lookAt": "nuwayr"
+        "lookAt": "nuwayr",
+        "beats": [
+          {
+            "at": {
+              "line": "ep01_s10_l004",
+              "offset": 100
+            },
+            "lookAt": "ferry"
+          }
+        ]
       },
       {
         "id": "nuwayr",
@@ -7153,11 +7988,41 @@
     "camera": {
       "from": "two_shot",
       "focus": {
-        "x": 890,
-        "y": 950,
-        "h": 860
+        "x": 800,
+        "y": 930,
+        "h": 760
       }
     },
+    "cuts": [
+      {
+        "at": {
+          "line": "ep01_s10_l006",
+          "offset": -3
+        },
+        "camera": {
+          "from": "close",
+          "focus": {
+            "x": 1270,
+            "y": 890,
+            "h": 520
+          }
+        }
+      },
+      {
+        "at": {
+          "line": "ep01_s10_l006",
+          "offset": 66
+        },
+        "camera": {
+          "from": "wide",
+          "focus": {
+            "x": 1000,
+            "y": 900,
+            "h": 1180
+          }
+        }
+      }
+    ],
     "characters": [
       {
         "id": "tala",
@@ -7165,7 +8030,26 @@
         "motion": "sit",
         "warm": 30,
         "emotion": "surprised",
-        "lookAt": "nuwayr"
+        "lookAt": "nuwayr",
+        "beats": [
+          {
+            "at": {
+              "line": "ep01_s10_l006",
+              "offset": 34
+            },
+            "emotion": "sad"
+          },
+          {
+            "at": {
+              "line": "ep01_s10_l006",
+              "offset": 88
+            },
+            "lookAt": {
+              "x": 0.3,
+              "y": 0.8
+            }
+          }
+        ]
       },
       {
         "id": "nuwayr",
@@ -7225,9 +8109,9 @@
         "camera": {
           "from": "close",
           "focus": {
-            "x": 900,
-            "y": 890,
-            "h": 560
+            "x": 1230,
+            "y": 880,
+            "h": 460
           }
         }
       }
@@ -7309,20 +8193,36 @@
       "dock_cargo": 8
     },
     "camera": {
-      "from": "two_shot",
-      "to": "two_shot",
-      "move": "push_in",
+      "from": "close",
       "focus": {
-        "x": 890,
-        "y": 950,
-        "h": 900
-      },
-      "toFocus": {
-        "x": 860,
-        "y": 920,
-        "h": 780
+        "x": 540,
+        "y": 880,
+        "h": 520
       }
     },
+    "cuts": [
+      {
+        "at": {
+          "line": "ep01_s10_l009",
+          "offset": 42
+        },
+        "camera": {
+          "from": "two_shot",
+          "to": "two_shot",
+          "move": "push_in",
+          "focus": {
+            "x": 870,
+            "y": 940,
+            "h": 860
+          },
+          "toFocus": {
+            "x": 870,
+            "y": 930,
+            "h": 800
+          }
+        }
+      }
+    ],
     "characters": [
       {
         "id": "tala",
@@ -7375,6 +8275,29 @@
         "h": 780
       }
     },
+    "cuts": [
+      {
+        "at": {
+          "line": "ep01_s10_l010",
+          "offset": 24
+        },
+        "camera": {
+          "from": "close",
+          "to": "close",
+          "move": "push_in",
+          "focus": {
+            "x": 890,
+            "y": 1155,
+            "h": 280
+          },
+          "toFocus": {
+            "x": 890,
+            "y": 1158,
+            "h": 250
+          }
+        }
+      }
+    ],
     "characters": [
       {
         "id": "tala",
@@ -7440,7 +8363,7 @@
     "camera": {
       "from": "medium",
       "focus": {
-        "x": 800,
+        "x": 760,
         "y": 950,
         "h": 740
       }
@@ -7449,14 +8372,28 @@
       {
         "at": {
           "line": "ep01_s10_l011",
-          "offset": 44
+          "offset": 27
         },
         "camera": {
           "from": "close",
           "focus": {
-            "x": 480,
-            "y": 855,
-            "h": 450
+            "x": 500,
+            "y": 865,
+            "h": 470
+          }
+        }
+      },
+      {
+        "at": {
+          "line": "ep01_s10_l011",
+          "offset": 61
+        },
+        "camera": {
+          "from": "two_shot",
+          "focus": {
+            "x": 1000,
+            "y": 900,
+            "h": 700
           }
         }
       }
@@ -7486,7 +8423,17 @@
         "motion": "sit",
         "warm": 30,
         "emotion": "happy",
-        "lookAt": "futat"
+        "lookAt": "futat",
+        "beats": [
+          {
+            "at": {
+              "line": "ep01_s10_l011",
+              "offset": 58
+            },
+            "emotion": "thinking",
+            "lookAt": "tala"
+          }
+        ]
       },
       {
         "id": "futat",
@@ -7514,20 +8461,29 @@
       "dock_cargo": 8
     },
     "camera": {
-      "from": "medium",
-      "to": "medium",
-      "move": "push_in",
+      "from": "close",
       "focus": {
-        "x": 885,
-        "y": 1005,
-        "h": 660
-      },
-      "toFocus": {
-        "x": 885,
-        "y": 1010,
-        "h": 600
+        "x": 890,
+        "y": 1158,
+        "h": 260
       }
     },
+    "cuts": [
+      {
+        "at": {
+          "line": "ep01_s10_l012",
+          "offset": 49
+        },
+        "camera": {
+          "from": "medium",
+          "focus": {
+            "x": 885,
+            "y": 1015,
+            "h": 840
+          }
+        }
+      }
+    ],
     "characters": [
       {
         "id": "tala",
@@ -7590,13 +8546,29 @@
       "dock_cargo": 8
     },
     "camera": {
-      "from": "two_shot",
+      "from": "close",
       "focus": {
-        "x": 885,
-        "y": 970,
-        "h": 840
+        "x": 1270,
+        "y": 885,
+        "h": 500
       }
     },
+    "cuts": [
+      {
+        "at": {
+          "line": "ep01_s10_l013",
+          "offset": 36
+        },
+        "camera": {
+          "from": "two_shot",
+          "focus": {
+            "x": 885,
+            "y": 970,
+            "h": 820
+          }
+        }
+      }
+    ],
     "characters": [
       {
         "id": "tala",
@@ -7869,7 +8841,16 @@
       {
         "id": "nuwayr",
         "anchor": "nuwayr_table",
-        "emotion": "happy"
+        "emotion": "happy",
+        "beats": [
+          {
+            "at": {
+              "line": "ep01_s11_l001",
+              "offset": 50
+            },
+            "lookAt": "water_bowl"
+          }
+        ]
       },
       {
         "id": "tala",
@@ -8308,6 +9289,7 @@
       {
         "id": "tala",
         "anchor": "tala_low",
+        "dx": 60,
         "flip": true,
         "emotion": "happy",
         "lookAt": "water_bowl",
@@ -8316,11 +9298,7 @@
             "at": {
               "line": "ep01_s11_l006"
             },
-            "emotion": "angry",
-            "motion": "lean_in",
-            "params": {
-              "intensity": 0.6
-            }
+            "emotion": "angry"
           }
         ]
       },
@@ -8584,7 +9562,26 @@
         "id": "tala",
         "anchor": "tala_table",
         "emotion": "thinking",
-        "lookAt": "salwan"
+        "lookAt": "salwan",
+        "beats": [
+          {
+            "at": {
+              "line": "ep01_s11_l009",
+              "offset": 42
+            },
+            "lookAt": {
+              "x": -0.6,
+              "y": 0.5
+            }
+          },
+          {
+            "at": {
+              "line": "ep01_s11_l009",
+              "offset": 92
+            },
+            "motion": "think"
+          }
+        ]
       },
       {
         "id": "salwan",
@@ -8698,7 +9695,19 @@
       {
         "id": "nuwayr",
         "anchor": "nuwayr_table",
-        "emotion": "happy"
+        "emotion": "happy",
+        "beats": [
+          {
+            "at": {
+              "line": "ep01_s11_l011",
+              "offset": 70
+            },
+            "motion": "laugh",
+            "params": {
+              "intensity": 0.6
+            }
+          }
+        ]
       },
       {
         "id": "tala",
@@ -8807,9 +9816,9 @@
     "camera": {
       "from": "medium",
       "focus": {
-        "x": 1105,
-        "y": 790,
-        "h": 660
+        "x": 1330,
+        "y": 775,
+        "h": 920
       }
     },
     "characters": [
@@ -8845,7 +9854,6 @@
         "emotion": "thinking",
         "motion": "lean_in",
         "warm": 14,
-        "hold": "clay_ball",
         "beats": [
           {
             "at": {
@@ -8869,7 +9877,11 @@
           "drop": 1
         }
       },
-      "workshop_scale"
+      {
+        "id": "clay_ball",
+        "anchor": "futat_right",
+        "dx": -60
+      }
     ],
     "lines": [
       "ep01_s11_l013"
@@ -9030,7 +10042,16 @@
       {
         "id": "salwan",
         "anchor": "salwan_table",
-        "flip": true
+        "flip": true,
+        "beats": [
+          {
+            "at": {
+              "line": "ep01_s12_l001",
+              "offset": 14
+            },
+            "emotion": "happy"
+          }
+        ]
       },
       {
         "id": "futat",
@@ -9096,7 +10117,16 @@
     "characters": [
       {
         "id": "nuwayr",
-        "anchor": "nuwayr_table"
+        "anchor": "nuwayr_table",
+        "beats": [
+          {
+            "at": {
+              "line": "ep01_s12_l002",
+              "offset": 12
+            },
+            "emotion": "surprised"
+          }
+        ]
       },
       {
         "id": "tala",
@@ -9335,7 +10365,16 @@
         "anchor": "tala_low",
         "flip": true,
         "emotion": "surprised",
-        "lookAt": "water_bowl"
+        "lookAt": "water_bowl",
+        "beats": [
+          {
+            "at": {
+              "line": "ep01_s12_l005",
+              "offset": -2
+            },
+            "lookAt": "nuwayr"
+          }
+        ]
       }
     ],
     "props": [
@@ -9389,7 +10428,17 @@
       {
         "id": "nuwayr",
         "anchor": "nuwayr_table",
-        "emotion": "surprised"
+        "emotion": "surprised",
+        "beats": [
+          {
+            "at": {
+              "line": "ep01_s12_l006",
+              "offset": 58
+            },
+            "emotion": "thinking",
+            "lookAt": "futat"
+          }
+        ]
       },
       {
         "id": "tala",
@@ -9416,7 +10465,16 @@
         "id": "futat",
         "anchor": "futat_table",
         "dx": 60,
-        "emotion": "happy"
+        "emotion": "happy",
+        "beats": [
+          {
+            "at": {
+              "line": "ep01_s12_l006",
+              "offset": 88
+            },
+            "motion": "shrug"
+          }
+        ]
       }
     ],
     "props": [
@@ -9954,13 +11012,13 @@
       "move": "push_in",
       "focus": {
         "x": 1180,
-        "y": 770,
-        "h": 820
+        "y": 745,
+        "h": 900
       },
       "toFocus": {
         "x": 1190,
-        "y": 770,
-        "h": 740
+        "y": 748,
+        "h": 850
       }
     },
     "characters": [
@@ -9977,7 +11035,23 @@
         "id": "tala",
         "anchor": "tala_table",
         "flip": true,
-        "emotion": "happy"
+        "emotion": "happy",
+        "beats": [
+          {
+            "at": {
+              "line": "ep01_s12_l011",
+              "offset": 46
+            },
+            "lookAt": "water_bowl"
+          },
+          {
+            "at": {
+              "line": "ep01_s12_l011",
+              "offset": 96
+            },
+            "lookAt": "nuwayr"
+          }
+        ]
       }
     ],
     "props": [
@@ -10031,7 +11105,23 @@
     "characters": [
       {
         "id": "nuwayr",
-        "anchor": "nuwayr_table"
+        "anchor": "nuwayr_table",
+        "beats": [
+          {
+            "at": {
+              "line": "ep01_s12_l012",
+              "offset": 6
+            },
+            "emotion": "surprised"
+          },
+          {
+            "at": {
+              "line": "ep01_s12_l012",
+              "offset": 70
+            },
+            "emotion": "neutral"
+          }
+        ]
       },
       {
         "id": "tala",
@@ -10128,7 +11218,16 @@
       {
         "id": "tala",
         "anchor": "tala_table",
-        "flip": true
+        "flip": true,
+        "beats": [
+          {
+            "at": {
+              "line": "ep01_s12_l013",
+              "offset": 22
+            },
+            "lookAt": "water_bowl"
+          }
+        ]
       },
       {
         "id": "salwan",
@@ -10455,7 +11554,16 @@
       {
         "id": "tala",
         "anchor": "tala_table",
-        "flip": true
+        "flip": true,
+        "beats": [
+          {
+            "at": {
+              "line": "ep01_s13_l003",
+              "offset": 30
+            },
+            "emotion": "surprised"
+          }
+        ]
       }
     ],
     "props": [
@@ -10640,7 +11748,17 @@
           "seat": 0.27
         },
         "warm": 20,
-        "emotion": "surprised"
+        "emotion": "surprised",
+        "beats": [
+          {
+            "at": {
+              "line": "ep01_s13_l005",
+              "offset": 40
+            },
+            "emotion": "happy",
+            "lookAt": "futat"
+          }
+        ]
       },
       {
         "id": "tala",
@@ -10657,7 +11775,17 @@
       {
         "id": "futat",
         "anchor": "futat_book",
-        "emotion": "happy"
+        "emotion": "happy",
+        "beats": [
+          {
+            "at": {
+              "line": "ep01_s13_l005",
+              "offset": 52
+            },
+            "motion": "laugh",
+            "lookAt": "tala"
+          }
+        ]
       }
     ],
     "props": [
@@ -10973,7 +12101,16 @@
           "seat": 0.27
         },
         "warm": 20,
-        "lookAt": "captain_book_bench"
+        "lookAt": "captain_book_bench",
+        "beats": [
+          {
+            "at": {
+              "line": "ep01_s13_l009",
+              "offset": 12
+            },
+            "lookAt": "tala"
+          }
+        ]
       },
       {
         "id": "tala",
@@ -11063,10 +12200,17 @@
         },
         "camera": {
           "from": "extreme_close",
+          "to": "extreme_close",
+          "move": "push_in",
           "focus": {
             "x": 1310,
             "y": 985,
             "h": 320
+          },
+          "toFocus": {
+            "x": 1300,
+            "y": 995,
+            "h": 280
           }
         }
       }
@@ -11117,6 +12261,31 @@
               },
               "to": 1,
               "frames": 24
+            }
+          ]
+        }
+      },
+      {
+        "id": "arrow_up",
+        "anchor": "water_bowl",
+        "dy": -122,
+        "scale": 0.45,
+        "from": {
+          "line": "ep01_s13_l010",
+          "offset": 66
+        },
+        "values": {
+          "show": [
+            {
+              "to": 0
+            },
+            {
+              "at": {
+                "line": "ep01_s13_l010",
+                "offset": 70
+              },
+              "to": 1,
+              "frames": 14
             }
           ]
         }
@@ -11332,7 +12501,16 @@
         "id": "salwan",
         "anchor": "salwan_table",
         "dx": -60,
-        "lookAt": "board"
+        "lookAt": "board",
+        "beats": [
+          {
+            "at": {
+              "line": "ep01_s13_l013",
+              "offset": 100
+            },
+            "emotion": "happy"
+          }
+        ]
       }
     ],
     "lines": [
@@ -11595,7 +12773,17 @@
         "lookAt": {
           "x": -1,
           "y": -0.1
-        }
+        },
+        "beats": [
+          {
+            "at": {
+              "line": "ep01_s13_l016",
+              "offset": 26
+            },
+            "emotion": "happy",
+            "lookAt": "tala"
+          }
+        ]
       }
     ],
     "props": [
@@ -11714,7 +12902,17 @@
       {
         "id": "salwan",
         "anchor": "salwan_table",
-        "emotion": "neutral"
+        "emotion": "neutral",
+        "beats": [
+          {
+            "at": {
+              "line": "ep01_s14_l001",
+              "offset": 44
+            },
+            "emotion": "thinking",
+            "lookAt": "haddar"
+          }
+        ]
       },
       {
         "id": "haddar",
@@ -11882,6 +13080,7 @@
       {
         "id": "salwan",
         "anchor": "salwan_table",
+        "dx": -70,
         "flip": true,
         "emotion": "happy"
       },
@@ -12035,14 +13234,23 @@
     "characters": [
       {
         "id": "nuwayr",
-        "anchor": "nuwayr_table"
+        "anchor": "nuwayr_table",
+        "beats": [
+          {
+            "at": {
+              "line": "ep01_s14_l005",
+              "offset": 40
+            },
+            "emotion": "happy"
+          }
+        ]
       },
       {
         "id": "tala",
         "anchor": "tala_table",
         "flip": true,
         "motion": "gasp",
-        "emotion": "scared",
+        "emotion": "surprised",
         "lookAt": "big_bowl",
         "beats": [
           {
@@ -12415,7 +13623,16 @@
       {
         "id": "salwan",
         "anchor": "salwan_table",
-        "flip": true
+        "flip": true,
+        "beats": [
+          {
+            "at": {
+              "line": "ep01_s14_l010",
+              "offset": 26
+            },
+            "emotion": "happy"
+          }
+        ]
       },
       {
         "id": "haddar",
@@ -12490,7 +13707,16 @@
     "characters": [
       {
         "id": "nuwayr",
-        "anchor": "nuwayr_table"
+        "anchor": "nuwayr_table",
+        "beats": [
+          {
+            "at": {
+              "line": "ep01_s15_l001",
+              "offset": 60
+            },
+            "emotion": "thinking"
+          }
+        ]
       },
       {
         "id": "tala",
@@ -12503,9 +13729,10 @@
               "line": "ep01_s15_l001",
               "offset": 44
             },
-            "motion": "proud_speech",
+            "motion": "explain",
             "params": {
-              "intensity": 1.3
+              "intensity": 1.1,
+              "tempo": 1.2
             }
           }
         ]
@@ -12554,7 +13781,17 @@
       {
         "id": "salwan",
         "anchor": "salwan_table",
-        "flip": true
+        "dx": -70,
+        "flip": true,
+        "beats": [
+          {
+            "at": {
+              "line": "ep01_s15_l002",
+              "offset": 70
+            },
+            "emotion": "happy"
+          }
+        ]
       },
       {
         "id": "haddar",
@@ -13029,7 +14266,7 @@
       "from": "close",
       "focus": {
         "x": 1310,
-        "y": 945,
+        "y": 968,
         "h": 540
       }
     },
@@ -13039,7 +14276,23 @@
         "anchor": "tala_low",
         "dx": 170,
         "flip": true,
-        "emotion": "surprised"
+        "emotion": "surprised",
+        "beats": [
+          {
+            "at": {
+              "line": "ep01_s15_l008",
+              "offset": 44
+            },
+            "lookAt": "futat"
+          },
+          {
+            "at": {
+              "line": "ep01_s15_l008",
+              "offset": 88
+            },
+            "lookAt": "big_bowl"
+          }
+        ]
       },
       {
         "id": "futat",
@@ -13142,10 +14395,20 @@
       {
         "id": "nuwayr",
         "anchor": "nuwayr_table",
-        "emotion": "thinking"
+        "emotion": "thinking",
+        "beats": [
+          {
+            "at": {
+              "line": "ep01_s15_l009",
+              "offset": 30
+            },
+            "lookAt": "big_bowl"
+          }
+        ]
       },
       {
         "id": "tala",
+        "emotion": "sad",
         "anchor": "tala_table",
         "flip": true,
         "motion": "think",
@@ -13169,6 +14432,12 @@
           "boxes": 12,
           "sunk": 1
         }
+      },
+      {
+        "id": "drops_glasses",
+        "x": 0.5056,
+        "y": 678,
+        "plane": "front"
       }
     ],
     "lines": [
@@ -13259,6 +14528,13 @@
             "params": {
               "intensity": 0.8
             }
+          },
+          {
+            "at": {
+              "line": "ep01_s15_l010",
+              "offset": 52
+            },
+            "emotion": "thinking"
           }
         ]
       },
@@ -13307,11 +14583,33 @@
       "from": "medium",
       "focus": "haddar"
     },
+    "cuts": [
+      {
+        "at": {
+          "line": "ep01_s15_l012",
+          "offset": 102
+        },
+        "camera": {
+          "from": "close",
+          "focus": "haddar"
+        }
+      }
+    ],
     "characters": [
       {
         "id": "salwan",
         "anchor": "salwan_table",
-        "flip": true
+        "dx": -70,
+        "flip": true,
+        "beats": [
+          {
+            "at": {
+              "line": "ep01_s15_l012",
+              "offset": 46
+            },
+            "emotion": "happy"
+          }
+        ]
       },
       {
         "id": "haddar",
@@ -13356,7 +14654,16 @@
       {
         "id": "nuwayr",
         "anchor": "nuwayr_table",
-        "emotion": "happy"
+        "emotion": "happy",
+        "beats": [
+          {
+            "at": {
+              "line": "ep01_s15_l013",
+              "offset": 38
+            },
+            "lookAt": "big_bowl"
+          }
+        ]
       },
       {
         "id": "tala",
@@ -13439,7 +14746,16 @@
     "characters": [
       {
         "id": "nuwayr",
-        "anchor": "nuwayr_table"
+        "anchor": "nuwayr_table",
+        "beats": [
+          {
+            "at": {
+              "line": "ep01_s15_l014",
+              "offset": 62
+            },
+            "emotion": "thinking"
+          }
+        ]
       },
       {
         "id": "tala",
@@ -13559,7 +14875,7 @@
         "dx": -120,
         "size": 2.4,
         "vest": true,
-        "motion": "proud_speech",
+        "motion": "talk",
         "params": {
           "tempo": 0.7
         }
@@ -13581,12 +14897,24 @@
         "dx": 65,
         "flip": true,
         "vest": true,
-        "emotion": "sad"
+        "emotion": "sad",
+        "beats": [
+          {
+            "at": {
+              "line": "ep01_s16_l001",
+              "offset": 56
+            },
+            "lookAt": "deck"
+          }
+        ]
       }
     ],
     "props": [
       {
-        "id": "horn_new"
+        "id": "horn_new",
+        "values": {
+          "tag": 1
+        }
       }
     ],
     "lines": [
@@ -13672,7 +15000,16 @@
         "flip": true,
         "vest": true,
         "emotion": "surprised",
-        "lookAt": "sunbula"
+        "lookAt": "sunbula",
+        "beats": [
+          {
+            "at": {
+              "line": "ep01_s16_l002",
+              "offset": 50
+            },
+            "emotion": "sad"
+          }
+        ]
       }
     ],
     "lines": [
@@ -13722,11 +15059,21 @@
         "dx": -120,
         "size": 2.4,
         "vest": true,
-        "motion": "wave",
+        "motion": "talk",
         "params": {
           "intensity": 0.6,
           "tempo": 0.6
-        }
+        },
+        "beats": [
+          {
+            "at": {
+              "line": "ep01_s16_l003",
+              "edge": "end",
+              "offset": -22
+            },
+            "motion": "sad_slump"
+          }
+        ]
       },
       {
         "id": "sunbula",
@@ -13797,7 +15144,10 @@
     ],
     "props": [
       {
-        "id": "horn_new"
+        "id": "horn_new",
+        "values": {
+          "tag": 1
+        }
       }
     ],
     "lines": [
@@ -13948,7 +15298,10 @@
     ],
     "props": [
       {
-        "id": "horn_new"
+        "id": "horn_new",
+        "values": {
+          "tag": 1
+        }
       }
     ],
     "lines": [
@@ -14020,7 +15373,16 @@
         "anchor": "mid_right",
         "dx": 300,
         "flip": true,
-        "vest": true
+        "vest": true,
+        "beats": [
+          {
+            "at": {
+              "line": "ep01_s16_l006",
+              "offset": 50
+            },
+            "emotion": "thinking"
+          }
+        ]
       },
       {
         "id": "salwan",
@@ -14032,7 +15394,10 @@
     ],
     "props": [
       {
-        "id": "horn_new"
+        "id": "horn_new",
+        "values": {
+          "tag": 1
+        }
       }
     ],
     "lines": [
@@ -14113,6 +15478,7 @@
       },
       {
         "id": "nuwayr",
+        "emotion": "sad",
         "anchor": "mid_right",
         "dx": 300,
         "flip": true,
@@ -14136,7 +15502,10 @@
     ],
     "props": [
       {
-        "id": "horn_new"
+        "id": "horn_new",
+        "values": {
+          "tag": 1
+        }
       }
     ],
     "lines": [
@@ -14255,7 +15624,7 @@
         "dx": 300,
         "flip": true,
         "vest": true,
-        "emotion": "neutral",
+        "emotion": "sad",
         "lookAt": "tala",
         "beats": [
           {
@@ -14274,7 +15643,7 @@
         "dx": 160,
         "flip": true,
         "vest": true,
-        "emotion": "happy",
+        "emotion": "neutral",
         "lookAt": "tala"
       }
     ],
@@ -14383,7 +15752,20 @@
         "dx": 110,
         "flip": true,
         "vest": true,
-        "emotion": "scared"
+        "emotion": "scared",
+        "beats": [
+          {
+            "at": {
+              "line": "ep01_s16_l010",
+              "offset": 58
+            },
+            "emotion": "sad",
+            "lookAt": {
+              "x": 0.7,
+              "y": -0.1
+            }
+          }
+        ]
       }
     ],
     "lines": [
@@ -14447,7 +15829,16 @@
         "anchor": "mid_right",
         "dx": 300,
         "flip": true,
-        "vest": true
+        "vest": true,
+        "beats": [
+          {
+            "at": {
+              "line": "ep01_s16_l011",
+              "offset": 44
+            },
+            "emotion": "happy"
+          }
+        ]
       },
       {
         "id": "salwan",
@@ -14460,7 +15851,10 @@
     ],
     "props": [
       {
-        "id": "horn_new"
+        "id": "horn_new",
+        "values": {
+          "tag": 1
+        }
       }
     ],
     "lines": [
@@ -14659,16 +16053,19 @@
         "beats": [
           {
             "at": 4,
-            "dx": 90,
+            "dx": 60,
             "motion": "walk",
-            "then": "lean_in"
+            "then": "lean_in",
+            "params": {
+              "intensity": 0.6
+            }
           }
         ]
       },
       {
         "id": "haddar",
         "anchor": "gate",
-        "dx": 170,
+        "dx": 235,
         "vest": true,
         "emotion": "happy"
       }
@@ -14725,7 +16122,7 @@
         "vest": true,
         "motion": "point",
         "params": {
-          "aim": -15
+          "aim": -38
         }
       },
       {
@@ -14798,12 +16195,37 @@
       {
         "id": "nuwayr",
         "anchor": "left",
+        "dx": -110,
         "vest": true,
         "emotion": "happy"
       },
       {
+        "id": "sunbula",
+        "anchor": "table_center",
+        "flip": true,
+        "vest": true,
+        "beats": [
+          {
+            "at": {
+              "line": "ep01_s17_l001",
+              "offset": 46
+            },
+            "emotion": "surprised",
+            "lookAt": "tala"
+          },
+          {
+            "at": {
+              "line": "ep01_s17_l001",
+              "offset": 92
+            },
+            "emotion": "happy"
+          }
+        ]
+      },
+      {
         "id": "tala",
         "anchor": "table_left",
+        "dx": -90,
         "vest": true,
         "motion": "point",
         "params": {
@@ -14812,12 +16234,6 @@
         },
         "hold": "clay_ball",
         "warm": 16
-      },
-      {
-        "id": "sunbula",
-        "anchor": "table_center",
-        "flip": true,
-        "vest": true
       },
       {
         "id": "salwan",
@@ -14901,6 +16317,7 @@
       {
         "id": "tala",
         "anchor": "table_left",
+        "dx": -90,
         "vest": true,
         "emotion": "happy"
       },
@@ -14909,7 +16326,11 @@
         "anchor": "table_center",
         "flip": true,
         "vest": true,
-        "motion": "proud_speech",
+        "motion": "point",
+        "params": {
+          "aim": -42
+        },
+        "lookAt": "tala",
         "beats": [
           {
             "at": {
@@ -15011,11 +16432,23 @@
       {
         "id": "nuwayr",
         "anchor": "left",
-        "vest": true
+        "dx": -110,
+        "vest": true,
+        "beats": [
+          {
+            "at": {
+              "line": "ep01_s17_l003",
+              "offset": 46
+            },
+            "emotion": "happy",
+            "lookAt": "sunbula"
+          }
+        ]
       },
       {
         "id": "tala",
         "anchor": "table_left",
+        "dx": -90,
         "vest": true,
         "motion": "explain",
         "params": {
@@ -15135,7 +16568,16 @@
         "anchor": "gate",
         "dx": -90,
         "flip": true,
-        "vest": true
+        "vest": true,
+        "beats": [
+          {
+            "at": {
+              "line": "ep01_s17_l004",
+              "offset": 34
+            },
+            "emotion": "thinking"
+          }
+        ]
       },
       {
         "id": "baqbaq",
@@ -15178,12 +16620,14 @@
       {
         "id": "nuwayr",
         "anchor": "left",
+        "dx": -110,
         "vest": true,
         "emotion": "happy"
       },
       {
         "id": "tala",
         "anchor": "table_left",
+        "dx": -90,
         "vest": true,
         "motion": "explain"
       },
@@ -15192,7 +16636,16 @@
         "anchor": "table_center",
         "flip": true,
         "vest": true,
-        "emotion": "thinking"
+        "emotion": "thinking",
+        "beats": [
+          {
+            "at": {
+              "line": "ep01_s17_l005",
+              "offset": 64
+            },
+            "emotion": "happy"
+          }
+        ]
       }
     ],
     "props": [
@@ -15371,6 +16824,7 @@
       {
         "id": "tala",
         "anchor": "table_left",
+        "dx": -90,
         "vest": true,
         "emotion": "happy"
       },
@@ -15379,12 +16833,15 @@
         "anchor": "table_center",
         "vest": true,
         "motion": "lean_in",
+        "params": {
+          "intensity": 0.6
+        },
         "lookAt": "table_top",
         "beats": [
           {
             "at": {
               "line": "ep01_s17_l007",
-              "offset": 14
+              "offset": -4
             },
             "motion": "laugh",
             "emotion": "happy"
@@ -15394,6 +16851,7 @@
       {
         "id": "salwan",
         "anchor": "table_right",
+        "dx": 70,
         "flip": true,
         "vest": true,
         "emotion": "happy"
@@ -15496,7 +16954,12 @@
         "flip": true,
         "size": 2.4,
         "vest": true,
-        "motion": "scared",
+        "motion": "explain",
+        "params": {
+          "tempo": 1.3,
+          "intensity": 1.2
+        },
+        "emotion": "scared",
         "beats": [
           {
             "at": {
@@ -15564,6 +17027,7 @@
       {
         "id": "tala",
         "anchor": "table_left",
+        "dx": -90,
         "vest": true,
         "emotion": "happy"
       },
@@ -15572,10 +17036,20 @@
         "anchor": "table_center",
         "flip": true,
         "vest": true,
-        "motion": "proud_speech",
+        "motion": "point",
         "params": {
-          "intensity": 1.4
-        }
+          "aim": -42
+        },
+        "lookAt": "tala",
+        "beats": [
+          {
+            "at": {
+              "line": "ep01_s17_l009",
+              "offset": 54
+            },
+            "motion": "laugh"
+          }
+        ]
       },
       {
         "id": "salwan",
@@ -15746,6 +17220,7 @@
       {
         "id": "tala",
         "anchor": "table_left",
+        "dx": -90,
         "vest": true,
         "motion": "explain",
         "params": {
@@ -15863,7 +17338,7 @@
           "from": "two_shot",
           "focus": {
             "x": 900,
-            "y": 700,
+            "y": 630,
             "h": 900
           }
         }
@@ -15873,12 +17348,14 @@
       {
         "id": "nuwayr",
         "anchor": "left",
+        "dx": -110,
         "vest": true,
         "emotion": "happy"
       },
       {
         "id": "tala",
         "anchor": "table_left",
+        "dx": -90,
         "vest": true,
         "motion": "point",
         "params": {
@@ -15999,20 +17476,20 @@
     ],
     "characters": [
       {
-        "id": "sunbula",
-        "anchor": "table_center",
-        "vest": true,
-        "motion": "point",
-        "params": {
-          "aim": 15
-        },
-        "lookAt": "deck"
-      },
-      {
         "id": "salwan",
         "anchor": "table_right",
         "vest": true,
         "emotion": "happy",
+        "lookAt": "deck"
+      },
+      {
+        "id": "sunbula",
+        "anchor": "table_center",
+        "vest": true,
+        "motion": "explain",
+        "params": {
+          "intensity": 1.1
+        },
         "lookAt": "deck"
       },
       {
@@ -16062,7 +17539,16 @@
         "id": "haddar",
         "anchor": "gate",
         "dx": -90,
-        "vest": true
+        "vest": true,
+        "beats": [
+          {
+            "at": {
+              "line": "ep01_s17_l014",
+              "offset": 50
+            },
+            "emotion": "thinking"
+          }
+        ]
       },
       {
         "id": "baqbaq",
@@ -16146,14 +17632,26 @@
       {
         "id": "nuwayr",
         "anchor": "left",
+        "dx": -110,
         "vest": true,
         "lookAt": "haddar"
       },
       {
         "id": "tala",
         "anchor": "table_left",
+        "dx": -90,
         "vest": true,
-        "lookAt": "haddar"
+        "lookAt": "haddar",
+        "beats": [
+          {
+            "at": {
+              "line": "ep01_s17_l015",
+              "offset": 58
+            },
+            "lookAt": "nuwayr",
+            "emotion": "happy"
+          }
+        ]
       },
       {
         "id": "sunbula",
@@ -16300,7 +17798,7 @@
       {
         "id": "baqbaq",
         "anchor": "flour_cart",
-        "dx": -960,
+        "dx": -1035,
         "size": 1.9,
         "vest": true,
         "emotion": "scared"
@@ -16308,19 +17806,19 @@
       {
         "id": "salwan",
         "anchor": "left",
-        "dx": 245,
+        "dx": 285,
         "vest": true
       },
       {
         "id": "nuwayr",
         "anchor": "mid_left",
-        "dx": 10,
+        "dx": 50,
         "vest": true
       },
       {
         "id": "tala",
         "anchor": "center",
-        "dx": -180,
+        "dx": -145,
         "vest": true,
         "motion": "explain",
         "params": {
@@ -16330,15 +17828,28 @@
       {
         "id": "sunbula",
         "anchor": "center",
-        "dx": 100,
+        "dx": 180,
         "flip": true,
         "vest": true,
-        "emotion": "thinking"
+        "emotion": "thinking",
+        "beats": [
+          {
+            "at": {
+              "line": "ep01_s18_l001",
+              "offset": 62
+            },
+            "emotion": "neutral",
+            "lookAt": "deck"
+          }
+        ]
       }
     ],
     "props": [
       {
-        "id": "horn_new"
+        "id": "horn_new",
+        "values": {
+          "tag": 1
+        }
       }
     ],
     "lines": [
@@ -16363,10 +17874,31 @@
         {
           "at": {
             "line": "ep01_s18_l002",
-            "offset": 40
+            "offset": 46
           },
-          "to": 0.45,
+          "to": 0.35,
           "frames": 72
+        }
+      ],
+      "cargo": [
+        {
+          "to": 0
+        },
+        {
+          "at": {
+            "line": "ep01_s18_l002",
+            "offset": 50
+          },
+          "to": 2,
+          "frames": 0
+        },
+        {
+          "at": {
+            "line": "ep01_s18_l002",
+            "offset": 78
+          },
+          "to": 4,
+          "frames": 0
         }
       ],
       "dock_cargo": [
@@ -16376,16 +17908,28 @@
         {
           "at": {
             "line": "ep01_s18_l002",
-            "offset": 40
+            "offset": 46
           },
-          "to": 5,
-          "frames": 72
+          "to": 6,
+          "frames": 0
+        },
+        {
+          "at": {
+            "line": "ep01_s18_l002",
+            "offset": 74
+          },
+          "to": 4,
+          "frames": 0
         }
       ]
     },
     "camera": {
       "from": "medium",
-      "focus": "haddar"
+      "focus": {
+        "x": 2300,
+        "y": 565,
+        "h": 650
+      }
     },
     "cuts": [
       {
@@ -16396,9 +17940,9 @@
         "camera": {
           "from": "wide",
           "focus": {
-            "x": 1960,
-            "y": 720,
-            "h": 980
+            "x": 1780,
+            "y": 740,
+            "h": 960
           }
         }
       }
@@ -16407,17 +17951,26 @@
       {
         "id": "sunbula",
         "anchor": "center",
-        "dx": 100,
+        "dx": -260,
         "vest": true,
         "emotion": "happy"
       },
       {
         "id": "haddar",
         "anchor": "right",
-        "dx": 200,
+        "dx": 30,
         "flip": true,
         "vest": true,
-        "motion": "wave"
+        "motion": "wave",
+        "beats": [
+          {
+            "at": {
+              "line": "ep01_s18_l002",
+              "offset": 38
+            },
+            "motion": "explain"
+          }
+        ]
       }
     ],
     "props": [
@@ -16432,16 +17985,27 @@
             {
               "at": {
                 "line": "ep01_s18_l002",
-                "offset": 40
+                "offset": 46
               },
-              "to": 3,
-              "frames": 60
+              "to": 4,
+              "frames": 20
+            },
+            {
+              "at": {
+                "line": "ep01_s18_l002",
+                "offset": 74
+              },
+              "to": 2,
+              "frames": 20
             }
           ]
         }
       },
       {
-        "id": "horn_new"
+        "id": "horn_new",
+        "values": {
+          "tag": 1
+        }
       }
     ],
     "lines": [
@@ -16468,7 +18032,7 @@
         }
       }
     ],
-    "note": "التحميل متوازن ويراه المشاهد بظهور الأحمال على السطح. البوق يبقى على الرصيف، والطفلان بعيدان."
+    "note": "التحميل متوازن: حملان معاً عن جانبي الوسط، ثم حملان معاً على طرفيهما. البوق يبقى على الرصيف، والطفلان بعيدان."
   },
   {
     "id": "ep01_s18_sh03",
@@ -16484,15 +18048,25 @@
     "values": {
       "ferry_load": [
         {
-          "to": 0.45
+          "to": 0.35
         },
         {
           "at": 0,
-          "to": 0.65,
+          "to": 0.58,
           "frames": 60
         }
       ],
-      "dock_cargo": 4
+      "cargo": [
+        {
+          "to": 4
+        },
+        {
+          "at": 8,
+          "to": 6,
+          "frames": 0
+        }
+      ],
+      "dock_cargo": 2
     },
     "camera": {
       "from": "extreme_close",
@@ -16522,28 +18096,33 @@
       {
         "id": "baqbaq",
         "anchor": "flour_cart",
-        "dx": -960,
+        "dx": -1035,
         "size": 1.9,
         "vest": true,
-        "motion": "scared"
+        "motion": "explain",
+        "params": {
+          "tempo": 1.3,
+          "intensity": 1.2
+        },
+        "emotion": "scared"
       },
       {
         "id": "salwan",
         "anchor": "left",
-        "dx": 245,
+        "dx": 285,
         "vest": true
       },
       {
         "id": "nuwayr",
         "anchor": "mid_left",
-        "dx": 10,
+        "dx": 50,
         "vest": true,
         "emotion": "scared"
       },
       {
         "id": "tala",
         "anchor": "center",
-        "dx": -180,
+        "dx": -145,
         "vest": true,
         "emotion": "neutral"
       }
@@ -16576,17 +18155,18 @@
     "values": {
       "ferry_load": [
         {
-          "to": 0.65
+          "to": 0.58
         },
         {
           "at": {
             "line": "ep01_s18_l004",
             "offset": 24
           },
-          "to": 0.9,
+          "to": 0.8,
           "frames": 84
         }
       ],
+      "cargo": 6,
       "dock_cargo": 2
     },
     "camera": {
@@ -16631,14 +18211,14 @@
       {
         "id": "nuwayr",
         "anchor": "mid_left",
-        "dx": 10,
+        "dx": 50,
         "vest": true,
         "emotion": "scared"
       },
       {
         "id": "tala",
         "anchor": "center",
-        "dx": -180,
+        "dx": -145,
         "vest": true,
         "motion": "explain",
         "beats": [
@@ -16691,7 +18271,8 @@
       "crowd_hold_breath": true
     },
     "values": {
-      "ferry_load": 0.9,
+      "ferry_load": 0.8,
+      "cargo": 6,
       "dock_cargo": 2
     },
     "camera": {
@@ -16704,7 +18285,7 @@
     },
     "cuts": [
       {
-        "at": 22,
+        "at": 12,
         "camera": {
           "from": "extreme_close",
           "focus": {
@@ -16736,13 +18317,14 @@
       "crowd": true
     },
     "values": {
-      "ferry_load": 0.9,
+      "ferry_load": 0.8,
+      "cargo": 6,
       "dock_cargo": 2
     },
     "camera": {
       "from": "medium",
       "focus": {
-        "x": 1615,
+        "x": 1655,
         "y": 680,
         "h": 700
       }
@@ -16767,7 +18349,7 @@
       {
         "id": "baqbaq",
         "anchor": "flour_cart",
-        "dx": -960,
+        "dx": -1035,
         "size": 1.9,
         "vest": true,
         "emotion": "surprised",
@@ -16784,28 +18366,28 @@
       {
         "id": "salwan",
         "anchor": "left",
-        "dx": 245,
+        "dx": 285,
         "vest": true,
         "emotion": "happy"
       },
       {
         "id": "nuwayr",
         "anchor": "mid_left",
-        "dx": 10,
+        "dx": 50,
         "vest": true,
         "emotion": "happy"
       },
       {
         "id": "tala",
         "anchor": "center",
-        "dx": -180,
+        "dx": -145,
         "vest": true,
         "emotion": "happy"
       },
       {
         "id": "sunbula",
         "anchor": "center",
-        "dx": 100,
+        "dx": 180,
         "vest": true,
         "motion": "gasp",
         "beats": [
@@ -16851,28 +18433,45 @@
     "values": {
       "ferry_load": [
         {
-          "to": 0.9
+          "to": 0.8
         },
         {
           "at": {
             "line": "ep01_s18_l006",
-            "offset": 46
+            "offset": 6
           },
           "to": 0.96,
-          "frames": 72
+          "frames": 50
+        }
+      ],
+      "cargo": [
+        {
+          "to": 6
+        },
+        {
+          "at": {
+            "line": "ep01_s18_l006",
+            "offset": 6
+          },
+          "to": 8,
+          "frames": 0
         }
       ],
       "dock_cargo": 0
     },
     "camera": {
       "from": "medium",
-      "focus": "tala"
+      "focus": {
+        "x": 1470,
+        "y": 780,
+        "h": 820
+      }
     },
     "cuts": [
       {
         "at": {
           "line": "ep01_s18_l006",
-          "offset": 40
+          "offset": 60
         },
         "camera": {
           "from": "wide",
@@ -16888,7 +18487,28 @@
             "y": 960,
             "h": 560
           },
-          "frames": 80
+          "frames": 70
+        }
+      },
+      {
+        "at": {
+          "line": "ep01_s18_l006",
+          "offset": 160
+        },
+        "camera": {
+          "from": "close",
+          "to": "close",
+          "move": "push_in",
+          "focus": {
+            "x": 1900,
+            "y": 775,
+            "h": 500
+          },
+          "toFocus": {
+            "x": 1900,
+            "y": 775,
+            "h": 460
+          }
         }
       },
       {
@@ -16907,27 +18527,19 @@
       {
         "id": "nuwayr",
         "anchor": "mid_left",
-        "dx": 10,
+        "dx": 50,
         "vest": true,
         "emotion": "happy"
       },
       {
         "id": "tala",
         "anchor": "center",
-        "dx": -180,
+        "dx": -145,
         "vest": true,
         "motion": "explain",
         "params": {
           "tempo": 0.7
         }
-      },
-      {
-        "id": "sunbula",
-        "anchor": "center",
-        "dx": 100,
-        "flip": true,
-        "vest": true,
-        "emotion": "happy"
       }
     ],
     "props": [
@@ -16940,6 +18552,10 @@
         "from": {
           "line": "ep01_s18_l006",
           "offset": 100
+        },
+        "until": {
+          "line": "ep01_s18_l006",
+          "offset": 160
         },
         "values": {
           "show": [
@@ -16961,7 +18577,17 @@
     "lines": [
       "ep01_s18_l006"
     ],
-    "note": "جملة التطبيق: ينزل آخر حمل نزولاً خفيفاً ثم يستقر، والخط فوق الماء. ثم سهم إلى أعلى تحت العبّارة."
+    "sfx": [
+      {
+        "id": "box_down",
+        "at": {
+          "line": "ep01_s18_l006",
+          "offset": 6
+        },
+        "gain": -10
+      }
+    ],
+    "note": "جملة التطبيق: يصل آخر حملين فتنزل العبّارة نزولاً خفيفاً مع «تنزل العبّارة» ثم تستقر، والخط فوق الماء. ثم سهم إلى أعلى تحت العبّارة."
   },
   {
     "id": "ep01_s18_sh08",
@@ -16996,7 +18622,10 @@
     ],
     "props": [
       {
-        "id": "horn_new"
+        "id": "horn_new",
+        "values": {
+          "tag": 1
+        }
       }
     ],
     "lines": [
@@ -17069,7 +18698,7 @@
       {
         "id": "nuwayr",
         "anchor": "mid_left",
-        "dx": 40,
+        "dx": 70,
         "vest": true,
         "motion": "wave",
         "params": {
@@ -17090,7 +18719,7 @@
       {
         "id": "baqbaq",
         "anchor": "flour_cart",
-        "dx": -960,
+        "dx": -1035,
         "size": 1.65,
         "vest": true,
         "emotion": "surprised"
@@ -17098,7 +18727,7 @@
       {
         "id": "salwan",
         "anchor": "left",
-        "dx": 200,
+        "dx": 245,
         "vest": true,
         "emotion": "happy",
         "lookAt": "nuwayr"
@@ -17200,12 +18829,32 @@
         "dx": 200,
         "flip": true,
         "vest": true,
-        "motion": "idle"
+        "motion": "idle",
+        "beats": [
+          {
+            "at": {
+              "line": "ep01_s18_l009",
+              "offset": 70
+            },
+            "emotion": "sad",
+            "lookAt": "tala"
+          },
+          {
+            "at": {
+              "line": "ep01_s18_l010",
+              "offset": -4
+            },
+            "emotion": "neutral"
+          }
+        ]
       }
     ],
     "props": [
       {
-        "id": "horn_new"
+        "id": "horn_new",
+        "values": {
+          "tag": 1
+        }
       }
     ],
     "lines": [
@@ -17264,6 +18913,24 @@
               "offset": -20
             },
             "emotion": "happy"
+          },
+          {
+            "at": {
+              "line": "ep01_s18_l011",
+              "offset": 46
+            },
+            "lookAt": "horn_new",
+            "motion": "talk"
+          },
+          {
+            "at": {
+              "line": "ep01_s18_l011",
+              "offset": 118
+            },
+            "lookAt": {
+              "x": -0.5,
+              "y": -0.7
+            }
           }
         ]
       },
@@ -17278,7 +18945,10 @@
     ],
     "props": [
       {
-        "id": "horn_new"
+        "id": "horn_new",
+        "values": {
+          "tag": 1
+        }
       }
     ],
     "lines": [
@@ -17351,7 +19021,10 @@
     ],
     "props": [
       {
-        "id": "horn_new"
+        "id": "horn_new",
+        "values": {
+          "tag": 1
+        }
       }
     ],
     "lines": [
@@ -17391,7 +19064,20 @@
         "id": "tala",
         "anchor": "mid_right",
         "vest": true,
-        "emotion": "laughing"
+        "emotion": "laughing",
+        "beats": [
+          {
+            "at": {
+              "line": "ep01_s18_l013",
+              "offset": 60
+            },
+            "emotion": "happy",
+            "motion": "laugh",
+            "params": {
+              "intensity": 0.6
+            }
+          }
+        ]
       },
       {
         "id": "haddar",
@@ -17448,8 +19134,8 @@
       "from": "close",
       "focus": {
         "x": 2200,
-        "y": 520,
-        "h": 480
+        "y": 548,
+        "h": 520
       }
     },
     "characters": [
@@ -17471,7 +19157,16 @@
         "size": 0.56,
         "vest": true,
         "flip": true,
-        "emotion": "happy"
+        "emotion": "happy",
+        "beats": [
+          {
+            "at": {
+              "line": "ep01_s19_l001",
+              "offset": 44
+            },
+            "lookAt": "futat"
+          }
+        ]
       }
     ],
     "lines": [
@@ -17548,7 +19243,10 @@
     ],
     "props": [
       {
-        "id": "horn_new"
+        "id": "horn_new",
+        "values": {
+          "tag": 1
+        }
       }
     ],
     "lines": [
@@ -17596,9 +19294,9 @@
     "camera": {
       "from": "medium",
       "focus": {
-        "x": 1200,
-        "y": 1050,
-        "h": 1060
+        "x": 1240,
+        "y": 1010,
+        "h": 1180
       }
     },
     "cuts": [
@@ -17610,9 +19308,9 @@
         "camera": {
           "from": "close",
           "focus": {
-            "x": 900,
-            "y": 1060,
-            "h": 700
+            "x": 870,
+            "y": 1105,
+            "h": 730
           }
         }
       }
@@ -17620,24 +19318,33 @@
     "characters": [
       {
         "id": "baqbaq",
-        "anchor": "flour_cart",
-        "dx": -500,
+        "anchor": "gate",
+        "dx": -870,
         "size": 0.5,
         "vest": true,
         "lookAt": {
           "x": 0.7,
           "y": -0.6
-        }
+        },
+        "beats": [
+          {
+            "at": {
+              "line": "ep01_s19_l004",
+              "offset": 62
+            },
+            "lookAt": "tala"
+          }
+        ]
       },
       {
         "id": "tala",
-        "anchor": "center",
-        "dx": -160,
+        "anchor": "baqbaq_big",
+        "dx": 390,
         "flip": true,
         "vest": true,
         "motion": "sit",
         "params": {
-          "seat": 0.23
+          "seat": 0.165
         },
         "warm": 24,
         "lookAt": "baqbaq"
@@ -17654,14 +19361,16 @@
     "props": [
       {
         "id": "crate",
-        "anchor": "center",
-        "dx": -160
+        "anchor": "baqbaq_big",
+        "dx": 390,
+        "scale": 0.75
       },
       {
         "id": "crate",
-        "anchor": "flour_cart",
-        "dx": -500,
-        "y": 1526
+        "anchor": "gate",
+        "dx": -870,
+        "y": 1547,
+        "scale": 0.75
       }
     ],
     "lines": [
@@ -17689,16 +19398,16 @@
     "camera": {
       "from": "close",
       "focus": {
-        "x": 900,
-        "y": 1060,
-        "h": 700
+        "x": 870,
+        "y": 1105,
+        "h": 730
       }
     },
     "characters": [
       {
         "id": "baqbaq",
-        "anchor": "flour_cart",
-        "dx": -500,
+        "anchor": "gate",
+        "dx": -870,
         "size": 0.5,
         "vest": true,
         "motion": "sad_slump",
@@ -17708,17 +19417,33 @@
       },
       {
         "id": "tala",
-        "anchor": "center",
-        "dx": -160,
+        "anchor": "baqbaq_big",
+        "dx": 390,
         "flip": true,
         "vest": true,
         "motion": "sit",
         "params": {
-          "seat": 0.23
+          "seat": 0.165
         },
         "warm": 24,
         "emotion": "happy",
-        "lookAt": "baqbaq"
+        "lookAt": "baqbaq",
+        "beats": [
+          {
+            "at": {
+              "line": "ep01_s19_l005",
+              "offset": 10
+            },
+            "emotion": "neutral"
+          },
+          {
+            "at": {
+              "line": "ep01_s19_l005",
+              "offset": 44
+            },
+            "emotion": "happy"
+          }
+        ]
       },
       {
         "id": "salwan",
@@ -17733,14 +19458,16 @@
     "props": [
       {
         "id": "crate",
-        "anchor": "center",
-        "dx": -160
+        "anchor": "baqbaq_big",
+        "dx": 390,
+        "scale": 0.75
       },
       {
         "id": "crate",
-        "anchor": "flour_cart",
-        "dx": -500,
-        "y": 1526
+        "anchor": "gate",
+        "dx": -870,
+        "y": 1547,
+        "scale": 0.75
       }
     ],
     "lines": [
@@ -17766,16 +19493,16 @@
     "camera": {
       "from": "medium",
       "focus": {
-        "x": 1290,
-        "y": 1000,
-        "h": 1120
+        "x": 1240,
+        "y": 1010,
+        "h": 1180
       }
     },
     "characters": [
       {
         "id": "baqbaq",
-        "anchor": "flour_cart",
-        "dx": -500,
+        "anchor": "gate",
+        "dx": -870,
         "size": 0.5,
         "vest": true,
         "lookAt": "salwan",
@@ -17792,13 +19519,13 @@
       },
       {
         "id": "tala",
-        "anchor": "center",
-        "dx": -160,
+        "anchor": "baqbaq_big",
+        "dx": 390,
         "flip": true,
         "vest": true,
         "motion": "sit",
         "params": {
-          "seat": 0.23
+          "seat": 0.165
         },
         "warm": 24,
         "emotion": "happy"
@@ -17816,14 +19543,16 @@
     "props": [
       {
         "id": "crate",
-        "anchor": "center",
-        "dx": -160
+        "anchor": "baqbaq_big",
+        "dx": 390,
+        "scale": 0.75
       },
       {
         "id": "crate",
-        "anchor": "flour_cart",
-        "dx": -500,
-        "y": 1526
+        "anchor": "gate",
+        "dx": -870,
+        "y": 1547,
+        "scale": 0.75
       }
     ],
     "lines": [
@@ -17851,14 +19580,14 @@
       "to": "close",
       "move": "push_in",
       "focus": {
-        "x": 900,
-        "y": 1060,
-        "h": 700
+        "x": 870,
+        "y": 1105,
+        "h": 730
       },
       "toFocus": {
-        "x": 890,
-        "y": 1065,
-        "h": 660
+        "x": 868,
+        "y": 1110,
+        "h": 705
       }
     },
     "cuts": [
@@ -17874,12 +19603,12 @@
           "move": "push_in",
           "focus": {
             "x": 800,
-            "y": 1210,
+            "y": 1330,
             "h": 300
           },
           "toFocus": {
             "x": 815,
-            "y": 1235,
+            "y": 1370,
             "h": 230
           }
         }
@@ -17888,8 +19617,8 @@
     "characters": [
       {
         "id": "baqbaq",
-        "anchor": "flour_cart",
-        "dx": -500,
+        "anchor": "gate",
+        "dx": -870,
         "size": 0.5,
         "vest": true,
         "motion": "talk",
@@ -17912,13 +19641,13 @@
       },
       {
         "id": "tala",
-        "anchor": "center",
-        "dx": -160,
+        "anchor": "baqbaq_big",
+        "dx": 390,
         "flip": true,
         "vest": true,
         "motion": "sit",
         "params": {
-          "seat": 0.23
+          "seat": 0.165
         },
         "warm": 24,
         "emotion": "happy",
@@ -17937,19 +19666,21 @@
     "props": [
       {
         "id": "crate",
-        "anchor": "center",
-        "dx": -160
+        "anchor": "baqbaq_big",
+        "dx": 390,
+        "scale": 0.75
       },
       {
         "id": "crate",
-        "anchor": "flour_cart",
-        "dx": -500,
-        "y": 1526
+        "anchor": "gate",
+        "dx": -870,
+        "y": 1547,
+        "scale": 0.75
       },
       {
         "id": "pebble_boat",
-        "anchor": "flour_cart",
-        "dx": -500,
+        "anchor": "gate",
+        "dx": -870,
         "from": {
           "line": "ep01_s19_l007",
           "edge": "end",
@@ -18035,7 +19766,23 @@
         "flip": true,
         "vest": true,
         "emotion": "happy",
-        "lookAt": "nuwayr"
+        "lookAt": "nuwayr",
+        "beats": [
+          {
+            "at": {
+              "line": "ep01_s19_l008",
+              "offset": 28
+            },
+            "emotion": "surprised"
+          },
+          {
+            "at": {
+              "line": "ep01_s19_l008",
+              "offset": 92
+            },
+            "emotion": "happy"
+          }
+        ]
       },
       {
         "id": "salwan",
@@ -18219,7 +19966,17 @@
         "motion": "wave",
         "params": {
           "intensity": 0.5
-        }
+        },
+        "beats": [
+          {
+            "at": {
+              "line": "ep01_s20_l002",
+              "offset": 44
+            },
+            "motion": "shrug",
+            "lookAt": "tala"
+          }
+        ]
       },
       {
         "id": "tala",
@@ -18289,7 +20046,19 @@
         "anchor": "mid_right",
         "dx": 60,
         "flip": true,
-        "emotion": "happy"
+        "emotion": "happy",
+        "beats": [
+          {
+            "at": {
+              "line": "ep01_s20_l003",
+              "offset": 84
+            },
+            "lookAt": {
+              "x": 0.6,
+              "y": -0.7
+            }
+          }
+        ]
       },
       {
         "id": "tala",
@@ -18354,7 +20123,7 @@
           "from": "wide",
           "focus": {
             "x": 1950,
-            "y": 780,
+            "y": 735,
             "h": 1040
           }
         }
@@ -18371,13 +20140,13 @@
           "move": "push_in",
           "focus": {
             "x": 1800,
-            "y": 740,
-            "h": 800
+            "y": 690,
+            "h": 860
           },
           "toFocus": {
-            "x": 1780,
-            "y": 730,
-            "h": 680
+            "x": 1790,
+            "y": 690,
+            "h": 800
           }
         }
       }
@@ -18388,7 +20157,24 @@
         "anchor": "mid_right",
         "dx": 60,
         "flip": true,
-        "emotion": "happy"
+        "emotion": "happy",
+        "beats": [
+          {
+            "at": {
+              "line": "ep01_s20_l004",
+              "offset": 88
+            },
+            "emotion": "neutral",
+            "lookAt": "tala"
+          },
+          {
+            "at": {
+              "line": "ep01_s20_l004",
+              "offset": 140
+            },
+            "emotion": "happy"
+          }
+        ]
       },
       {
         "id": "tala",
@@ -18651,7 +20437,16 @@
         "dx": 330,
         "plane": "back",
         "flip": true,
-        "emotion": "happy"
+        "emotion": "happy",
+        "beats": [
+          {
+            "at": {
+              "line": "ep01_s21_l001",
+              "offset": 40
+            },
+            "lookAt": "camera"
+          }
+        ]
       },
       {
         "id": "futat",
@@ -18760,7 +20555,17 @@
         "id": "tala",
         "anchor": "window",
         "dx": -10,
-        "plane": "back"
+        "plane": "back",
+        "beats": [
+          {
+            "at": {
+              "line": "ep01_s21_l002",
+              "offset": 84
+            },
+            "emotion": "happy",
+            "lookAt": "camera"
+          }
+        ]
       },
       {
         "id": "salwan",
@@ -18924,14 +20729,39 @@
         "dx": -10,
         "plane": "back",
         "flip": true,
-        "emotion": "happy"
+        "emotion": "happy",
+        "beats": [
+          {
+            "at": {
+              "line": "ep01_s21_l003",
+              "offset": 44
+            },
+            "lookAt": "camera"
+          },
+          {
+            "at": {
+              "line": "ep01_s21_l003",
+              "offset": 84
+            },
+            "lookAt": "nuwayr"
+          }
+        ]
       },
       {
         "id": "salwan",
         "anchor": "window",
         "dx": 330,
         "plane": "back",
-        "flip": true
+        "flip": true,
+        "beats": [
+          {
+            "at": {
+              "line": "ep01_s21_l003",
+              "offset": 62
+            },
+            "emotion": "happy"
+          }
+        ]
       }
     ],
     "props": [
@@ -19050,7 +20880,23 @@
         "id": "nuwayr",
         "anchor": "window",
         "dx": -320,
-        "plane": "back"
+        "plane": "back",
+        "beats": [
+          {
+            "at": {
+              "line": "ep01_s21_l004",
+              "offset": 46
+            },
+            "emotion": "happy"
+          },
+          {
+            "at": {
+              "line": "ep01_s21_l004",
+              "offset": 100
+            },
+            "lookAt": "camera"
+          }
+        ]
       },
       {
         "id": "tala",
@@ -19301,14 +21147,32 @@
         "id": "nuwayr",
         "anchor": "window",
         "dx": -320,
-        "plane": "back"
+        "plane": "back",
+        "beats": [
+          {
+            "at": {
+              "line": "ep01_s21_l006",
+              "offset": 42
+            },
+            "emotion": "surprised"
+          }
+        ]
       },
       {
         "id": "tala",
         "anchor": "window",
         "dx": -10,
         "plane": "back",
-        "flip": true
+        "flip": true,
+        "beats": [
+          {
+            "at": {
+              "line": "ep01_s21_l006",
+              "offset": 34
+            },
+            "emotion": "surprised"
+          }
+        ]
       },
       {
         "id": "futat",
@@ -19507,9 +21371,9 @@
     "camera": {
       "from": "medium",
       "focus": {
-        "x": 1010,
-        "y": 790,
-        "h": 920
+        "x": 1150,
+        "y": 800,
+        "h": 1060
       }
     },
     "cuts": [
@@ -19521,9 +21385,9 @@
         "camera": {
           "from": "close",
           "focus": {
-            "x": 445,
-            "y": 840,
-            "h": 500
+            "x": 530,
+            "y": 893,
+            "h": 596
           }
         }
       },
@@ -19535,9 +21399,9 @@
         "camera": {
           "from": "medium",
           "focus": {
-            "x": 1010,
-            "y": 790,
-            "h": 920
+            "x": 1150,
+            "y": 800,
+            "h": 1060
           }
         }
       }
@@ -19566,7 +21430,7 @@
       {
         "id": "salwan",
         "anchor": "window",
-        "dx": 380,
+        "dx": 575,
         "plane": "back",
         "flip": true,
         "emotion": "happy"
@@ -19939,7 +21803,16 @@
         "id": "salwan",
         "anchor": "salwan_desk",
         "flip": true,
-        "emotion": "happy"
+        "emotion": "happy",
+        "beats": [
+          {
+            "at": {
+              "line": "ep01_s22_l002",
+              "offset": 40
+            },
+            "lookAt": "camera"
+          }
+        ]
       }
     ],
     "props": [
@@ -19997,7 +21870,7 @@
           "from": "close",
           "focus": {
             "x": 1620,
-            "y": 1050,
+            "y": 1000,
             "h": 400
           }
         }
@@ -20030,6 +21903,9 @@
       }
     ],
     "props": [
+      {
+        "id": "chair_blanket"
+      },
       "papers",
       {
         "id": "onion_blanket",
@@ -20107,6 +21983,9 @@
       }
     ],
     "props": [
+      {
+        "id": "chair_blanket"
+      },
       "papers",
       {
         "id": "onion_blanket",
@@ -20224,6 +22103,9 @@
     ],
     "props": [
       {
+        "id": "chair_blanket"
+      },
+      {
         "id": "onion_blanket",
         "values": {
           "cover": [
@@ -20313,9 +22195,34 @@
     ],
     "props": [
       {
-        "id": "bread",
+        "id": "bread_prints",
         "anchor": "tea_glass_desk",
         "dx": -100
+      },
+      {
+        "id": "hand_prints",
+        "x": 0.5417,
+        "y": 700,
+        "plane": "back"
+      },
+      {
+        "id": "hand_prints",
+        "x": 0.5417,
+        "y": 1080,
+        "plane": "front",
+        "values": {
+          "kind": 1
+        }
+      },
+      {
+        "id": "hand_prints",
+        "x": 0.6069,
+        "y": 890,
+        "plane": "front",
+        "scale": 0.8,
+        "values": {
+          "kind": 2
+        }
       }
     ],
     "lines": [
@@ -20421,9 +22328,34 @@
         "dx": -20
       },
       {
-        "id": "bread",
+        "id": "bread_prints",
         "anchor": "tea_glass_desk",
         "dx": -100
+      },
+      {
+        "id": "hand_prints",
+        "x": 0.5417,
+        "y": 700,
+        "plane": "back"
+      },
+      {
+        "id": "hand_prints",
+        "x": 0.5417,
+        "y": 1080,
+        "plane": "front",
+        "values": {
+          "kind": 1
+        }
+      },
+      {
+        "id": "hand_prints",
+        "x": 0.6069,
+        "y": 890,
+        "plane": "front",
+        "scale": 0.8,
+        "values": {
+          "kind": 2
+        }
       }
     ],
     "lines": [
