@@ -1111,7 +1111,7 @@
  "lines":["ep01_s11_l009"]},
 
 {"id":"ep01_s11_sh09","scene":11,"background":"workshop","padFrames":8,"music":"curious",
- "camera":{"from":"medium","to":"close","move":"push_in","focus":{"x":1150,"y":800,"h":680},"toFocus":{"x":1130,"y":690,"h":450}},
+ "camera":{"from":"medium","to":"close","move":"push_in","focus":{"x":1150,"y":800,"h":680},"toFocus":{"x":1190,"y":700,"h":500}},
  "characters":[
   {"id":"nuwayr","anchor":"nuwayr_table","emotion":"thinking","motion":"think","beats":[{"at":{"line":"ep01_s11_l010","offset":36},"motion":"idle","emotion":"surprised","lookAt":"tala"}]},
   {"id":"tala","anchor":"tala_table","flip":true,"emotion":"thinking"}
