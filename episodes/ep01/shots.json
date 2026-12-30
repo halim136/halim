@@ -9698,6 +9698,14 @@
     "props": [
       "clay_ball",
       {
+        "id": "clay_ball_tiny",
+        "until": {
+          "line": "ep01_s11_l007",
+          "edge": "end",
+          "offset": 0
+        }
+      },
+      {
         "id": "water_bowl",
         "anchor": "water_bowl",
         "values": {

@@ -2,7 +2,7 @@
   "episode": "ep01",
   "title": "العبّارة العنيدة",
   "learning_goal": "يشرح أن الجسم الثقيل يطفو إذا أزاح ماءً وزنه يساوي وزنه قبل أن يغمره الماء، ويجرّب ذلك بصلصال زيتي: كرة تغرق وقارب مجوّف يطفو",
-  "stage": "qa",
+  "stage": "gate6_final",
   "stages": {
     "research": "done",
     "fact_check_research": "done",
@@ -19,8 +19,8 @@
     "assets": "done",
     "animation": "done",
     "mix": "done",
-    "qa": "in_progress",
-    "gate6_final": "pending",
+    "qa": "done",
+    "gate6_final": "awaiting_approval",
     "publish_package": "pending",
     "gate7_publish": "pending"
   },
