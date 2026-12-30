@@ -9240,7 +9240,6 @@
               "line": "ep01_s11_l003",
               "offset": -2
             },
-            "motion": "lean_in",
             "lookAt": "workshop_scale"
           }
         ]
@@ -12606,7 +12605,7 @@
     "background": "workshop",
     "music": "playful",
     "gapFrames": 12,
-    "padFrames": 10,
+    "padFrames": 25,
     "camera": {
       "from": "close",
       "focus": {
@@ -20973,7 +20972,7 @@
         "text": "ويبقى بجانبه",
         "at": {
           "line": "ep01_s21_l002",
-          "offset": 64
+          "offset": 76
         }
       },
       {
@@ -20982,7 +20981,7 @@
         "text": "ثم يفرغه فوراً",
         "at": {
           "line": "ep01_s21_l002",
-          "offset": 100
+          "offset": 120
         }
       }
     ]

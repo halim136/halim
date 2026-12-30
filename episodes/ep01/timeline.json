@@ -4,7 +4,7 @@
  "fps": 24,
  "width": 1920,
  "height": 1080,
- "durationInFrames": 26675,
+ "durationInFrames": 26690,
  "scenes": [
   {
    "scene": 1,
@@ -69,51 +69,51 @@
   {
    "scene": 13,
    "from": 13455,
-   "durationInFrames": 1929
+   "durationInFrames": 1944
   },
   {
    "scene": 14,
-   "from": 15384,
+   "from": 15399,
    "durationInFrames": 902
   },
   {
    "scene": 15,
-   "from": 16286,
+   "from": 16301,
    "durationInFrames": 1541
   },
   {
    "scene": 16,
-   "from": 17827,
+   "from": 17842,
    "durationInFrames": 1464
   },
   {
    "scene": 17,
-   "from": 19291,
+   "from": 19306,
    "durationInFrames": 1737
   },
   {
    "scene": 18,
-   "from": 21028,
+   "from": 21043,
    "durationInFrames": 1705
   },
   {
    "scene": 19,
-   "from": 22733,
+   "from": 22748,
    "durationInFrames": 752
   },
   {
    "scene": 20,
-   "from": 23485,
+   "from": 23500,
    "durationInFrames": 812
   },
   {
    "scene": 21,
-   "from": 24297,
+   "from": 24312,
    "durationInFrames": 1351
   },
   {
    "scene": 22,
-   "from": 25648,
+   "from": 25663,
    "durationInFrames": 1027
   }
  ],
@@ -12645,7 +12645,6 @@
         "edge": "start",
         "offset": -2
        },
-       "motion": "lean_in",
        "lookAt": "workshop_scale"
       }
      ]
@@ -17446,13 +17445,13 @@
    "music": "playful",
    "leadFrames": 0,
    "gapFrames": 12,
-   "padFrames": 10,
+   "padFrames": 25,
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
    "note": "نكتة الفضل: النتيجة صفر، وفُتات على الأرض بلا عرش.",
    "from": 14493,
-   "durationInFrames": 173
+   "durationInFrames": 188
   },
   {
    "id": "ep01_s13_sh12",
@@ -17550,7 +17549,7 @@
    "lines": [
     {
      "id": "ep01_s13_l013",
-     "from": 14666,
+     "from": 14681,
      "durationInFrames": 168,
      "character": "nuwayr",
      "text": "الكرة أزاحت ماءً أخف منها. والقارب أزاح خمسين غراماً من الماء، مثل وزنه.",
@@ -17585,7 +17584,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "ميزان الطباشير يميل نحو الكرة في الجملة الأولى، ثم تتساوى كفتاه مع القارب في الثانية.",
-   "from": 14666,
+   "from": 14681,
    "durationInFrames": 174
   },
   {
@@ -17738,7 +17737,7 @@
    "lines": [
     {
      "id": "ep01_s13_l014",
-     "from": 14840,
+     "from": 14855,
      "durationInFrames": 269,
      "character": "tala",
      "text": "القطعة نفسها والوزن نفسه! الكرة أزاحت ماءً أخف منها فغرقت، والقارب أزاح ماءً يزن مثله فطفا.",
@@ -17791,7 +17790,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "جملة الاكتشاف: كل نصف منها يُرى في الوعاء وقت نطقه.",
-   "from": 14840,
+   "from": 14855,
    "durationInFrames": 279
   },
   {
@@ -17918,7 +17917,7 @@
    "lines": [
     {
      "id": "ep01_s13_l015",
-     "from": 15119,
+     "from": 15134,
      "durationInFrames": 27,
      "character": "salwan",
      "text": "والعبّارة؟",
@@ -17929,7 +17928,7 @@
     },
     {
      "id": "ep01_s13_l016",
-     "from": 15154,
+     "from": 15169,
      "durationInFrames": 185,
      "character": "tala",
      "text": "قارب مجوّف كبير! ليست عنيدة! الماء يدفعها إلى أعلى!",
@@ -17948,7 +17947,7 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 15119,
+   "from": 15134,
    "durationInFrames": 225
   },
   {
@@ -18046,7 +18045,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "سلامة ونكتة: تفرغ سلوان الوعاء فوراً في الأصيص، فتتفتح زهرة.",
-   "from": 15344,
+   "from": 15359,
    "durationInFrames": 40
   },
   {
@@ -18123,7 +18122,7 @@
    "lines": [
     {
      "id": "ep01_s14_l001",
-     "from": 15392,
+     "from": 15407,
      "durationInFrames": 86,
      "character": "haddar",
      "text": "أين كتابي؟ لا أنام من دونه.",
@@ -18148,7 +18147,7 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 15384,
+   "from": 15399,
    "durationInFrames": 98
   },
   {
@@ -18268,7 +18267,7 @@
    "lines": [
     {
      "id": "ep01_s14_l002",
-     "from": 15482,
+     "from": 15497,
      "durationInFrames": 133,
      "character": "tala",
      "text": "يا قبطان! صنعنا نموذجاً وصناديق من الصلصال!",
@@ -18297,7 +18296,7 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 15482,
+   "from": 15497,
    "durationInFrames": 137
   },
   {
@@ -18354,7 +18353,7 @@
    "lines": [
     {
      "id": "ep01_s14_l003",
-     "from": 15619,
+     "from": 15634,
      "durationInFrames": 77,
      "character": "haddar",
      "text": "كأنها سيدتي العبّارة وهي طفلة!",
@@ -18373,7 +18372,7 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 15619,
+   "from": 15634,
    "durationInFrames": 83
   },
   {
@@ -18483,7 +18482,7 @@
    "lines": [
     {
      "id": "ep01_s14_l004",
-     "from": 15702,
+     "from": 15717,
      "durationInFrames": 77,
      "character": "nuwayr",
      "text": "صندوق هنا، وصندوق هناك. بالتساوي.",
@@ -18521,7 +18520,7 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 15702,
+   "from": 15717,
    "durationInFrames": 83
   },
   {
@@ -18636,7 +18635,7 @@
    "lines": [
     {
      "id": "ep01_s14_l005",
-     "from": 15785,
+     "from": 15800,
      "durationInFrames": 77,
      "character": "tala",
      "text": "نزل القارب! نزل، وبقي طافياً!",
@@ -18661,7 +18660,7 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 15785,
+   "from": 15800,
    "durationInFrames": 81
   },
   {
@@ -18757,7 +18756,7 @@
    "lines": [
     {
      "id": "ep01_s14_l006",
-     "from": 15866,
+     "from": 15881,
      "durationInFrames": 80,
      "character": "nuwayr",
      "text": "كل صندوقين يُنزلان النموذج سنتيمتراً واحداً.",
@@ -18792,7 +18791,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "علامات السنتيمتر على جانب النموذج تُرى وهي تنزل تحت السطح.",
-   "from": 15866,
+   "from": 15881,
    "durationInFrames": 84
   },
   {
@@ -18894,7 +18893,7 @@
    "lines": [
     {
      "id": "ep01_s14_l007",
-     "from": 15950,
+     "from": 15965,
      "durationInFrames": 37,
      "character": "salwan",
      "text": "ولماذا ينزل؟",
@@ -18905,7 +18904,7 @@
     },
     {
      "id": "ep01_s14_l008",
-     "from": 15997,
+     "from": 16012,
      "durationInFrames": 73,
      "character": "tala",
      "text": "زاد وزنه، فصار يزيح ماءً أكثر!",
@@ -18939,7 +18938,7 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 15950,
+   "from": 15965,
    "durationInFrames": 124
   },
   {
@@ -18989,7 +18988,7 @@
    "lines": [
     {
      "id": "ep01_s14_l009",
-     "from": 16074,
+     "from": 16089,
      "durationInFrames": 89,
      "character": "nuwayr",
      "text": "وهكذا نزلت العبّارة! لم تكن متعبة.",
@@ -19015,7 +19014,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "ذكرى الصباح وصوت نوير فوقها. تنزل العبّارة والخط الأحمر فوق الماء والسطح ثابت.",
-   "from": 16074,
+   "from": 16089,
    "durationInFrames": 94
   },
   {
@@ -19151,7 +19150,7 @@
    "lines": [
     {
      "id": "ep01_s14_l010",
-     "from": 16168,
+     "from": 16183,
      "durationInFrames": 110,
      "character": "haddar",
      "text": "ستة صناديق. هنا أرسم خطاً أحمر، وهنا أتوقف.",
@@ -19180,7 +19179,7 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 16168,
+   "from": 16183,
    "durationInFrames": 118
   },
   {
@@ -19270,7 +19269,7 @@
    "lines": [
     {
      "id": "ep01_s15_l001",
-     "from": 16286,
+     "from": 16301,
      "durationInFrames": 137,
      "character": "tala",
      "text": "نتوقف؟ لكن الشكل صحيح! فليحمل ما نشاء!",
@@ -19289,7 +19288,7 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 16286,
+   "from": 16301,
    "durationInFrames": 140
   },
   {
@@ -19366,7 +19365,7 @@
    "lines": [
     {
      "id": "ep01_s15_l002",
-     "from": 16426,
+     "from": 16441,
      "durationInFrames": 114,
      "character": "haddar",
      "text": "جرّبي في هذا الوعاء فقط. أما على البحيرة، فلا!",
@@ -19385,7 +19384,7 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 16426,
+   "from": 16441,
    "durationInFrames": 118
   },
   {
@@ -19596,7 +19595,7 @@
    "lines": [
     {
      "id": "ep01_s15_l003",
-     "from": 16544,
+     "from": 16559,
      "durationInFrames": 121,
      "character": "tala",
      "text": "سبعة! ثمانية! تسعة! إنه بطل!",
@@ -19607,7 +19606,7 @@
     },
     {
      "id": "ep01_s15_l004",
-     "from": 16668,
+     "from": 16683,
      "durationInFrames": 22,
      "character": "nuwayr",
      "text": "لحظة...",
@@ -19618,7 +19617,7 @@
     },
     {
      "id": "ep01_s15_l005",
-     "from": 16693,
+     "from": 16708,
      "durationInFrames": 58,
      "character": "tala",
      "text": "عشرة! أحد عشر!",
@@ -19684,7 +19683,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "تالة تنظر إلينا لا إلى الماء. همسة نوير تضيع وسط العد، والخط الأحمر ينزل تحت الماء في النموذج وحده.",
-   "from": 16544,
+   "from": 16559,
    "durationInFrames": 210
   },
   {
@@ -19766,7 +19765,7 @@
    "lines": [
     {
      "id": "ep01_s15_l006",
-     "from": 16754,
+     "from": 16769,
      "durationInFrames": 71,
      "character": "nuwayr",
      "text": "لحظة! الماء يقترب من الحافة!",
@@ -19785,7 +19784,7 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 16754,
+   "from": 16769,
    "durationInFrames": 73
   },
   {
@@ -19899,7 +19898,7 @@
    "lines": [
     {
      "id": "ep01_s15_l007",
-     "from": 16827,
+     "from": 16842,
      "durationInFrames": 49,
      "character": "tala",
      "text": "اثنا عشر!",
@@ -19956,7 +19955,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "الصندوق الثاني عشر: يدخل الماء من الحافة ويغرق النموذج ببطء، وينخفض سطح الوعاء.",
-   "from": 16827,
+   "from": 16842,
    "durationInFrames": 101
   },
   {
@@ -20044,7 +20043,7 @@
    "lines": [
     {
      "id": "ep01_s15_l008",
-     "from": 16928,
+     "from": 16943,
      "durationInFrames": 115,
      "character": "futat",
      "text": "عودي إلى السطح! هذا أمر القبطان!",
@@ -20070,7 +20069,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "قبطان يصدر أمراً إلى القاع.",
-   "from": 16928,
+   "from": 16943,
    "durationInFrames": 121
   },
   {
@@ -20194,7 +20193,7 @@
    "lines": [
     {
      "id": "ep01_s15_l009",
-     "from": 17049,
+     "from": 17064,
      "durationInFrames": 178,
      "character": "tala",
      "text": "صار القارب مع حمله أثقل من كل الماء الذي يستطيع أن يزيحه، فغرق.",
@@ -20229,7 +20228,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "رذاذ على نظارتها يقطر. القطرات رسم ناقص، والصوت موجود.",
-   "from": 17049,
+   "from": 17064,
    "durationInFrames": 184
   },
   {
@@ -20344,7 +20343,7 @@
    "lines": [
     {
      "id": "ep01_s15_l010",
-     "from": 17233,
+     "from": 17248,
      "durationInFrames": 107,
      "character": "nuwayr",
      "text": "رأيتُ ذلك عند السابع. وتكلمتُ عند الحادي عشر.",
@@ -20355,7 +20354,7 @@
     },
     {
      "id": "ep01_s15_l011",
-     "from": 17346,
+     "from": 17361,
      "durationInFrames": 99,
      "character": "tala",
      "text": "تحسّن كبير! كنتَ تحتاج إلى خمس ساعات!",
@@ -20384,7 +20383,7 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 17233,
+   "from": 17248,
    "durationInFrames": 216
   },
   {
@@ -20460,7 +20459,7 @@
    "lines": [
     {
      "id": "ep01_s15_l012",
-     "from": 17449,
+     "from": 17464,
      "durationInFrames": 147,
      "character": "haddar",
      "text": "لهذا يحدد المختصون حد الحمولة. قستُ عبّارتنا ورسمتُ خطها.",
@@ -20479,7 +20478,7 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 17449,
+   "from": 17464,
    "durationInFrames": 151
   },
   {
@@ -20557,7 +20556,7 @@
    "lines": [
     {
      "id": "ep01_s15_l013",
-     "from": 17600,
+     "from": 17615,
      "durationInFrames": 85,
      "character": "tala",
      "text": "الشكل مهم، والوزن مهم أيضاً.",
@@ -20595,7 +20594,7 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 17600,
+   "from": 17615,
    "durationInFrames": 91
   },
   {
@@ -20734,7 +20733,7 @@
    "lines": [
     {
      "id": "ep01_s15_l014",
-     "from": 17691,
+     "from": 17706,
      "durationInFrames": 118,
      "character": "salwan",
      "text": "أفرغتُ الوعاء. والآن، من يخبر البلدة؟",
@@ -20769,7 +20768,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "يُرى الوعاء فارغاً، وزهرة ثالثة. ثم وجه تالة يحمل الجواب.",
-   "from": 17691,
+   "from": 17706,
    "durationInFrames": 136
   },
   {
@@ -20853,7 +20852,7 @@
    "lines": [
     {
      "id": "ep01_s16_l001",
-     "from": 17837,
+     "from": 17852,
      "durationInFrames": 112,
      "character": "baqbaq",
      "text": "أيها القلقون! جئنا نودّع العبّارة قبل أن تتعب.",
@@ -20884,7 +20883,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "بَقْباق في أكبر حجم له. العبّارة بوشاح تكريم.",
-   "from": 17827,
+   "from": 17842,
    "durationInFrames": 127
   },
   {
@@ -20976,7 +20975,7 @@
    "lines": [
     {
      "id": "ep01_s16_l002",
-     "from": 17954,
+     "from": 17969,
      "durationInFrames": 101,
      "character": "sunbula",
      "text": "خبزتُ لها كعكة من آخر الطحين! بحجم زر!",
@@ -21006,7 +21005,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "صينية ضخمة وكعكة بحجم زر.",
-   "from": 17954,
+   "from": 17969,
    "durationInFrames": 111
   },
   {
@@ -21088,7 +21087,7 @@
    "lines": [
     {
      "id": "ep01_s16_l003",
-     "from": 18065,
+     "from": 18080,
      "durationInFrames": 48,
      "character": "baqbaq",
      "text": "شكراً على سنوات العناد.",
@@ -21107,7 +21106,7 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 18065,
+   "from": 18080,
    "durationInFrames": 52
   },
   {
@@ -21172,7 +21171,7 @@
    "lines": [
     {
      "id": "ep01_s16_l004",
-     "from": 18117,
+     "from": 18132,
      "durationInFrames": 57,
      "character": "haddar",
      "text": "لكن سيدتي تحب العمل!",
@@ -21191,7 +21190,7 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 18117,
+   "from": 18132,
    "durationInFrames": 60
   },
   {
@@ -21376,7 +21375,7 @@
    "lines": [
     {
      "id": "ep01_s16_l005",
-     "from": 18177,
+     "from": 18192,
      "durationInFrames": 121,
      "character": "futat",
      "text": "أوقفوا الحفل! وصل القبطان المُرعِب! ومعه... مساعدوه!",
@@ -21406,7 +21405,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "دخول عظيم مشياً لا ركضاً. البوابة مغلقة.",
-   "from": 18177,
+   "from": 18192,
    "durationInFrames": 126
   },
   {
@@ -21506,7 +21505,7 @@
    "lines": [
     {
      "id": "ep01_s16_l006",
-     "from": 18303,
+     "from": 18318,
      "durationInFrames": 98,
      "character": "tala",
      "text": "هنا إذاعة رَجْع. نسأل، ثم نقول.",
@@ -21526,7 +21525,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "ميكروفون الإذاعة في يدها.",
-   "from": 18303,
+   "from": 18318,
    "durationInFrames": 102
   },
   {
@@ -21648,7 +21647,7 @@
    "lines": [
     {
      "id": "ep01_s16_l007",
-     "from": 18477,
+     "from": 18492,
      "durationInFrames": 84,
      "character": "tala",
      "text": "وأنا لم أسأل. أعلنتُ قبل أن أتأكد.",
@@ -21668,7 +21667,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "3 ثوانٍ صمت قبل الجملة، لا تُختصر: تنزل يدها ثم ترفع عينيها.",
-   "from": 18405,
+   "from": 18420,
    "durationInFrames": 162
   },
   {
@@ -21823,7 +21822,7 @@
    "lines": [
     {
      "id": "ep01_s16_l008",
-     "from": 18567,
+     "from": 18582,
      "durationInFrames": 62,
      "character": "tala",
      "text": "أخطأتُ، وأعتذر لكم.",
@@ -21843,7 +21842,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "3 ثوانٍ صمت بعد الجملة على وجوه البلدة ثم نوير، لا تُختصر.",
-   "from": 18567,
+   "from": 18582,
    "durationInFrames": 134
   },
   {
@@ -21904,7 +21903,7 @@
    "lines": [
     {
      "id": "ep01_s16_l009",
-     "from": 18701,
+     "from": 18716,
      "durationInFrames": 105,
      "character": "sunbula",
      "text": "ونحن صدّقنا ولم نسأل! وأنا أخبرتُ السوق كله!",
@@ -21923,7 +21922,7 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 18701,
+   "from": 18716,
    "durationInFrames": 111
   },
   {
@@ -22002,7 +22001,7 @@
    "lines": [
     {
      "id": "ep01_s16_l010",
-     "from": 18812,
+     "from": 18827,
      "durationInFrames": 101,
      "character": "baqbaq",
      "text": "كلام جميل. لكن العبّارة ثقيلة. مسألة وقت.",
@@ -22022,7 +22021,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "لم يصغر: الاعتذار وحده ليس دليلاً.",
-   "from": 18812,
+   "from": 18827,
    "durationInFrames": 105
   },
   {
@@ -22126,7 +22125,7 @@
    "lines": [
     {
      "id": "ep01_s16_l011",
-     "from": 18917,
+     "from": 18932,
      "durationInFrames": 95,
      "character": "tala",
      "text": "ليست مسألة وقت يا بَقْباق! إنها مسألة ماء!",
@@ -22145,7 +22144,7 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 18917,
+   "from": 18932,
    "durationInFrames": 101
   },
   {
@@ -22302,7 +22301,7 @@
    "lines": [
     {
      "id": "ep01_s16_l012",
-     "from": 19018,
+     "from": 19033,
      "durationInFrames": 46,
      "character": "nuwayr",
      "text": "لحظة! معنا دليل!",
@@ -22313,7 +22312,7 @@
     },
     {
      "id": "ep01_s16_l013",
-     "from": 19084,
+     "from": 19099,
      "durationInFrames": 62,
      "character": "nuwayr",
      "text": "دليل صغير. لكنه دليل.",
@@ -22343,7 +22342,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "صوت نوير أعلى مما أراد، فيلتفت الجميع.",
-   "from": 19018,
+   "from": 19033,
    "durationInFrames": 133
   },
   {
@@ -22419,7 +22418,7 @@
    "lines": [
     {
      "id": "ep01_s16_l014",
-     "from": 19151,
+     "from": 19166,
      "durationInFrames": 50,
      "character": "sunbula",
      "text": "أريد أن أراه بعيني!",
@@ -22439,7 +22438,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "تتقدم خطوة والحشد معها، بعيداً عن الحافة.",
-   "from": 19151,
+   "from": 19166,
    "durationInFrames": 53
   },
   {
@@ -22549,7 +22548,7 @@
    "lines": [
     {
      "id": "ep01_s16_l015",
-     "from": 19204,
+     "from": 19219,
      "durationInFrames": 82,
      "character": "salwan",
      "text": "بعينك فقط، أم بيديك أيضاً؟",
@@ -22569,7 +22568,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "الطاولة والوعاء بعيدان عن حافة الرصيف، وسلوان عند الوعاء.",
-   "from": 19204,
+   "from": 19219,
    "durationInFrames": 87
   },
   {
@@ -22702,7 +22701,7 @@
    "lines": [
     {
      "id": "ep01_s17_l001",
-     "from": 19291,
+     "from": 19306,
      "durationInFrames": 114,
      "character": "tala",
      "text": "يا خالة سُنبلة، زني قطعة الصلصال هذه.",
@@ -22722,7 +22721,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "ميزان الورشة لا ميزان الخبز، والماء عند العلامة الأولى نفسها.",
-   "from": 19291,
+   "from": 19306,
    "durationInFrames": 118
   },
   {
@@ -22841,7 +22840,7 @@
    "lines": [
     {
      "id": "ep01_s17_l002",
-     "from": 19409,
+     "from": 19424,
      "durationInFrames": 129,
      "character": "sunbula",
      "text": "خمسون غراماً. أصغر من رغيف، وأكبر من كعكتي!",
@@ -22866,7 +22865,7 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 19409,
+   "from": 19424,
    "durationInFrames": 133
   },
   {
@@ -23013,7 +23012,7 @@
    "lines": [
     {
      "id": "ep01_s17_l003",
-     "from": 19542,
+     "from": 19557,
      "durationInFrames": 103,
      "character": "tala",
      "text": "كوّريها مثل العجين، وأنزليها في الماء برفق.",
@@ -23056,7 +23055,7 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 19542,
+   "from": 19557,
    "durationInFrames": 115
   },
   {
@@ -23124,7 +23123,7 @@
    "lines": [
     {
      "id": "ep01_s17_l004",
-     "from": 19657,
+     "from": 19672,
      "durationInFrames": 64,
      "character": "baqbaq",
      "text": "غرقت! لا أحب أن أكون على حق!",
@@ -23143,7 +23142,7 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 19657,
+   "from": 19672,
    "durationInFrames": 68
   },
   {
@@ -23229,7 +23228,7 @@
    "lines": [
     {
      "id": "ep01_s17_l005",
-     "from": 19725,
+     "from": 19740,
      "durationInFrames": 115,
      "character": "tala",
      "text": "والآن اصنعي من القطعة نفسها وعاءً بجوانب عالية.",
@@ -23249,7 +23248,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "سُنبلة تمسك الكرة نفسها بعد إخراجها: القطعة واحدة.",
-   "from": 19725,
+   "from": 19740,
    "durationInFrames": 118
   },
   {
@@ -23354,7 +23353,7 @@
    "lines": [
     {
      "id": "ep01_s17_l006",
-     "from": 19843,
+     "from": 19858,
      "durationInFrames": 106,
      "character": "sunbula",
      "text": "هذا عملي! نضغط الوسط، ونرفع الحافة!",
@@ -23398,7 +23397,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "خبّازة تعجن الصلصال كالرغيف.",
-   "from": 19843,
+   "from": 19858,
    "durationInFrames": 109
   },
   {
@@ -23527,7 +23526,7 @@
    "lines": [
     {
      "id": "ep01_s17_l007",
-     "from": 19978,
+     "from": 19993,
      "durationInFrames": 80,
      "character": "sunbula",
      "text": "طفت! صنعتُ قارباً بيديّ!",
@@ -23562,7 +23561,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "صمت الحشد لحظة، ثم الفرحة. الماء يبلغ علامة القارب، أعلى من علامة الكرة.",
-   "from": 19952,
+   "from": 19967,
    "durationInFrames": 112
   },
   {
@@ -23639,7 +23638,7 @@
    "lines": [
     {
      "id": "ep01_s17_l008",
-     "from": 20064,
+     "from": 20079,
      "durationInFrames": 65,
      "character": "baqbaq",
      "text": "ربما نقص منها شيء! زنيها!",
@@ -23669,7 +23668,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "الدليل يصغّره درجة أولى.",
-   "from": 20064,
+   "from": 20079,
    "durationInFrames": 71
   },
   {
@@ -23792,7 +23791,7 @@
    "lines": [
     {
      "id": "ep01_s17_l009",
-     "from": 20135,
+     "from": 20150,
      "durationInFrames": 77,
      "character": "sunbula",
      "text": "خمسون غراماً! الوزن نفسه!",
@@ -23817,7 +23816,7 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 20135,
+   "from": 20150,
    "durationInFrames": 81
   },
   {
@@ -23897,7 +23896,7 @@
    "lines": [
     {
      "id": "ep01_s17_l010",
-     "from": 20216,
+     "from": 20231,
      "durationInFrames": 75,
      "character": "baqbaq",
      "text": "ولماذا؟ أقصد... لا أريد أن أعرف!",
@@ -23927,7 +23926,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "يفلت منه السؤال، فيغلق فمه بيديه ويصغر مرة أخرى.",
-   "from": 20216,
+   "from": 20231,
    "durationInFrames": 93
   },
   {
@@ -24039,7 +24038,7 @@
    "lines": [
     {
      "id": "ep01_s17_l011",
-     "from": 20309,
+     "from": 20324,
      "durationInFrames": 142,
      "character": "tala",
      "text": "الكرة أزاحت ماءً أخف منها، فلم يكفِ دفع الماء.",
@@ -24085,7 +24084,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "على الشاشة: «كبّرنا فرق الماء لتراه بوضوح».",
-   "from": 20309,
+   "from": 20324,
    "durationInFrames": 146
   },
   {
@@ -24220,7 +24219,7 @@
    "lines": [
     {
      "id": "ep01_s17_l012",
-     "from": 20455,
+     "from": 20470,
      "durationInFrames": 123,
      "character": "tala",
      "text": "والقارب المجوّف أزاح ماءً يزن مثله، فحمله الماء.",
@@ -24253,7 +24252,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "العلامتان ظاهرتان: القارب يرفع الماء أكثر من الكرة. الكتابة نفسها تبقى على الشاشة.",
-   "from": 20455,
+   "from": 20470,
    "durationInFrames": 128
   },
   {
@@ -24339,7 +24338,7 @@
    "lines": [
     {
      "id": "ep01_s17_l013",
-     "from": 20583,
+     "from": 20598,
      "durationInFrames": 93,
      "character": "sunbula",
      "text": "مثل عبّارتنا! إنها كبيرة ومجوّفة!",
@@ -24364,7 +24363,7 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 20583,
+   "from": 20598,
    "durationInFrames": 99
   },
   {
@@ -24431,7 +24430,7 @@
    "lines": [
     {
      "id": "ep01_s17_l014",
-     "from": 20682,
+     "from": 20697,
      "durationInFrames": 87,
      "character": "baqbaq",
      "text": "لكن هذا صغير! والعبّارة كبيرة جداً!",
@@ -24450,7 +24449,7 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 20682,
+   "from": 20697,
    "durationInFrames": 91
   },
   {
@@ -24599,7 +24598,7 @@
    "lines": [
     {
      "id": "ep01_s17_l015",
-     "from": 20773,
+     "from": 20788,
      "durationInFrames": 101,
      "character": "nuwayr",
      "text": "إذن نجرّب العبّارة نفسها، إن وافق القبطان.",
@@ -24610,7 +24609,7 @@
     },
     {
      "id": "ep01_s17_l016",
-     "from": 20880,
+     "from": 20895,
      "durationInFrames": 114,
      "character": "haddar",
      "text": "فحصتُها اليوم مرتين. ولن نتجاوز الخط الأحمر.",
@@ -24630,7 +24629,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "نوير ينظر إلى القبطان لا إلى العبّارة. ثم الخط الأحمر عالياً فوق الماء.",
-   "from": 20773,
+   "from": 20788,
    "durationInFrames": 227
   },
   {
@@ -24724,7 +24723,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "سلامة: تفرغ سلوان الوعاء فور انتهاء التجربة، قبل تحميل العبّارة.",
-   "from": 21000,
+   "from": 21015,
    "durationInFrames": 28
   },
   {
@@ -24827,7 +24826,7 @@
    "lines": [
     {
      "id": "ep01_s18_l001",
-     "from": 21028,
+     "from": 21043,
      "durationInFrames": 108,
      "character": "tala",
      "text": "أتوقع أن تنزل العبّارة قليلاً، ثم تستقر!",
@@ -24846,7 +24845,7 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 21028,
+   "from": 21043,
    "durationInFrames": 112
   },
   {
@@ -25028,7 +25027,7 @@
    "lines": [
     {
      "id": "ep01_s18_l002",
-     "from": 21140,
+     "from": 21155,
      "durationInFrames": 105,
      "character": "haddar",
      "text": "وزّعوا طحين العربتين بالتساوي! وعلى مهل!",
@@ -25072,7 +25071,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "التحميل متوازن: حملان معاً عن جانبي الوسط، ثم حملان معاً على طرفيهما. البوق يبقى على الرصيف، والطفلان بعيدان.",
-   "from": 21140,
+   "from": 21155,
    "durationInFrames": 110
   },
   {
@@ -25191,7 +25190,7 @@
    "lines": [
     {
      "id": "ep01_s18_l003",
-     "from": 21250,
+     "from": 21265,
      "durationInFrames": 62,
      "character": "baqbaq",
      "text": "تنزل! إنها تنزل! قلتُ لكم!",
@@ -25221,7 +25220,7 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 21250,
+   "from": 21265,
    "durationInFrames": 65
   },
   {
@@ -25334,7 +25333,7 @@
    "lines": [
     {
      "id": "ep01_s18_l004",
-     "from": 21315,
+     "from": 21330,
      "durationInFrames": 123,
      "character": "tala",
      "text": "نعم! زاد وزنها، فصارت تزيح ماءً أكثر! انظروا الآن!",
@@ -25372,7 +25371,7 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 21315,
+   "from": 21330,
    "durationInFrames": 129
   },
   {
@@ -25434,7 +25433,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "البلدة تحبس أنفاسها بخدود منفوخة، ثم الخط الأحمر ثابت فوق الماء: استقرت.",
-   "from": 21444,
+   "from": 21459,
    "durationInFrames": 40
   },
   {
@@ -25555,7 +25554,7 @@
    "lines": [
     {
      "id": "ep01_s18_l005",
-     "from": 21484,
+     "from": 21499,
      "durationInFrames": 68,
      "character": "sunbula",
      "text": "توقفت! نزلت، ولم تغرق!",
@@ -25590,7 +25589,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "بَقْباق صار بطول نوير.",
-   "from": 21484,
+   "from": 21499,
    "durationInFrames": 74
   },
   {
@@ -25771,7 +25770,7 @@
    "lines": [
     {
      "id": "ep01_s18_l006",
-     "from": 21558,
+     "from": 21573,
      "durationInFrames": 269,
      "character": "tala",
      "text": "تنزل العبّارة في الماء حتى يصير وزن الماء الذي أزاحته مساوياً لوزنها مع حمولتها، فتطفو.",
@@ -25801,7 +25800,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "جملة التطبيق: يصل آخر حملين فتنزل العبّارة نزولاً خفيفاً مع «تنزل العبّارة» ثم تستقر، والخط فوق الماء. ثم سهم إلى أعلى تحت العبّارة.",
-   "from": 21558,
+   "from": 21573,
    "durationInFrames": 275
   },
   {
@@ -25851,7 +25850,7 @@
    "lines": [
     {
      "id": "ep01_s18_l007",
-     "from": 21833,
+     "from": 21848,
      "durationInFrames": 75,
      "character": "tala",
      "text": "بقي البوق! بوقي أخيراً!",
@@ -25880,7 +25879,7 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 21833,
+   "from": 21848,
    "durationInFrames": 78
   },
   {
@@ -26000,7 +25999,7 @@
    "lines": [
     {
      "id": "ep01_s18_l008",
-     "from": 21911,
+     "from": 21926,
      "durationInFrames": 122,
      "character": "nuwayr",
      "text": "لحظة! اقترب الماء من الخط! مع البوق سنتجاوز الحد!",
@@ -26042,7 +26041,7 @@
     ]
    },
    "note": "في الوقت المناسب هذه المرة. ثم يلتفت هو نفسه بحثاً عن صاحب الصوت.",
-   "from": 21911,
+   "from": 21926,
    "durationInFrames": 144
   },
   {
@@ -26144,7 +26143,7 @@
    "lines": [
     {
      "id": "ep01_s18_l009",
-     "from": 22055,
+     "from": 22070,
      "durationInFrames": 133,
      "character": "tala",
      "text": "لكن برنامجي الليلة... وجدتي تنتظر...",
@@ -26155,7 +26154,7 @@
     },
     {
      "id": "ep01_s18_l010",
-     "from": 22196,
+     "from": 22211,
      "durationInFrames": 87,
      "character": "haddar",
      "text": "سيدتي تستطيع أن تعود برحلة ثانية.",
@@ -26175,7 +26174,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "تنظر إلى أعلى بيت، ثم إلى الناس الجائعين.",
-   "from": 22055,
+   "from": 22070,
    "durationInFrames": 232
   },
   {
@@ -26277,7 +26276,7 @@
    "lines": [
     {
      "id": "ep01_s18_l011",
-     "from": 22299,
+     "from": 22314,
      "durationInFrames": 161,
      "character": "tala",
      "text": "الطحين أولاً. والبوق في الرحلة الثانية. جدتي ستفهم.",
@@ -26296,7 +26295,7 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 22287,
+   "from": 22302,
    "durationInFrames": 181
   },
   {
@@ -26382,7 +26381,7 @@
    "lines": [
     {
      "id": "ep01_s18_l012",
-     "from": 22468,
+     "from": 22483,
      "durationInFrames": 159,
      "character": "tala",
      "text": "وللعبّارة حد حمولة يحدده المختصون، ولا نتجاوزه أبداً.",
@@ -26412,7 +26411,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "الخط الأحمر قريب من الماء وفوقه.",
-   "from": 22468,
+   "from": 22483,
    "durationInFrames": 164
   },
   {
@@ -26492,7 +26491,7 @@
    "lines": [
     {
      "id": "ep01_s18_l013",
-     "from": 22632,
+     "from": 22647,
      "durationInFrames": 91,
      "character": "haddar",
      "text": "سمعتِ يا سيدتي؟ أخيراً قرأ أحد كتابي!",
@@ -26521,7 +26520,7 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 22632,
+   "from": 22647,
    "durationInFrames": 101
   },
   {
@@ -26589,7 +26588,7 @@
    "lines": [
     {
      "id": "ep01_s19_l001",
-     "from": 22733,
+     "from": 22748,
      "durationInFrames": 106,
      "character": "futat",
      "text": "انطلقي بأمر القبطان فُتات! ومساعدته البصلة!",
@@ -26619,7 +26618,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "خلف السور والعبّارة ما زالت راسية، والبصلة بسترتها بجانب القبطان الأصغر.",
-   "from": 22733,
+   "from": 22748,
    "durationInFrames": 111
   },
   {
@@ -26702,7 +26701,7 @@
    "lines": [
     {
      "id": "ep01_s19_l002",
-     "from": 22844,
+     "from": 22859,
      "durationInFrames": 49,
      "character": "sunbula",
      "text": "إنها تعبر ومعها الطحين!",
@@ -26733,7 +26732,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "تعبر مستوية ومحمّلة. البوق على الرصيف ينتظر الرحلة الثانية.",
-   "from": 22844,
+   "from": 22859,
    "durationInFrames": 65
   },
   {
@@ -26860,7 +26859,7 @@
    "lines": [
     {
      "id": "ep01_s19_l003",
-     "from": 22909,
+     "from": 22924,
      "durationInFrames": 42,
      "character": "baqbaq",
      "text": "إذن... لم تكن عنيدة؟",
@@ -26871,7 +26870,7 @@
     },
     {
      "id": "ep01_s19_l004",
-     "from": 22961,
+     "from": 22976,
      "durationInFrames": 117,
      "character": "tala",
      "text": "لا. كان الماء يدفعها إلى أعلى طوال الوقت.",
@@ -26891,7 +26890,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "بَقْباق صغير الآن، وتالة بجانبه على الصناديق. العبّارة تبتعد خلفهما طافية.",
-   "from": 22909,
+   "from": 22924,
    "durationInFrames": 174
   },
   {
@@ -26999,7 +26998,7 @@
    "lines": [
     {
      "id": "ep01_s19_l005",
-     "from": 23083,
+     "from": 23098,
      "durationInFrames": 52,
      "character": "baqbaq",
      "text": "كنتُ خائفاً عليها فقط.",
@@ -27018,7 +27017,7 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 23083,
+   "from": 23098,
    "durationInFrames": 57
   },
   {
@@ -27114,7 +27113,7 @@
    "lines": [
     {
      "id": "ep01_s19_l006",
-     "from": 23140,
+     "from": 23155,
      "durationInFrames": 111,
      "character": "salwan",
      "text": "الخوف لطيف يا بَقْباق. أليس السؤال ألطف؟",
@@ -27133,7 +27132,7 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 23140,
+   "from": 23155,
    "durationInFrames": 117
   },
   {
@@ -27275,7 +27274,7 @@
    "lines": [
     {
      "id": "ep01_s19_l007",
-     "from": 23257,
+     "from": 23272,
      "durationInFrames": 90,
      "character": "baqbaq",
      "text": "كنتُ أعرف أنني سأصغر. كانت... مسألة وقت.",
@@ -27321,7 +27320,7 @@
     ]
    },
    "note": "أول ابتسامة له، ثم يصير حصاة.",
-   "from": 23257,
+   "from": 23272,
    "durationInFrames": 124
   },
   {
@@ -27414,7 +27413,7 @@
    "lines": [
     {
      "id": "ep01_s19_l008",
-     "from": 23381,
+     "from": 23396,
      "durationInFrames": 96,
      "character": "nuwayr",
      "text": "حصاة عليها قارب، وتحته سهم إلى أعلى.",
@@ -27434,7 +27433,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "الحصاة في كفه: قارب وتحته سهم إلى أعلى.",
-   "from": 23381,
+   "from": 23396,
    "durationInFrames": 104
   },
   {
@@ -27499,7 +27498,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "الرحلة الثانية: البوق وحده على السطح والخط فوق الماء.",
-   "from": 23485,
+   "from": 23500,
    "durationInFrames": 44
   },
   {
@@ -27570,7 +27569,7 @@
    "lines": [
     {
      "id": "ep01_s20_l001",
-     "from": 23529,
+     "from": 23544,
      "durationInFrames": 114,
      "character": "sunbula",
      "text": "خبز ساخن! والخبر هذه المرة ساخن وصحيح!",
@@ -27601,7 +27600,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "اللافتة تنقلب إلى «خبز اليوم».",
-   "from": 23529,
+   "from": 23544,
    "durationInFrames": 119
   },
   {
@@ -27682,7 +27681,7 @@
    "lines": [
     {
      "id": "ep01_s20_l002",
-     "from": 23648,
+     "from": 23663,
      "durationInFrames": 87,
      "character": "nuwayr",
      "text": "البوق جاهز. تأخرنا ثلاثاً وعشرين دقيقة.",
@@ -27711,7 +27710,7 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 23648,
+   "from": 23663,
    "durationInFrames": 91
   },
   {
@@ -27804,7 +27803,7 @@
    "lines": [
     {
      "id": "ep01_s20_l003",
-     "from": 23755,
+     "from": 23770,
      "durationInFrames": 140,
      "character": "tala",
      "text": "هنا إذاعة رَجْع. نسأل، ثم نقول. مساء الخير يا جدتي.",
@@ -27830,7 +27829,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "نفَس عميق أولاً. نافذة الجدة مطفأة عند التحية.",
-   "from": 23739,
+   "from": 23754,
    "durationInFrames": 164
   },
   {
@@ -27950,7 +27949,7 @@
    "lines": [
     {
      "id": "ep01_s20_l004",
-     "from": 23903,
+     "from": 23918,
      "durationInFrames": 176,
      "character": "tala",
      "text": "تصحيح عاجل! الثقيل يطفو إذا أزاح ماءً وزنه يساوي وزنه قبل أن يغمره الماء.",
@@ -27987,7 +27986,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "على الشاشة: جملة التلخيص كاملة، وبجانبها العبّارة وسهم إلى أعلى.",
-   "from": 23903,
+   "from": 23918,
    "durationInFrames": 182
   },
   {
@@ -28087,7 +28086,7 @@
    "lines": [
     {
      "id": "ep01_s20_l005",
-     "from": 24121,
+     "from": 24136,
      "durationInFrames": 81,
      "character": "tala",
      "text": "المصباح! جدتي تسمعني!",
@@ -28113,7 +28112,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "يضيء أعلى بيت في البلدة، صمت قصير، ثم الفرحة.",
-   "from": 24085,
+   "from": 24100,
    "durationInFrames": 127
   },
   {
@@ -28199,7 +28198,7 @@
    "lines": [
     {
      "id": "ep01_s20_l006",
-     "from": 24212,
+     "from": 24227,
      "durationInFrames": 67,
      "character": "nuwayr",
      "text": "انتقلت العصافير إلى البوق الجديد.",
@@ -28229,7 +28228,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "خمسة رؤوس صغيرة تطل من البوق اللامع.",
-   "from": 24212,
+   "from": 24227,
    "durationInFrames": 85
   },
   {
@@ -28339,7 +28338,7 @@
    "lines": [
     {
      "id": "ep01_s21_l001",
-     "from": 24297,
+     "from": 24312,
      "durationInFrames": 108,
      "character": "tala",
      "text": "جرّبوا الكرة والقارب مع بالغ من البداية إلى النهاية!",
@@ -28359,7 +28358,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "الطاولة منفصلة وبعيدة عن الميكروفون والأجهزة. سلوان بجانب الوعاء، وهو فارغ إلى أن تملأه.",
-   "from": 24297,
+   "from": 24312,
    "durationInFrames": 112
   },
   {
@@ -28523,7 +28522,7 @@
    "lines": [
     {
      "id": "ep01_s21_l002",
-     "from": 24409,
+     "from": 24424,
      "durationInFrames": 159,
      "character": "salwan",
      "text": "البالغ يملأ وعاءً بلاستيكياً، ويبقى بجانبه، ثم يفرغه فوراً.",
@@ -28572,7 +28571,7 @@
      "at": {
       "line": "ep01_s21_l002",
       "edge": "start",
-      "offset": 64
+      "offset": 76
      },
      "held": false
     },
@@ -28583,7 +28582,7 @@
      "at": {
       "line": "ep01_s21_l002",
       "edge": "start",
-      "offset": 100
+      "offset": 120
      },
      "held": false
     }
@@ -28596,7 +28595,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "الخطوات الثلاث تُرى: يملأ، يبقى، يفرغ. رموز مرقمة على الشاشة.",
-   "from": 24409,
+   "from": 24424,
    "durationInFrames": 163
   },
   {
@@ -28753,7 +28752,7 @@
    "lines": [
     {
      "id": "ep01_s21_l003",
-     "from": 24572,
+     "from": 24587,
      "durationInFrames": 139,
      "character": "nuwayr",
      "text": "كوّروا قطعة صلصال زيتي لا يتصلب، وأنزلوها في الماء برفق.",
@@ -28796,7 +28795,7 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 24572,
+   "from": 24587,
    "durationInFrames": 144
   },
   {
@@ -28943,7 +28942,7 @@
    "lines": [
     {
      "id": "ep01_s21_l004",
-     "from": 24716,
+     "from": 24731,
      "durationInFrames": 182,
      "character": "tala",
      "text": "ثم جففوها. واصنعوا من القطعة نفسها قارباً مجوّفاً بجوانب عالية!",
@@ -28981,7 +28980,7 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 24716,
+   "from": 24731,
    "durationInFrames": 187
   },
   {
@@ -29114,7 +29113,7 @@
    "lines": [
     {
      "id": "ep01_s21_l005",
-     "from": 24903,
+     "from": 24918,
      "durationInFrames": 162,
      "character": "nuwayr",
      "text": "وأضيفوا قطعاً نقدية، واحدة واحدة، بالتساوي. وراقبوا القارب ينزل.",
@@ -29162,7 +29161,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "ثلاث قطع تنزل واحدة واحدة، والقارب يغطس معها قليلاً ويبقى طافياً.",
-   "from": 24903,
+   "from": 24918,
    "durationInFrames": 166
   },
   {
@@ -29261,7 +29260,7 @@
    "lines": [
     {
      "id": "ep01_s21_l006",
-     "from": 25069,
+     "from": 25084,
      "durationInFrames": 85,
      "character": "futat",
      "text": "رائع! وأنا سأركبه في البحيرة!",
@@ -29292,7 +29291,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "قبعة القبطان الورقية على قرنه.",
-   "from": 25069,
+   "from": 25084,
    "durationInFrames": 87
   },
   {
@@ -29428,7 +29427,7 @@
    "lines": [
     {
      "id": "ep01_s21_l007",
-     "from": 25156,
+     "from": 25171,
      "durationInFrames": 149,
      "character": "salwan",
      "text": "لا! التجربة في الوعاء فقط. ولا نصنع أبداً قارباً نركبه.",
@@ -29465,7 +29464,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "رمز على الشاشة: وعاء فقط، نفرغه فوراً.",
-   "from": 25156,
+   "from": 25171,
    "durationInFrames": 154
   },
   {
@@ -29606,7 +29605,7 @@
    "lines": [
     {
      "id": "ep01_s21_l008",
-     "from": 25310,
+     "from": 25325,
      "durationInFrames": 150,
      "character": "nuwayr",
      "text": "والصلصال ليس للأكل. ونبعد القطع الصغيرة عن إخوتنا الصغار.",
@@ -29659,7 +29658,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "فُتات يخفي قطعة الصلصال حين ينظر إليه نوير. رمزان: ليس للأكل، والقطع الصغيرة بعيدة عن الصغار.",
-   "from": 25310,
+   "from": 25325,
    "durationInFrames": 154
   },
   {
@@ -29758,7 +29757,7 @@
    "lines": [
     {
      "id": "ep01_s21_l009",
-     "from": 25464,
+     "from": 25479,
      "durationInFrames": 94,
      "character": "tala",
      "text": "لماذا طفا القارب، ووزنه لم يتغير؟",
@@ -29797,7 +29796,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "نحو ثانيتين ونصف ليفكر المشاهد، والقارب الطافي أمامه.",
-   "from": 25464,
+   "from": 25479,
    "durationInFrames": 154
   },
   {
@@ -29912,7 +29911,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "يُفرَّغ الوعاء فوراً، والزهرة الخامسة تتفتح.",
-   "from": 25618,
+   "from": 25633,
    "durationInFrames": 30
   },
   {
@@ -29970,7 +29969,7 @@
    "lines": [
     {
      "id": "ep01_s22_l001",
-     "from": 25648,
+     "from": 25663,
      "durationInFrames": 63,
      "character": "nuwayr",
      "text": "حصاة جديدة على رف البراهين.",
@@ -30009,7 +30008,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "المكان السادس الفارغ على رف البراهين.",
-   "from": 25648,
+   "from": 25663,
    "durationInFrames": 68
   },
   {
@@ -30076,7 +30075,7 @@
    "lines": [
     {
      "id": "ep01_s22_l002",
-     "from": 25716,
+     "from": 25731,
      "durationInFrames": 93,
      "character": "tala",
      "text": "يطفو الثقيل إذا أزاح ماءً يزن مثله.",
@@ -30096,7 +30095,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "آخر ذكر للدرس، بلا زخرفة.",
-   "from": 25716,
+   "from": 25731,
    "durationInFrames": 98
   },
   {
@@ -30193,7 +30192,7 @@
    "lines": [
     {
      "id": "ep01_s22_l003",
-     "from": 25814,
+     "from": 25829,
      "durationInFrames": 133,
      "character": "futat",
      "text": "إعلان مهم! الكراسي تتعب من الجلوس! خذوها إلى السرير!",
@@ -30224,7 +30223,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "البصلة نائمة تحت بطانيتها. الكرسي النائم خلفه رسم ناقص.",
-   "from": 25814,
+   "from": 25829,
    "durationInFrames": 137
   },
   {
@@ -30316,7 +30315,7 @@
    "lines": [
     {
      "id": "ep01_s22_l004",
-     "from": 25951,
+     "from": 25966,
      "durationInFrames": 91,
      "character": "tala",
      "text": "الكرسي لا ينام يا فُتات!",
@@ -30345,7 +30344,7 @@
    "allowSilence": false,
    "allowBlack": false,
    "captionBreaks": {},
-   "from": 25951,
+   "from": 25966,
    "durationInFrames": 95
   },
   {
@@ -30491,7 +30490,7 @@
    "lines": [
     {
      "id": "ep01_s22_l005",
-     "from": 26046,
+     "from": 26061,
      "durationInFrames": 76,
      "character": "nuwayr",
      "text": "لحظة... ولماذا غطّيتَ البصلة أيضاً؟",
@@ -30502,7 +30501,7 @@
     },
     {
      "id": "ep01_s22_l006",
-     "from": 26130,
+     "from": 26145,
      "durationInFrames": 90,
      "character": "futat",
      "text": "لأنها مساعدتي! وعندها عمل غداً!",
@@ -30532,7 +30531,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "همس حنون. يرفع طرف البطانية ليريهم مساعدته، ثم يسوّيه عليها.",
-   "from": 26046,
+   "from": 26061,
    "durationInFrames": 184
   },
   {
@@ -30639,7 +30638,7 @@
    "lines": [
     {
      "id": "ep01_s22_l007",
-     "from": 26230,
+     "from": 26245,
      "durationInFrames": 98,
      "character": "salwan",
      "text": "سؤال صغير. من ترك هذه البصمات على رغيفي؟",
@@ -30665,7 +30664,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "الوقار نفسه في سؤال المشهد الأول. البصمات الملونة على الرغيف رسم ناقص.",
-   "from": 26230,
+   "from": 26245,
    "durationInFrames": 108
   },
   {
@@ -30826,7 +30825,7 @@
    "lines": [
     {
      "id": "ep01_s22_l008",
-     "from": 26338,
+     "from": 26353,
      "durationInFrames": 77,
      "character": "tala",
      "text": "لستُ أنا! يداي نظيفتان!",
@@ -30856,7 +30855,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "ترفع كفيها، وبصماتها على كل ما خلفها. البصمات تُضاف.",
-   "from": 26338,
+   "from": 26353,
    "durationInFrames": 97
   },
   {
@@ -30931,7 +30930,7 @@
    "allowBlack": false,
    "captionBreaks": {},
    "note": "يرتد من الجبل صدى الشارة «متأكدة؟» (تسجيل ناقص)، ثم الأسماء فوق البلدة المسائية.",
-   "from": 26435,
+   "from": 26450,
    "durationInFrames": 240
   }
  ]

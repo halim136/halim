@@ -21,7 +21,7 @@
     "animation": "done",
     "mix": "done",
     "qa": "done",
-    "gate6_final": "in_progress",
+    "gate6_final": "awaiting_approval",
     "publish_package": "pending",
     "gate7_publish": "pending"
   },
