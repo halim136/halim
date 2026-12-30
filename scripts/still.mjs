@@ -3,7 +3,7 @@
  * node scripts/still.mjs <sheets|backgrounds> <compositionId> <out.png> [--scale 0.5] [--frame 0]
  * node scripts/still.mjs backgrounds --list
  */
-import { mkdirSync } from "node:fs";
+import { mkdirSync, rmSync } from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { bundle } from "@remotion/bundler";
@@ -17,6 +17,8 @@ const entry = { sheets: "src/sheets/index.tsx", backgrounds: "src/backgrounds/pr
 if (!entry || (id !== "--list" && !out)) { console.error("node scripts/still.mjs <sheets|backgrounds> <compositionId|--list> <out.png> [--scale 0.5] [--frame 0]"); process.exit(1); }
 const browserExecutable = process.env.REMOTION_BROWSER || null;
 const serveUrl = await bundle({ entryPoint: path.join(ROOT, entry) });
+// كل حزمة تنسخ مجلد الصوت (نحو 300 ميغابايت)، فتُحذف عند الخروج مهما كانت النتيجة.
+process.on("exit", () => rmSync(serveUrl, { recursive: true, force: true }));
 if (id === "--list") {
   console.log((await getCompositions(serveUrl, { browserExecutable, logLevel: "error" })).map((c) => c.id).join("\n"));
 } else {

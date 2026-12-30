@@ -42,6 +42,8 @@ main(async () => {
 
   console.log("تجميع المشروع...");
   const serveUrl = await bundle({ entryPoint: path.join(ROOT, "src", "index.ts"), publicDir: pub });
+  // كل حزمة تنسخ مجلد الصوت (نحو 300 ميغابايت)، فتُحذف عند الخروج مهما كانت النتيجة.
+  process.on("exit", () => rmSync(serveUrl, { recursive: true, force: true }));
   const browser = await openBrowser("chrome", { browserExecutable, logLevel: "error" });
   const sceneFile = (n) => path.join(sceneDir, `s${String(n).padStart(2, "0")}.mp4`);
   try {

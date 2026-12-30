@@ -1,6 +1,6 @@
 // لوحات صور للمراجعة: إطاران من كل لقطة (قرب البداية وقرب النهاية) في شبكة، من أي timeline ولو كان تقديرياً.
 import { spawnSync } from "node:child_process";
-import { mkdirSync } from "node:fs";
+import { mkdirSync, rmSync } from "node:fs";
 import path from "node:path";
 import { bundle } from "@remotion/bundler";
 import { openBrowser, renderStill, selectComposition } from "@remotion/renderer";
@@ -22,6 +22,8 @@ main(async () => {
   mkdirSync(path.join(out, "frames"), { recursive: true });
   const browserExecutable = process.env.REMOTION_BROWSER;
   const serveUrl = await bundle({ entryPoint: path.join(ROOT, "src", "index.ts"), publicDir: path.join(ROOT, "audio") });
+  // كل حزمة تنسخ مجلد الصوت (نحو 300 ميغابايت)، فتُحذف عند الخروج مهما كانت النتيجة.
+  process.on("exit", () => rmSync(serveUrl, { recursive: true, force: true }));
   const inputProps = { episode: ep, scene: null, captions: false, names: false, strictLipsync: false, timeline };
   const quiet = { browserExecutable, logLevel: "error", onBrowserLog: () => {} };
   const browser = await openBrowser("chrome", quiet);
