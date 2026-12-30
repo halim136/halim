@@ -24,6 +24,8 @@ export type WaterBowlProps = {
   drop?: number;
   /** إزاحة أفقية للمحتوى. */
   contentX?: number;
+  /** قطع نقدية في القارب 0..5، والكسر يُسقط التالية من أعلى. الحافة تبقى فوق الماء حتى مع الخمس. */
+  coins?: number;
   /** دوائر على السطح 0..1. */
   ripple?: number;
 };
@@ -32,6 +34,8 @@ export const BOWL = {hw: 86, h: 216, floor: 10, level: 118} as const;
 export const RISE: Record<BowlContent, number> = {none: 0, key: 6, ball: 21, boat: 34, helmet: 34, small_ball: 21 / 5, tiny_ball: 21 / 50};
 /** غاطس القارب والخوذة. ارتفاع الجانب 48 إلى 62 فيبقى فوق الماء 13 على الأقل. */
 const DRAFT = 35;
+/** ما تزيده كل قطعة: القارب يغطس أكثر مما يرتفع السطح، فيُرى نازلاً. */
+const COIN = {draft: 2, rise: 0.6, max: 5} as const;
 const {hw, h: H, floor} = BOWL;
 const ry = 10;
 const SHAPES: Record<Exclude<BowlContent, 'none'>, {h: number; wl: number; node: ReactNode}> = {
@@ -45,16 +49,17 @@ const SHAPES: Record<Exclude<BowlContent, 'none'>, {h: number; wl: number; node:
 const clamp = (v: number): number => Math.max(0, Math.min(1, v));
 
 /** ارتفاع السطح فوق القاع، وأسفل المحتوى فوق القاع. */
-export const bowlState = (level: number, content: BowlContent, drop: number): {surface: number; bottom: number} => {
+export const bowlState = (level: number, content: BowlContent, drop: number, coins = 0): {surface: number; bottom: number} => {
   if (content === 'none') return {surface: level, bottom: 0};
   const start = H + 24;
   const floats = content === 'boat' || content === 'helmet';
-  const R = RISE[content];
+  const R = RISE[content] + coins * COIN.rise;
+  const draft = DRAFT + coins * COIN.draft;
   if (floats) {
-    const rest = Math.max(0, level + R - DRAFT);
+    const rest = Math.max(0, level + R - draft);
     const bottom = start + (rest - start) * drop;
     // قرب التلامس يرتفع السطح مع نزول الجسم. إن قلّ الماء جلس القارب على القاع.
-    const full = R * clamp(level / Math.max(1, DRAFT - 1));
+    const full = R * clamp(level / Math.max(1, draft - 1));
     return {bottom, surface: level + full * clamp((rest + 14 - bottom) / 14)};
   }
   const bottom = start * (1 - drop);
@@ -82,18 +87,37 @@ const Mark: FC<{i: number; o: number}> = ({i, o}) => {
   );
 };
 
-export const WaterBowl: FC<WaterBowlProps> = ({frame, level = BOWL.level, marks = 0, content = 'none', drop = 1, contentX = 0, ripple = 0}) => {
-  const {surface, bottom} = bowlState(level, content, drop);
+/** موزعة بالتساوي حول الوسط: ثلاث في القاع واثنتان فوقها. */
+const SPOTS: [number, number][] = [[0, -49], [-23, -50], [23, -50], [-12, -55], [12, -55]];
+const Coins: FC<{n: number}> = ({n}) => (
+  <g>
+    {SPOTS.slice(0, Math.ceil(n)).map(([x, y], i) => {
+      const k = clamp((n - i) / 0.7);
+      return (
+        <g key={i} transform={`translate(${x} ${y - (1 - k * k) * 96})`} opacity={clamp(k * 5)}>
+          <Part d="M -12 -3 V 1 C -12 6 12 6 12 1 V -3 Z" c={P.brass} g={false} w={2.8} />
+          <Part d={el(0, -3, 12, 4.4)} c={{...P.brass, base: P.brass.light}} g={false} w={2.8} />
+        </g>
+      );
+    })}
+  </g>
+);
+
+export const WaterBowl: FC<WaterBowlProps> = ({frame, level = BOWL.level, marks = 0, content = 'none', drop = 1, contentX = 0, ripple = 0, coins = 0}) => {
+  const paid = content === 'boat' ? Math.max(0, Math.min(COIN.max, coins)) : 0;
+  // القطعة تسقط في 70% من الخطوة، ثم ينزل القارب تحتها.
+  const weight = Math.floor(paid) + clamp((paid % 1 - 0.7) / 0.3);
+  const {surface, bottom} = bowlState(level, content, drop, weight);
   const wet = surface > 1;
   const y = -floor - surface;
   const shape = content === 'none' ? null : SHAPES[content];
   const floating = !!shape?.wl && wet && bottom < surface && surface - bottom < shape.h;
   const bob = floating ? wave(frame, 3.2) * 0.8 : 0;
-  const wl = floating && shape ? shape.wl : 0;
+  const wl = floating && shape ? shape.wl + weight * 0.7 : 0;
   const inner = `M ${-hw + 3} ${y} V ${-floor - 16} Q ${-hw + 3} ${-floor + 6} ${-hw + 26} ${-floor + 6} H ${hw - 26} Q ${hw - 3} ${-floor + 6} ${hw - 3} ${-floor - 16} V ${y}`;
   const hole = wl ? `L ${wl + contentX} ${y} Q ${contentX} ${y + 13} ${contentX - wl} ${y} L ${-hw + 3} ${y} Z` : 'Z';
   const body = `M ${-hw} ${-H} V ${-24} Q ${-hw} 0 ${-hw + 26} 0 H ${hw - 26} Q ${hw} 0 ${hw} -24 V ${-H} Z`;
-  const thing = shape ? <g transform={`translate(${contentX} ${-floor - bottom + bob})`}>{shape.node}</g> : null;
+  const thing = shape ? <g transform={`translate(${contentX} ${-floor - bottom + bob})`}>{shape.node}{paid > 0 ? <Coins n={paid} /> : null}</g> : null;
   const above = bottom > H - 12;
   return (
     <g>
@@ -124,6 +148,6 @@ export const WaterBowl: FC<WaterBowlProps> = ({frame, level = BOWL.level, marks 
 /** values.content: 0 لا شيء، 1 مفتاح، 2 كرة، 3 قارب، 4 كرة صغيرة، 5 كرة بحجم حمّصة، 6 خوذة. */
 const CONTENT: NonNullable<WaterBowlProps['content']>[] = ['none', 'key', 'ball', 'boat', 'small_ball', 'tiny_ball', 'helmet'];
 const Default: FC<{frame: number; secondary?: number; values?: Record<string, number>}> = ({frame, values: v = {}}) => (
-  <WaterBowl frame={frame} level={v.level} marks={v.marks} content={CONTENT[Math.round(v.content ?? 0)] ?? 'none'} drop={v.drop} contentX={v.content_x} ripple={v.ripple} />
+  <WaterBowl frame={frame} level={v.level} marks={v.marks} content={CONTENT[Math.round(v.content ?? 0)] ?? 'none'} drop={v.drop} contentX={v.content_x} ripple={v.ripple} coins={v.coins} />
 );
 export const waterBowl: PropDef = {id: 'water_bowl', Component: Default};

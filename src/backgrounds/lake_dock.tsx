@@ -33,7 +33,7 @@ const line = WATER.near - (LINE_ABOVE.empty + LINE_ABOVE.full) / 2;
 
 /**
  * flags: aboard، test_table، crowd، crowd_asleep، crowd_look_away، crowd_hold_breath، crowd_wave، haddar_aboard، futat_aboard، onion_aboard، ferry_sash.
- * values: gate 0 مغلقة..1 مفتوحة (تنزلق يميناً خلف السور)، ferry_load 0..1، ferry_x 0..1، cargo 0..8 (الافتراضي يتبع ferry_load)، dock_cargo 0..8، crowd_x بوحدات العالم.
+ * values: gate 0 مغلقة..1 مفتوحة (تنزلق يميناً خلف السور)، ferry_load 0..1، ferry_x 0..1، cargo 0..8 (الافتراضي يتبع ferry_load)، dock_cargo 0..8، horn_aboard 0 أو 1 (البوق الجديد على سطح العبّارة)، crowd_x بوحدات العالم.
  */
 export const lakeDock: BackgroundDef = {
   id: 'lake_dock',

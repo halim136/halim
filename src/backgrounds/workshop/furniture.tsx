@@ -5,6 +5,7 @@ import {Fold, Ink, Part, Ribbon} from '../../characters/_rig/paint';
 import {LIGHT} from '../colors';
 import {el, Glow, rr} from '../radio-studio/kit';
 import type {LayerProps} from '../types';
+import {BoardDrawing} from './board-drawing';
 import {workshopColors} from './colors';
 import type {WorkshopColors} from './colors';
 import {BENCH, BOARD, CABINET} from './geom';
@@ -110,7 +111,7 @@ export const FurnitureLayer: FC<LayerProps> = ({time}) => {
 };
 
 /** اللوح على عمق 1 كي تنطبق عليه رسوم الشرح التي تُضاف فوقه. */
-export const BoardLayer: FC<LayerProps> = ({time}) => {
+export const BoardLayer: FC<LayerProps> = ({time, values = {}}) => {
   const C = workshopColors(time);
   const {x, y, w, h} = BOARD;
   return (
@@ -120,6 +121,7 @@ export const BoardLayer: FC<LayerProps> = ({time}) => {
       <Part d={rr(x, y, w, h, 5)} c={C.board} w={4}>
         <path d={`M ${x + 60} ${y + h - 70} C ${x + 200} ${y + h - 110} ${x + 330} ${y + h - 30} ${x + 500} ${y + h - 80}`} stroke={C.board.light} strokeWidth={34} strokeLinecap="round" fill="none" opacity={0.25} />
       </Part>
+      <BoardDrawing state={values.board ?? 0} chalk={C.chalk} />
       <Part d={rr(x + 40, y + h + 14, w - 80, 24, 6)} c={C.boardFrame} w={4.4} />
       <Part d={rr(x + 80, y + h + 3, 44, 12, 5)} c={{...C.S.cream, base: C.chalk, light: C.chalk}} w={3} />
       <Part d={rr(x + 134, y + h + 3, 30, 12, 5)} c={C.S.stoneRose} w={3} />
