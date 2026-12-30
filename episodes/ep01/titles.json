@@ -200,5 +200,27 @@
         ]
       ]
     }
+  },
+  "ep01_s22_sh08": {
+    "titles": [
+      {
+        "kind": "title",
+        "text": "وادي الوهاميش",
+        "sub": "الحلقة 1: العبّارة العنيدة",
+        "at": 70,
+        "until": 145
+      },
+      {
+        "kind": "summary",
+        "text": "الأصوات مولّدة بالذكاء الاصطناعي\nVoxCPM2 من OpenBMB",
+        "at": 150,
+        "until": 194
+      },
+      {
+        "kind": "summary",
+        "text": "الخط: Baloo Bhaijaan 2\nThe Baloo 2 Project Authors",
+        "at": 198
+      }
+    ]
   }
 }

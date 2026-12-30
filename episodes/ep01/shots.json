@@ -6679,8 +6679,23 @@
           "from": "wide",
           "focus": {
             "x": 1070,
-            "y": 860,
+            "y": 1020,
             "h": 1200
+          }
+        }
+      },
+      {
+        "at": {
+          "line": "ep01_s09_l008",
+          "edge": "end",
+          "offset": -32
+        },
+        "camera": {
+          "from": "close",
+          "focus": {
+            "x": 1030,
+            "y": 1260,
+            "h": 330
           }
         }
       }
@@ -7504,12 +7519,12 @@
       "move": "push_in",
       "focus": {
         "x": 885,
-        "y": 955,
+        "y": 1005,
         "h": 660
       },
       "toFocus": {
         "x": 885,
-        "y": 955,
+        "y": 1010,
         "h": 600
       }
     },
@@ -8500,8 +8515,8 @@
       "from": "close",
       "focus": {
         "x": 1390,
-        "y": 890,
-        "h": 440
+        "y": 965,
+        "h": 460
       }
     },
     "characters": [
@@ -8900,7 +8915,6 @@
         "dx": 40,
         "flip": true,
         "emotion": "happy",
-        "hold": "clay_ball",
         "motion": "proud_speech",
         "params": {
           "intensity": 1.4
@@ -8939,7 +8953,29 @@
         }
       }
     ],
-    "note": "يضغط كرة الخمسين غراماً نفسها ليصنع الخوذة."
+    "note": "يضغط كرة الخمسين غراماً نفسها ليصنع الخوذة.",
+    "props": [
+      {
+        "id": "clay_ball",
+        "anchor": "futat_right",
+        "dx": -60,
+        "until": {
+          "line": "ep01_s11_l014",
+          "edge": "end",
+          "offset": -16
+        }
+      },
+      {
+        "id": "clay_helmet",
+        "anchor": "futat_right",
+        "dx": -60,
+        "from": {
+          "line": "ep01_s11_l014",
+          "edge": "end",
+          "offset": -16
+        }
+      }
+    ]
   },
   {
     "id": "ep01_s12_sh01",
@@ -13788,7 +13824,7 @@
       "from": "wide",
       "focus": {
         "x": 1724,
-        "y": 850,
+        "y": 970,
         "h": 1300
       }
     },
@@ -13817,7 +13853,7 @@
           "from": "wide",
           "focus": {
             "x": 1724,
-            "y": 850,
+            "y": 970,
             "h": 1300
           }
         }
@@ -15136,7 +15172,7 @@
     "camera": {
       "from": "medium",
       "focus": "tala",
-      "dy": -50
+      "dy": 0
     },
     "characters": [
       {
@@ -15156,15 +15192,17 @@
         "anchor": "table_center",
         "flip": true,
         "vest": true,
-        "emotion": "thinking",
-        "hold": "clay_ball"
+        "emotion": "thinking"
       }
     ],
     "props": [
       {
         "id": "workshop_scale",
         "anchor": "table_top",
-        "dx": -160
+        "dx": -160,
+        "values": {
+          "content": 1
+        }
       },
       {
         "id": "water_bowl",
@@ -15200,12 +15238,12 @@
       "move": "push_in",
       "focus": {
         "x": 975,
-        "y": 780,
+        "y": 800,
         "h": 840
       },
       "toFocus": {
         "x": 970,
-        "y": 735,
+        "y": 790,
         "h": 740
       }
     },
@@ -15240,7 +15278,23 @@
       {
         "id": "workshop_scale",
         "anchor": "table_top",
-        "dx": -160
+        "dx": -160,
+        "values": {
+          "content": [
+            {
+              "to": 1
+            },
+            {
+              "at": {
+                "line": "ep01_s17_l006",
+                "edge": "end",
+                "offset": -26
+              },
+              "to": 2,
+              "frames": 0
+            }
+          ]
+        }
       },
       {
         "id": "water_bowl",
@@ -15248,16 +15302,6 @@
         "dx": 180,
         "values": {
           "marks": 3
-        }
-      },
-      {
-        "id": "clay_boat",
-        "anchor": "table_top",
-        "dx": 10,
-        "from": {
-          "line": "ep01_s17_l006",
-          "edge": "end",
-          "offset": -16
         }
       }
     ],
@@ -15281,7 +15325,7 @@
         "at": {
           "line": "ep01_s17_l006",
           "edge": "end",
-          "offset": -16
+          "offset": -26
         },
         "gain": -6
       }
@@ -16890,9 +16934,9 @@
       {
         "id": "arrow_up",
         "x": 0.698,
-        "y": 1040,
+        "y": 905,
         "plane": "front",
-        "scale": 0.7,
+        "scale": 0.85,
         "from": {
           "line": "ep01_s18_l006",
           "offset": 100
@@ -17293,7 +17337,7 @@
         "vest": true,
         "motion": "point",
         "params": {
-          "aim": 5
+          "aim": 13
         }
       },
       {
@@ -17552,9 +17596,9 @@
     "camera": {
       "from": "medium",
       "focus": {
-        "x": 1010,
-        "y": 980,
-        "h": 860
+        "x": 1200,
+        "y": 1050,
+        "h": 1060
       }
     },
     "cuts": [
@@ -17566,9 +17610,9 @@
         "camera": {
           "from": "close",
           "focus": {
-            "x": 1040,
-            "y": 960,
-            "h": 560
+            "x": 900,
+            "y": 1060,
+            "h": 700
           }
         }
       }
@@ -17596,6 +17640,14 @@
           "seat": 0.23
         },
         "warm": 24,
+        "lookAt": "baqbaq"
+      },
+      {
+        "id": "salwan",
+        "anchor": "center",
+        "dx": 450,
+        "flip": true,
+        "vest": true,
         "lookAt": "baqbaq"
       }
     ],
@@ -17637,9 +17689,9 @@
     "camera": {
       "from": "close",
       "focus": {
-        "x": 930,
-        "y": 1020,
-        "h": 640
+        "x": 900,
+        "y": 1060,
+        "h": 700
       }
     },
     "characters": [
@@ -17667,6 +17719,15 @@
         "warm": 24,
         "emotion": "happy",
         "lookAt": "baqbaq"
+      },
+      {
+        "id": "salwan",
+        "anchor": "center",
+        "dx": 450,
+        "flip": true,
+        "vest": true,
+        "lookAt": "baqbaq",
+        "emotion": "happy"
       }
     ],
     "props": [
@@ -17705,9 +17766,9 @@
     "camera": {
       "from": "medium",
       "focus": {
-        "x": 1240,
-        "y": 880,
-        "h": 1060
+        "x": 1290,
+        "y": 1000,
+        "h": 1120
       }
     },
     "characters": [
@@ -17745,7 +17806,7 @@
       {
         "id": "salwan",
         "anchor": "center",
-        "dx": 230,
+        "dx": 450,
         "flip": true,
         "vest": true,
         "motion": "lean_in",
@@ -17790,14 +17851,14 @@
       "to": "close",
       "move": "push_in",
       "focus": {
-        "x": 930,
-        "y": 1020,
-        "h": 640
+        "x": 900,
+        "y": 1060,
+        "h": 700
       },
       "toFocus": {
-        "x": 920,
-        "y": 1015,
-        "h": 600
+        "x": 890,
+        "y": 1065,
+        "h": 660
       }
     },
     "cuts": [
@@ -17862,6 +17923,15 @@
         "warm": 24,
         "emotion": "happy",
         "lookAt": "baqbaq"
+      },
+      {
+        "id": "salwan",
+        "anchor": "center",
+        "dx": 450,
+        "flip": true,
+        "vest": true,
+        "lookAt": "baqbaq",
+        "emotion": "happy"
       }
     ],
     "props": [
@@ -18499,8 +18569,8 @@
           "from": "close",
           "focus": {
             "x": 2204,
-            "y": 510,
-            "h": 760
+            "y": 600,
+            "h": 900
           }
         }
       }
@@ -19917,6 +19987,20 @@
             "h": 900
           }
         }
+      },
+      {
+        "at": {
+          "line": "ep01_s22_l003",
+          "offset": 80
+        },
+        "camera": {
+          "from": "close",
+          "focus": {
+            "x": 1620,
+            "y": 1050,
+            "h": 400
+          }
+        }
       }
     ],
     "characters": [
@@ -20082,14 +20166,14 @@
           "to": "close",
           "move": "push_in",
           "focus": {
-            "x": 1320,
-            "y": 840,
-            "h": 560
+            "x": 1410,
+            "y": 1010,
+            "h": 440
           },
           "toFocus": {
-            "x": 1370,
-            "y": 845,
-            "h": 530
+            "x": 1420,
+            "y": 1015,
+            "h": 400
           }
         }
       }
@@ -20396,6 +20480,26 @@
         "gain": -4
       }
     ],
-    "note": "يرتد من الجبل صدى الشارة «متأكدة؟» (تسجيل ناقص)، ثم الأسماء فوق البلدة المسائية."
+    "note": "يرتد من الجبل صدى الشارة «متأكدة؟» (تسجيل ناقص)، ثم الأسماء فوق البلدة المسائية.",
+    "titles": [
+      {
+        "kind": "title",
+        "text": "وادي الوهاميش",
+        "sub": "الحلقة 1: العبّارة العنيدة",
+        "at": 70,
+        "until": 145
+      },
+      {
+        "kind": "summary",
+        "text": "الأصوات مولّدة بالذكاء الاصطناعي\nVoxCPM2 من OpenBMB",
+        "at": 150,
+        "until": 194
+      },
+      {
+        "kind": "summary",
+        "text": "الخط: Baloo Bhaijaan 2\nThe Baloo 2 Project Authors",
+        "at": 198
+      }
+    ]
   }
 ]

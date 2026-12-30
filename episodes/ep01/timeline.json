@@ -9509,8 +9509,24 @@
       "move": "static",
       "focus": {
        "x": 1070,
-       "y": 860,
+       "y": 1020,
        "h": 1200
+      }
+     }
+    },
+    {
+     "at": {
+      "line": "ep01_s09_l008",
+      "edge": "end",
+      "offset": -32
+     },
+     "camera": {
+      "from": "close",
+      "move": "static",
+      "focus": {
+       "x": 1030,
+       "y": 1260,
+       "h": 330
       }
      }
     }
@@ -10712,12 +10728,12 @@
     "move": "push_in",
     "focus": {
      "x": 885,
-     "y": 955,
+     "y": 1005,
      "h": 660
     },
     "toFocus": {
      "x": 885,
-     "y": 955,
+     "y": 1010,
      "h": 600
     }
    },
@@ -12105,8 +12121,8 @@
     "move": "static",
     "focus": {
      "x": 1390,
-     "y": 890,
-     "h": 440
+     "y": 965,
+     "h": 460
     }
    },
    "cuts": [],
@@ -12720,7 +12736,6 @@
      "params": {
       "intensity": 1.4
      },
-     "hold": "clay_ball",
      "anchor": "futat_right",
      "dx": 40,
      "beats": [
@@ -12738,7 +12753,28 @@
      ]
     }
    ],
-   "props": [],
+   "props": [
+    {
+     "id": "clay_ball",
+     "anchor": "futat_right",
+     "dx": -60,
+     "until": {
+      "line": "ep01_s11_l014",
+      "edge": "end",
+      "offset": -16
+     }
+    },
+    {
+     "id": "clay_helmet",
+     "anchor": "futat_right",
+     "dx": -60,
+     "from": {
+      "line": "ep01_s11_l014",
+      "edge": "end",
+      "offset": -16
+     }
+    }
+   ],
    "lines": [
     {
      "id": "ep01_s11_l014",
@@ -19515,7 +19551,7 @@
     "move": "static",
     "focus": {
      "x": 1724,
-     "y": 850,
+     "y": 970,
      "h": 1300
     }
    },
@@ -19547,7 +19583,7 @@
       "move": "static",
       "focus": {
        "x": 1724,
-       "y": 850,
+       "y": 970,
        "h": 1300
       }
      }
@@ -21371,7 +21407,7 @@
     "from": "medium",
     "move": "static",
     "focus": "tala",
-    "dy": -50
+    "dy": 0
    },
    "cuts": [],
    "transition": "cut",
@@ -21401,7 +21437,6 @@
      "emotion": "thinking",
      "view": "three_quarter",
      "flip": true,
-     "hold": "clay_ball",
      "vest": true,
      "anchor": "table_center",
      "beats": []
@@ -21411,7 +21446,10 @@
     {
      "id": "workshop_scale",
      "anchor": "table_top",
-     "dx": -160
+     "dx": -160,
+     "values": {
+      "content": 1
+     }
     },
     {
      "id": "water_bowl",
@@ -21466,12 +21504,12 @@
     "move": "push_in",
     "focus": {
      "x": 975,
-     "y": 780,
+     "y": 800,
      "h": 840
     },
     "toFocus": {
      "x": 970,
-     "y": 735,
+     "y": 790,
      "h": 740
     }
    },
@@ -21518,7 +21556,25 @@
     {
      "id": "workshop_scale",
      "anchor": "table_top",
-     "dx": -160
+     "dx": -160,
+     "values": {
+      "content": [
+       {
+        "at": 0,
+        "to": 1,
+        "frames": 24
+       },
+       {
+        "at": {
+         "line": "ep01_s17_l006",
+         "edge": "end",
+         "offset": -26
+        },
+        "to": 2,
+        "frames": 0
+       }
+      ]
+     }
     },
     {
      "id": "water_bowl",
@@ -21526,16 +21582,6 @@
      "dx": 180,
      "values": {
       "marks": 3
-     }
-    },
-    {
-     "id": "clay_boat",
-     "anchor": "table_top",
-     "dx": 10,
-     "from": {
-      "line": "ep01_s17_l006",
-      "edge": "end",
-      "offset": -16
      }
     }
    ],
@@ -21572,7 +21618,7 @@
      "at": {
       "line": "ep01_s17_l006",
       "edge": "end",
-      "offset": -16
+      "offset": -26
      },
      "gain": -6
     }
@@ -23755,9 +23801,9 @@
     {
      "id": "arrow_up",
      "x": 0.698,
-     "y": 1040,
+     "y": 905,
      "plane": "front",
-     "scale": 0.7,
+     "scale": 0.85,
      "from": {
       "line": "ep01_s18_l006",
       "edge": "start",
@@ -24311,7 +24357,7 @@
      "view": "three_quarter",
      "flip": true,
      "params": {
-      "aim": 5
+      "aim": 13
      },
      "vest": true,
      "anchor": "mid_right",
@@ -24688,9 +24734,9 @@
     "from": "medium",
     "move": "static",
     "focus": {
-     "x": 1010,
-     "y": 980,
-     "h": 860
+     "x": 1200,
+     "y": 1050,
+     "h": 1060
     }
    },
    "cuts": [
@@ -24704,9 +24750,9 @@
       "from": "close",
       "move": "static",
       "focus": {
-       "x": 1040,
-       "y": 960,
-       "h": 560
+       "x": 900,
+       "y": 1060,
+       "h": 700
       }
      }
     }
@@ -24742,6 +24788,17 @@
      "anchor": "center",
      "dx": -160,
      "warm": 24,
+     "beats": []
+    },
+    {
+     "id": "salwan",
+     "motion": "idle",
+     "view": "three_quarter",
+     "flip": true,
+     "lookAt": "baqbaq",
+     "vest": true,
+     "anchor": "center",
+     "dx": 450,
      "beats": []
     }
    ],
@@ -24813,9 +24870,9 @@
     "from": "close",
     "move": "static",
     "focus": {
-     "x": 930,
-     "y": 1020,
-     "h": 640
+     "x": 900,
+     "y": 1060,
+     "h": 700
     }
    },
    "cuts": [],
@@ -24850,6 +24907,18 @@
      "anchor": "center",
      "dx": -160,
      "warm": 24,
+     "beats": []
+    },
+    {
+     "id": "salwan",
+     "motion": "idle",
+     "emotion": "happy",
+     "view": "three_quarter",
+     "flip": true,
+     "lookAt": "baqbaq",
+     "vest": true,
+     "anchor": "center",
+     "dx": 450,
      "beats": []
     }
    ],
@@ -24909,9 +24978,9 @@
     "from": "medium",
     "move": "static",
     "focus": {
-     "x": 1240,
-     "y": 880,
-     "h": 1060
+     "x": 1290,
+     "y": 1000,
+     "h": 1120
     }
    },
    "cuts": [],
@@ -24962,7 +25031,7 @@
      "lookAt": "baqbaq",
      "vest": true,
      "anchor": "center",
-     "dx": 230,
+     "dx": 450,
      "beats": []
     }
    ],
@@ -25023,14 +25092,14 @@
     "to": "close",
     "move": "push_in",
     "focus": {
-     "x": 930,
-     "y": 1020,
-     "h": 640
+     "x": 900,
+     "y": 1060,
+     "h": 700
     },
     "toFocus": {
-     "x": 920,
-     "y": 1015,
-     "h": 600
+     "x": 890,
+     "y": 1065,
+     "h": 660
     }
    },
    "cuts": [
@@ -25100,6 +25169,18 @@
      "anchor": "center",
      "dx": -160,
      "warm": 24,
+     "beats": []
+    },
+    {
+     "id": "salwan",
+     "motion": "idle",
+     "emotion": "happy",
+     "view": "three_quarter",
+     "flip": true,
+     "lookAt": "baqbaq",
+     "vest": true,
+     "anchor": "center",
+     "dx": 450,
      "beats": []
     }
    ],
@@ -25959,8 +26040,8 @@
       "move": "static",
       "focus": {
        "x": 2204,
-       "y": 510,
-       "h": 760
+       "y": 600,
+       "h": 900
       }
      }
     }
@@ -27834,6 +27915,22 @@
        "h": 900
       }
      }
+    },
+    {
+     "at": {
+      "line": "ep01_s22_l003",
+      "edge": "start",
+      "offset": 80
+     },
+     "camera": {
+      "from": "close",
+      "move": "static",
+      "focus": {
+       "x": 1620,
+       "y": 1050,
+       "h": 400
+      }
+     }
     }
    ],
    "transition": "cut",
@@ -28074,14 +28171,14 @@
       "to": "close",
       "move": "push_in",
       "focus": {
-       "x": 1320,
-       "y": 840,
-       "h": 560
+       "x": 1410,
+       "y": 1010,
+       "h": 440
       },
       "toFocus": {
-       "x": 1370,
-       "y": 845,
-       "h": 530
+       "x": 1420,
+       "y": 1015,
+       "h": 400
       }
      }
     }
@@ -28508,7 +28605,29 @@
      "gain": -4
     }
    ],
-   "titles": [],
+   "titles": [
+    {
+     "kind": "title",
+     "text": "وادي الوهاميش",
+     "sub": "الحلقة 1: العبّارة العنيدة",
+     "at": 70,
+     "until": 145,
+     "held": false
+    },
+    {
+     "kind": "summary",
+     "text": "الأصوات مولّدة بالذكاء الاصطناعي\nVoxCPM2 من OpenBMB",
+     "at": 150,
+     "until": 194,
+     "held": false
+    },
+    {
+     "kind": "summary",
+     "text": "الخط: Baloo Bhaijaan 2\nThe Baloo 2 Project Authors",
+     "at": 198,
+     "held": false
+    }
+   ],
    "music": "theme_end",
    "leadFrames": 0,
    "gapFrames": 5,
